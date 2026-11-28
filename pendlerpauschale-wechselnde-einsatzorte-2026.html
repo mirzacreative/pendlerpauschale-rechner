@@ -1,0 +1,321 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/pendlerpauschale-rechner
+  Target filename: pendlerpauschale-wechselnde-einsatzorte-2026.html
+  Target URL: https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-wechselnde-einsatzorte-2026.html
+  Post-upload steps (for the publisher): add the URL to sitemap.xml (lastmod 2026-11-28), link it from index.html (guide section), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: this draft follows the site's existing template (pendlerpauschale-doppelte-haushaltsfuehrung-2026.html). 2026 rate 0,38 EUR/km from the first kilometre; 4.500 EUR cap for non-car users with the actual-ticket-costs exception; Arbeitnehmer-Pauschbetrag 1.230 EUR; 220-230 days guideline; only days actually driven to the erste Tatigkeitsstatte count — all verified against the LIVE Anlage N guide page (pendlerpauschale-steuererklaerung-anlage-n.html, fetched live 2026-11-28), which states: one row per Tatigkeitsstatte, durable assignment decides the erste Tatigkeitsstatte, regular work at different places must be recorded separately, and Dienstreisen not to the erste Tatigkeitsstatte do not count as Pauschale days. The filing guide itself is linked, NOT repeated. NO 2027 rate is stated anywhere. NO rate is stated anywhere in this article for trips to changing locations that are not the erste Tatigkeitsstatte: those days are NOT entered in the Entfernungspauschale calculation, and how they are treated is deliberately left without a figure (depends on the individual case and the current rules — readers are told to check separately instead of taking a number from this page). All 0,38 EUR examples apply ONLY to legs to a (first) Tatigkeitsstatte. All daily-leg examples recomputed in Python with half-up rounding: 18 km x 138 days x 0,38 EUR = 943,92 EUR; 25 km x 92 x 0,38 EUR = 874 EUR; 15 km x 110 x 0,38 EUR = 627 EUR + 30 km x 70 x 0,38 EUR = 798 EUR = 1.425 EUR total (195 EUR over the 1.230 EUR Pauschbetrag = 58,50 EUR at an illustrative 30% marginal rate); 20 km x 140 x 0,38 EUR = 1.064 EUR; 32 km x 210 x 0,38 EUR = 2.553,60 EUR (1.323,60 EUR over = 397,08 EUR at 30%); 24 km x 225 x 0,38 EUR = 2.052 EUR (822 EUR over = 246,60 EUR at 30%); 22 km x 132 x 0,38 EUR = 1.103,52 EUR; 50 km x 240 x 0,38 EUR = 4.560 EUR (over the 4.500 EUR cap for non-car users). Anti-cannibalization CHECK 2026-11-28: pendlerpauschale-wechselnde-einsatzorte-2026.html is NOT in the live sitemap.xml; Anlage N, Umzug, Grenzganger, Fahrtenbuch, Dienstwagen, Schichtarbeiter and doppelte Haushaltsfuhrung posts exist and are linked, not repeated. No substitution.
+  Keyword basis: gap hypothesis (no measured Search Console numbers supplied for this keyword).
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendlerpauschale bei wechselnden Einsatzorten 2026</title>
+<meta name="description" content="Pendlerpauschale bei wechselnden Einsatzorten 2026: Was die 0,38-€-Pauschale abdeckt, was getrennt läuft und wie Sie Tage und Orte sauber trennen.">
+<meta name="keywords" content="pendlerpauschale wechselnde einsatzorte, wechselnde einsatzorte pendlerpauschale, erste tätigkeitsstätte wechselnde arbeitsorte, pendlerpauschale mehrere arbeitsorte, einsatzorte steuererklärung 2026">
+<link rel="canonical" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-wechselnde-einsatzorte-2026.html">
+<link rel="alternate" hreflang="de" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-wechselnde-einsatzorte-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e1a3a">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PendlerRechner">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Pendlerpauschale bei wechselnden Einsatzorten 2026">
+<meta property="og:description" content="Fester Ort oder wechselnde Einsatzorte? Die Pendlerpauschale 2026 von 0,38 € pro Kilometer gilt für Wege zur ersten Tätigkeitsstätte — Wechseltage werden getrennt erfasst und nicht in die Pauschale eingerechnet.">
+<meta property="og:url" content="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-wechselnde-einsatzorte-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pendlerpauschale bei wechselnden Einsatzorten 2026">
+<meta name="twitter:description" content="Wechselnde Einsatzorte 2026: Nur Wege zur ersten Tätigkeitsstätte zählen für die Pendlerpauschale — mit Rechenbeispielen zur 0,38-€-Pauschale.">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/#website",
+      "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/",
+      "name": "PendlerRechner",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-wechselnde-einsatzorte-2026.html#article",
+      "headline": "Pendlerpauschale bei wechselnden Einsatzorten 2026",
+      "description": "Pendlerpauschale bei wechselnden Einsatzorten 2026: Was die 0,38-€-Pauschale abdeckt, was getrennt läuft und wie Sie Tage und Orte sauber trennen.",
+      "inLanguage": "de",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "author": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-wechselnde-einsatzorte-2026.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pendlerpauschale bei wechselnden Einsatzorten 2026",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-wechselnde-einsatzorte-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kann ich die Pendlerpauschale für Fahrten zu wechselnden Einsatzorten ansetzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nur für Wege zur ersten Tätigkeitsstätte: Die Entfernungspauschale von 0,38 € pro Kilometer ab dem ersten Kilometer gilt für den Weg zwischen Wohnung und erster Tätigkeitsstätte. Fahrten zu wechselnden Orten, die nicht die erste Tätigkeitsstätte sind, werden nicht in die Pauschale eingerechnet; dieser Artikel nennt dafür bewusst keinen Satz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist die erste Tätigkeitsstätte, wenn ich an mehreren Orten arbeite?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Tätigkeitsstätte, der Sie dauerhaft zugeordnet sind. Wer regelmässig an verschiedenen Orten arbeitet, muss die Wege getrennt erfassen: Für jede Tätigkeitsstätte gibt es in der Anlage N eine eigene Zeile mit eigener Entfernung und eigenen Fahrtagen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Tage darf ich ansetzen, wenn ich nur an manchen Tagen zur festen Arbeitsstätte fahre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nur die Tage, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind. Urlaub, Krankheit, Homeoffice-Tage und Dienstreisen zu anderen Orten zählen nicht mit. Beispiel: 18 km an 138 Tagen ergeben 943,92 € Pauschale im Jahr."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wo trage ich die Pendlerpauschale bei wechselnden Einsatzorten in der Steuererklärung ein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Anlage N, im Abschnitt Wege zwischen Wohnung und erster Tätigkeitsstätte, mit einer eigenen Zeile je Tätigkeitsstätte. Die genaue Anleitung steht in der Anlage-N-Übersicht und wird hier nicht wiederholt. Für 2027 ist Stand November 2026 noch kein neuer Satz festgelegt."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="38" height="38">PendlerRechner</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Rechner</a></li>
+        <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+        <li><a href="pendlerpauschale-2027.html">Pauschale 2027</a></li>
+        <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+        <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+        <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+        <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+        <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug 2026</a></li>
+        <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+        <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+        <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+        <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+        <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+        <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html" class="active">Wechselnde Einsatzorte 2026</a></li>
+        <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+        <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+        <li><a href="arbeitstage-berechnen.html">Arbeitstage</a></li>
+        <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <span class="badge">WECHSELNDE EINSATZORTE · ERSTE TÄTIGKEITSSTÄTTE · 2026</span>
+    <h1>Pendlerpauschale bei wechselnden Einsatzorten 2026: Fester Ort, wechselnde Orte — was zählt</h1>
+    <p class="lead">Wer mal im Büro, mal beim Kunden und mal auf der Baustelle arbeitet, hat nicht einen Arbeitsweg, sondern mehrere Strecken — und nur eine davon zählt für die Pendlerpauschale: der Weg zur <strong>ersten Tätigkeitsstätte</strong>, also zu dem Ort, dem Sie dauerhaft zugeordnet sind. Die Pendlerpauschale 2026 beträgt <strong>0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer</strong> der einfachen Strecke: Bei <strong>18 km und 138 Fahrtagen sind das 943,92&nbsp;€</strong> im Jahr, bei <strong>25 km und 92 Tagen 874&nbsp;€</strong>. Fahrten zu wechselnden Einsatzorten, die nicht die erste Tätigkeitsstätte sind, gehören <strong>nicht</strong> in diese Rechnung — sie werden getrennt erfasst, und dieser Artikel nennt für sie bewusst keinen Satz. Was wohin gehört, wie Sie Tage und Orte sauber trennen und wo die 4.500-€-Grenze und der Pauschbetrag von 1.230&nbsp;€ greifen, erklärt dieser Artikel. Die Ausfüllanleitung für die Anlage N steht in der verlinkten Übersicht und wird hier nicht wiederholt.</p>
+  </div>
+</section>
+
+<main class="container" id="inhalt">
+  <div class="section">
+    <div class="breadcrumbs"><a href="index.html">Start</a> › Pendlerpauschale bei wechselnden Einsatzorten 2026</div>
+    <div class="card article">
+<div class="toc">
+<strong>Inhalt</strong>
+<ul>
+<li><a href="#antwort">Die Antwort in Kürze</a></li>
+<li><a href="#begriff">Was wechselnde Einsatzorte bedeuten</a></li>
+<li><a href="#grundregel">Die Grundregel: Nur Wege zur ersten Tätigkeitsstätte zählen</a></li>
+<li><a href="#beispiele">Rechenbeispiele: Feste Basis plus Wechseltage</a></li>
+<li><a href="#zwei-orte">Zwei feste Orte: Eine Zeile je Tätigkeitsstätte</a></li>
+<li><a href="#kein-durchschnitt">Kein Durchschnitt, keine Vermischung</a></li>
+<li><a href="#grenzen">Die 4.500-€-Grenze und der 1.230-€-Pauschbetrag</a></li>
+<li><a href="#kombinationen">Kombinationen: Teilzeit, Homeoffice, Dienstwagen, Grenzgänger</a></li>
+<li><a href="#belege">Belege und Dokumentation: Einsatzplan statt Gedächtnis</a></li>
+<li><a href="#fehler">Die 5 häufigsten Fehler</a></li>
+<li><a href="#ausblick">Was 2027 bringt — und was nicht</a></li>
+<li><a href="#faq">Häufige Fragen</a></li>
+</ul>
+</div>
+
+<h2 id="antwort">Die Antwort in Kürze</h2>
+<p>Die Pendlerpauschale — amtlich Entfernungspauschale — hängt an drei Grössen: der <strong>einfachen Entfernung</strong> von der Wohnung zur ersten Tätigkeitsstätte, der <strong>Zahl der Tage</strong>, an denen tatsächlich dorthin gefahren wurde, und dem <strong>Satz von 0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer</strong> im Steuerjahr 2026. Bei wechselnden Einsatzorten ist die entscheidende Frage nicht, wie viele Kilometer Sie insgesamt gefahren sind, sondern: <strong>Wohin sind Sie an einem bestimmten Tag gefahren?</strong> Nur die Tage, an denen Sie zur ersten Tätigkeitsstätte gefahren sind — dem Ort, dem Sie dauerhaft zugeordnet sind —, zählen für die Pauschale, mit der Entfernung zu genau diesem Ort. Tage, an denen Sie zu einem wechselnden Einsatzort gefahren sind, der nicht Ihre erste Tätigkeitsstätte ist, gehören nicht in die Rechnung Entfernung × 0,38&nbsp;€ × Fahrtage: Sie werden getrennt erfasst und getrennt dokumentiert, und dieser Artikel nennt für sie bewusst keinen Satz, weil ihre Behandlung vom Einzelfall und den jeweils geltenden Regeln abhängt. Was dieser Artikel dagegen vollständig und nachrechenbar liefert, ist die Pauschale für die Wege zur ersten Tätigkeitsstätte — mit der Rechnung Entfernung × 0,38&nbsp;€ × Fahrtage, der 4.500-€-Grenze für alle, die kein eigenes Kraftfahrzeug nutzen, und dem Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€, über dem die Werbungskosten insgesamt erst steuerlich wirken. Wo die Angaben in der Steuererklärung hingehören, erklärt unsere Übersicht zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a> — die Ausfüllschritte selbst werden hier nicht wiederholt. Den Rechner selbst finden Sie auf der <a href="index.html">Startseite</a>.</p>
+
+<h2 id="begriff">Was wechselnde Einsatzorte bedeuten</h2>
+<p>Von wechselnden Einsatzorten spricht man, wenn der Arbeitsort nicht immer derselbe ist: Monteure, die von Baustelle zu Baustelle fahren, Pflegekräfte, die verschiedene Haushalte anfahren, Servicetechniker mit wechselnden Kundenterminen, Berater, die mal im eigenen Büro und mal beim Kunden arbeiten. Der entscheidende Punkt für die Pendlerpauschale ist dabei nicht, wie oft Sie unterwegs sind, sondern ob es einen Ort gibt, dem Sie <strong>dauerhaft zugeordnet</strong> sind — die sogenannte erste Tätigkeitsstätte. Das ist in der Regel der Betrieb, das Büro oder die Niederlassung, von der aus Sie arbeiten und zu der Sie regelmässig zurückkehren, auch wenn Sie zwischendurch an anderen Orten im Einsatz sind. Wer dagegen überhaupt keinen festen Ort hat und jeden Tag woanders arbeitet, hat unter Umständen gar keine erste Tätigkeitsstätte im Sinne der Pauschale — dann gibt es für die wechselnden Fahrten keine Entfernungspauschale nach dem Muster dieses Artikels, und die Tage werden nicht mit 0,38&nbsp;€ je Kilometer angesetzt. Ob ein Ort Ihre erste Tätigkeitsstätte ist, hängt von der dauerhaften Zuordnung ab, die sich in der Regel aus Arbeitsvertrag, Dienstplänen oder einer Arbeitgeberbescheinigung ergibt: Bewahren Sie diese Unterlagen auf, denn bei Nachfragen des Finanzamts ist genau diese Zuordnung der Punkt, an dem die Rechnung steht oder fällt. Wichtig ist auch die Abgrenzung zum <a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug und Wohnortwechsel</a>: Wer dauerhaft umzieht, rechnet ab dem Umzug mit der neuen Adresse, Zeitraum für Zeitraum. Wer dagegen die Wohnung behält und nur die Einsatzorte wechseln, rechnet weiterhin ab derselben Wohnung — aber eben nur für die Tage, an denen das Ziel die erste Tätigkeitsstätte war. Und wer wegen der Arbeit eine <a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Zweitwohnung</a> am Arbeitsort hat, rechnet den Weg ab der Wohnung, von der aus tatsächlich gefahren wurde — auch dort gilt: Nur der Weg zur ersten Tätigkeitsstätte zählt, und die Strecken werden nie vermischt.</p>
+
+<h2 id="grundregel">Die Grundregel: Nur Wege zur ersten Tätigkeitsstätte zählen</h2>
+<p>Für die Pauschale gelten bei wechselnden Einsatzorten dieselben drei Grössen wie für alle Pendler — nur die Tageszählung ist anspruchsvoller, weil nicht jeder Arbeitstag ein Pauschale-Tag ist. Erstens die <strong>einfache Entfernung</strong>: die kürzeste Strassenverbindung von der Wohnung zur ersten Tätigkeitsstätte, in vollen Kilometern — nicht Hin- und Rückweg, und nicht die tatsächlich gefahrene Strecke mit Umwegen. Zweitens die <strong>Zahl der Fahrtage</strong>: Es zählen nur Tage, an denen tatsächlich zur ersten Tätigkeitsstätte gefahren wurde — Urlaub, Krankheit und Homeoffice-Tage fallen heraus, und Tage, an denen Sie zu einem wechselnden Einsatzort gefahren sind, gehören nicht in diese Zählung, weil es sich dabei um Dienstreisen handelt, die nicht zur ersten Tätigkeitsstätte führen. Drittens der <strong>Satz von 0,38&nbsp;€</strong> ab dem ersten Kilometer, der seit 2026 einheitlich gilt; die alte Staffelung mit 0,30&nbsp;€ bis Kilometer 20 ist abgeschafft. Ein Wochenmuster zeigt, wie das im Alltag aussieht: Wer an drei Tagen pro Woche zur festen Arbeitsstätte fährt und an zwei Tagen zu wechselnden Einsatzorten unterwegs ist, zählt für die Pauschale nur die drei Tage — bei 22 km einfacher Entfernung und 132 Fahrtagen im Jahr (drei Tage pro Woche über 44 Wochen) ergibt das 1.103,52&nbsp;€ Pauschale, während die 88 Wechseltage in dieser Rechnung gar nicht vorkommen. Wer die Wechseltage mitzählen würde, käme auf 220 Tage und 1.839,20&nbsp;€ — eine Zahl, die mit den tatsächlich zur ersten Tätigkeitsstätte gefahrenen Wegen nichts mehr zu tun hat. Die Regel ist deshalb einfach zu merken, aber streng anzuwenden: <strong>Pauschale-Tage sind nur die Tage zur ersten Tätigkeitsstätte.</strong> Wie viele Arbeitstage Sie im Jahr 2026 ansetzen können, berechnet unser <a href="arbeitstage-berechnen.html">Arbeitstage-Rechner</a>; die Grundlagen zum neuen Satz stehen in unserer Übersicht zur <a href="pendlerpauschale-2026-neuerung.html">Pendlerpauschale-Neuerung 2026</a>.</p>
+
+<h2 id="beispiele">Rechenbeispiele: Feste Basis plus Wechseltage</h2>
+<p>Fünf Beispiele zeigen, wo die Pauschale landet, wenn nur die Tage zur ersten Tätigkeitsstätte zählen — die Wechseltage sind in jeder Zeile ausdrücklich ausgenommen und mit null angesetzt:</p>
+<table class="data">
+<tr><th>Weg zur ersten Tätigkeitsstätte (einfach)</th><th>Gefahrene Tage</th><th>Rechnung</th><th>Pendlerpauschale 2026</th></tr>
+<tr><td>18 km</td><td>138 Tage</td><td>18 × 138 × 0,38 €</td><td><strong>943,92 €</strong></td></tr>
+<tr><td>25 km</td><td>92 Tage</td><td>25 × 92 × 0,38 €</td><td><strong>874 €</strong></td></tr>
+<tr><td>20 km</td><td>140 Tage</td><td>20 × 140 × 0,38 €</td><td><strong>1.064 €</strong></td></tr>
+<tr><td>32 km</td><td>210 Tage</td><td>32 × 210 × 0,38 €</td><td><strong>2.553,60 €</strong></td></tr>
+<tr><td>24 km</td><td>225 Tage</td><td>24 × 225 × 0,38 €</td><td><strong>2.052 €</strong></td></tr>
+</table>
+<p>Pro Fahrtag gerechnet sind das 6,84&nbsp;€ bei 18 km, 9,50&nbsp;€ bei 25 km, 7,60&nbsp;€ bei 20 km, 12,16&nbsp;€ bei 32 km und 9,12&nbsp;€ bei 24 km. Zwei Lehren aus der Tabelle. Erstens: Wer nur an einem Teil der Woche zur festen Arbeitsstätte fährt, bleibt mit der Pauschale allein oft unter dem Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€ — mit 18 km und 138 Tagen (943,92&nbsp;€), mit 25 km und 92 Tagen (874&nbsp;€) und mit 20 km und 140 Tagen (1.064&nbsp;€) wirkt sie allein noch gar nicht steuermindernd; erst zusammen mit weiteren Werbungskosten wird sie wirksam. Mit 32 km und 210 Tagen (2.553,60&nbsp;€) liegt man 1.323,60&nbsp;€ über dem Pauschbetrag, das sind rund 397,08&nbsp;€ Steuerersparnis im Jahr bei einem beispielhaften Grenzsteuersatz von 30&nbsp;% — Ihr eigener Satz kann höher oder niedriger sein. Mit 24 km und 225 Tagen (2.052&nbsp;€) liegt man 822&nbsp;€ über dem Pauschbetrag, rund 246,60&nbsp;€ Steuerersparnis bei demselben beispielhaften Satz. Zweitens: Der Fehler, der bei wechselnden Einsatzorten am teuersten ist, ist die falsche Tageszahl. Wer alle Arbeitstage ansetzt — also auch die Tage, an denen er zu wechselnden Orten gefahren ist —, rechnet mit Wegen, die er so gar nicht zur ersten Tätigkeitsstätte gefahren ist, und die Pauschale stimmt nicht mehr mit der Wirklichkeit überein. Die Wechseltage gehören nicht in die Tageszählung der Pauschale: Sie werden getrennt dokumentiert, mit eigenem Datum und eigenem Ziel, und für sie nennt dieser Artikel bewusst keinen Satz. Wie die Tage gezählt werden, wenn ein Tag beide Ziele hat — morgens zur ersten Tätigkeitsstätte, danach weiter zu einem Einsatzort —, hängt vom Tagesablauf ab: Gezählt wird der Tag, an dem zur ersten Tätigkeitsstätte gefahren wurde, mit der Entfernung zu diesem Ort, und die Weiterfahrt zum Einsatzort gehört nicht in die Pauschale. Führen Sie deshalb den Kalender nach Zielen, nicht nach Anwesenheit: Ein Tag zählt für die Pauschale, wenn das Ziel die erste Tätigkeitsstätte war.</p>
+
+<h2 id="zwei-orte">Zwei feste Orte: Eine Zeile je Tätigkeitsstätte</h2>
+<p>Manche Arbeitnehmer haben nicht einen, sondern zwei feste Orte, denen sie dauerhaft zugeordnet sind — etwa zwei Niederlassungen, zwischen denen sie regelmässig wechseln, oder einen festen Bürotag und feste Tage in einer zweiten Betriebsstätte. Auch dann gilt die Grundregel, nur eben zweimal: Für jede Tätigkeitsstätte gibt es in der Anlage N eine eigene Zeile, mit eigener Entfernung und eigenen Fahrtagen, wie die <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Anlage-N-Übersicht</a> erklärt. Ein Beispiel zeigt das Prinzip: Wer an 110 Tagen im Jahr zu einem 15 km entfernten Standort fährt und an 70 Tagen zu einem 30 km entfernten Standort, rechnet 15 km × 110 Tage × 0,38&nbsp;€ = 627&nbsp;€ für den ersten Ort und 30 km × 70 Tage × 0,38&nbsp;€ = 798&nbsp;€ für den zweiten Ort — zusammen 1.425&nbsp;€ Pauschale im Jahr. Das sind 195&nbsp;€ über dem Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€, rund 58,50&nbsp;€ Steuerersparnis bei einem beispielhaften Grenzsteuersatz von 30&nbsp;%. Wichtig ist die Trennung: Die 110 Tage gehören zum ersten Ort und die 70 Tage zum zweiten — kein Tag wird doppelt gezählt, und keine Entfernung wird auf den falschen Ort angewendet. Wer dagegen an einem Tag beide Orte anfährt, zählt den Tag einmal, mit der Strecke, die für diesen Tag galt, und dokumentiert den Ablauf, statt denselben Tag in beiden Zeilen zu führen. Und wer zusätzlich an wechselnden Einsatzorten arbeitet, führt dafür eine dritte Liste — getrennt von beiden festen Orten, ohne Pauschale-Satz in diesem Artikel. Die Abgrenzung zu den <a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeitern</a> ist dabei einfach: Auch wer in Schichten an wechselnden Orten arbeitet, zählt die Tage aus dem Dienstplan, Ort für Ort — die Pauschale kennt keine Uhrzeit, und eine Fahrt um drei Uhr nachts zur ersten Tätigkeitsstätte zählt genauso wie eine Fahrt um acht Uhr morgens.</p>
+
+<h2 id="kein-durchschnitt">Kein Durchschnitt, keine Vermischung</h2>
+<p>Der häufigste Rechenfehler bei wechselnden Einsatzorten ist der Durchschnitt: Man nimmt die Entfernungen zu allen Orten, bildet den Mittelwert und rechnet damit das ganze Jahr. Das ist falsch, und zwar aus demselben Grund wie beim <a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug mitten im Jahr</a>: Entscheidend ist, wohin an jedem einzelnen Tag tatsächlich gefahren wurde. Die korrekte Rechnung trennt die Orte und die Tage: Tage zur ersten Tätigkeitsstätte mit der Entfernung zu diesem Ort, Tage zu einem zweiten festen Ort mit dessen Entfernung — und Wechseltage getrennt davon, ohne Pauschale. Ein Beispiel mit ungleicher Verteilung zeigt, warum der Durchschnitt täuscht: Wer an 180 Tagen 18 km zur ersten Tätigkeitsstätte fährt und an 50 Tagen 40 km zu einem zweiten festen Ort, rechnet 18 km × 180 Tage × 0,38&nbsp;€ = 1.231,20&nbsp;€ plus 40 km × 50 Tage × 0,38&nbsp;€ = 760&nbsp;€, zusammen 1.991,20&nbsp;€. Mit dem Durchschnitt von 29 km über alle 230 Tage käme man dagegen auf 2.534,60&nbsp;€ — also 543,40&nbsp;€ mehr, für Wege, die so nie gefahren wurden. Die Regel aus dem Umzugs-Beitrag gilt deshalb auch hier: <strong>Jeder Ort mit seinen eigenen Tagen, jede Strecke mit ihrer eigenen Entfernung.</strong> Wer in <a href="pendlerpauschale-teilzeit-2026.html">Teilzeit</a> arbeitet und nur an manchen Tagen zur ersten Tätigkeitsstätte fährt, zählt ohnehin nur die tatsächlich gefahrenen Tage — die Tageszahl folgt den Fahrten, nicht den Wochenstunden im Vertrag. Und wer mitten im Jahr den festen Ort wechselt, etwa weil die Abteilung umzieht oder die Zuordnung sich ändert, rechnet jeden Zeitraum für sich: Die Trennlinie ist der erste Arbeitstag, an dem zum neuen Ort gefahren wurde, nicht das Datum der internen Mitteilung.</p>
+
+<h2 id="grenzen">Die 4.500-€-Grenze und der 1.230-€-Pauschbetrag</h2>
+<p>Zwei Grenzen bestimmen, was von der Pauschale am Ende ankommt — und beide gelten für Wege zur ersten Tätigkeitsstätte genauso wie für jeden anderen Arbeitsweg, weil sie am Verkehrsmittel und an den gesamten Werbungskosten hängen, nicht an der Zahl der Einsatzorte. Die erste ist die <strong>4.500-€-Obergrenze</strong>: Wer kein eigenes Kraftfahrzeug nutzt — also mit Bus und Bahn, mit dem Fahrrad oder als Mitfahrer unterwegs ist —, kann die Pauschale nur bis zu 4.500&nbsp;€ im Jahr ansetzen. Ausnahme: Sind die tatsächlichen Kosten für öffentliche Verkehrsmittel höher als 4.500&nbsp;€, dürfen die tatsächlichen Kosten angesetzt werden. Autofahrer sind von der Grenze nicht betroffen. Bei wechselnden Einsatzorten wird die Grenze in der Praxis selten erreicht, weil nur die Tage zur ersten Tätigkeitsstätte zählen — 32 km an 210 Tagen ergeben 2.553,60&nbsp;€, weit unter 4.500&nbsp;€ —, aber wer eine weit entfernte erste Tätigkeitsstätte hat und fast jeden Tag dorthin fährt, sollte die Grenze im Blick behalten: 50 km an 240 Tagen ergeben 4.560&nbsp;€, also 60&nbsp;€ über der Grenze, und für alle ohne eigenes Kraftfahrzeug greift dann die Obergrenze von 4.500&nbsp;€. Die Details für Bus und Bahn stehen in unserem Beitrag zur <a href="pendlerpauschale-oepnv-monatsticket-2026.html">Pendlerpauschale mit ÖPNV und Monatsticket 2026</a>, die Regeln für Mitfahrer im Beitrag zur <a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft</a>. Die zweite Grenze ist der <strong>Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€</strong>: Dieser Betrag wird jedem Arbeitnehmer automatisch gewährt, ohne dass etwas eingetragen werden muss. Die Werbungskosten wirken sich erst steuermindernd aus, wenn sie insgesamt über 1.230&nbsp;€ liegen. Das ist bei wechselnden Einsatzorten besonders wichtig, weil die Pauschale für die Tage zur ersten Tätigkeitsstätte allein oft unter dieser Schwelle bleibt — 943,92&nbsp;€, 874&nbsp;€ und 1.064&nbsp;€ in den Beispielen oben —, während die gesamten Werbungskosten die Schwelle deutlich überschreiten können. Die Pauschale und die übrigen Werbungskosten werden also getrennt berechnet, aber gemeinsam betrachtet, wenn es darum geht, ob die Schwelle überschritten ist. Ein Beispiel zur Einordnung mit einem beispielhaften Grenzsteuersatz von 30&nbsp;%: Wer nur die Pauschale von 2.553,60&nbsp;€ als Werbungskosten hat, liegt 1.323,60&nbsp;€ über dem Pauschbetrag, rund 397,08&nbsp;€ Steuerersparnis im Jahr. Wer dagegen mit 18 km und 138 Tagen nur auf 943,92&nbsp;€ kommt und keine weiteren Werbungskosten hat, spart durch die Pauschale allein nichts — erst zusammen mit anderen Werbungskosten wird sie wirksam.</p>
+
+<h2 id="kombinationen">Kombinationen: Teilzeit, Homeoffice, Dienstwagen, Grenzgänger</h2>
+<p>Der Alltag mit wechselnden Einsatzorten ist selten ein reiner Fall — und für jede Kombination gelten die Grundregeln, aber mit einer eigenen Wendung. Wer in <a href="pendlerpauschale-teilzeit-2026.html">Teilzeit</a> arbeitet und nur an zwei oder drei Tagen pro Woche zur ersten Tätigkeitsstätte fährt, rechnet die Pauschale nur für die Tage, an denen er tatsächlich gefahren ist: Die Tageszahl folgt den Fahrten, nicht dem Vertrag — bei 18 km und 138 gefahrenen Tagen ergibt das 943,92&nbsp;€, während 18 km an 220 Tagen 1.504,80&nbsp;€ ergeben würden, wenn alle Tage zur ersten Tätigkeitsstätte führen würden. Wer an manchen Tagen von zu Hause aus im <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice</a> arbeitet, setzt für diese Tage keine Pendlerpauschale an: Homeoffice-Tage sind keine Fahrtage, egal ob der Einsatzort an diesem Tag gewechselt hätte oder nicht — für diese Tage gibt es die Homeoffice-Pauschale, nicht die Pendlerpauschale, und die Details stehen im verlinkten Homeoffice-Beitrag. Wer einen <a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen</a> nutzt, beachtet die eigenen Regeln für Dienstwagen, die in dem verlinkten Beitrag stehen und hier nicht wiederholt werden: Die Pauschale steht auch mit Dienstwagen zu und mindert den steuerpflichtigen Vorteil aus den Arbeitswegen als Werbungskosten, wie der Dienstwagen-Beitrag im Detail erklärt — und das gilt auch für die Tage, an denen mit dem Dienstwagen zur ersten Tätigkeitsstätte gefahren wurde. Wer in einer <a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft</a> zur ersten Tätigkeitsstätte mitfährt, setzt weiterhin die eigene Strecke und die eigenen Tage an — auch dann, wenn die gemeinsame Strecke erst ab einem Treffpunkt beginnt: Jeder rechnet ab seiner eigenen Wohnung, und die 4.500-€-Grenze gilt für Mitfahrer genauso wie für ÖPNV-Fahrer, weil kein eigenes Kraftfahrzeug genutzt wird. Wer als <a href="pendlerpauschale-azubis-studenten-2026.html">Auszubildender oder Student</a> zwischen Berufsschule, Betrieb und wechselnden Einsatzorten pendelt, trennt die Ziele genauso: Nur die Wege zur ersten Tätigkeitsstätte zählen für die Pauschale, die Wege zur Berufsschule und zu wechselnden Orten gehören in andere Kategorien, die im verlinkten Beitrag erklärt werden. Und wer als <a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger</a> im Ausland wohnt und in Deutschland an wechselnden Orten arbeitet, unterliegt eigenen grenzüberschreitenden Regeln — die Details stehen im verlinkten Grenzgänger-Beitrag. Wer ein <a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch</a> führt, braucht es für die Pauschale allein nicht: Das Fahrtenbuch im steuerlichen Sinne ist ein lückenloses Protokoll aller Fahrten mit einem Dienstwagen. Was Pendler mit wechselnden Einsatzorten dagegen sehr wohl brauchen, ist ein einfacher Fahrtage-Nachweis je Ziel — Dienstplan, Kalender oder eine kurze Liste mit Datum, Zielort und Strecke —, der bei Nachfragen des Finanzamts schützt. Den vollständigen Vergleich zwischen Fahrtenbuch und Pauschale finden Sie in unserem Artikel zum <a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch im Vergleich zur Pauschale</a>.</p>
+
+<h2 id="belege">Belege und Dokumentation: Einsatzplan statt Gedächtnis</h2>
+<p>Die Pendlerpauschale selbst braucht keine Tank- oder Ticketbelege: Sie deckt die Kosten pauschal ab, unabhängig vom Verkehrsmittel. Bei wechselnden Einsatzorten kommt aber eine andere Nachweisfrage hinzu: Kann man belegen, an welchem Tag wohin gefahren wurde — und welcher Ort die erste Tätigkeitsstätte war? Das Finanzamt kann bei Rückfragen wissen wollen, ab wann welche Entfernung galt und an welchen Tagen das Ziel die erste Tätigkeitsstätte war. Deshalb lohnt es sich, wenige Unterlagen aufzubewahren, die die Zuordnung und die Tageszählung belegen: den Arbeitsvertrag, Dienstpläne oder eine Arbeitgeberbescheinigung, aus denen die dauerhafte Zuordnung hervorgeht, sowie einen einfachen Kalender, in dem die Fahrtage je Ziel festgehalten sind. Auch eine kurze Notiz zum Wechsel der Zuordnung — der erste Arbeitstag, an dem zum neuen Ort gefahren wurde — hilft am Jahresende, die Trennlinie nicht mehr raten zu müssen. Die Entfernung selbst sollte nachvollziehbar sein: Die kürzeste Strassenverbindung zwischen der Wohnung und der jeweiligen ersten Tätigkeitsstätte lässt sich mit einem Routenplaner nachvollziehen; ein Ausdruck oder eine Notiz dazu genügt in der Regel als Gedächtnisstütze — für jeden festen Ort getrennt. Wer öffentliche Verkehrsmittel nutzt und statt der Pauschale die tatsächlichen Kosten ansetzen will, braucht dafür die Belege — Tickets und Abonnements —, wie der Beitrag zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen 2026</a> im Detail erklärt. Für die reine Entfernungspauschale gilt das nicht: Hier zählen Entfernung und Tage, und die Belege dienen dazu, die Zuordnung und die Tageszählung bei Rückfragen belegen zu können. Drei praktische Punkte helfen dabei. Erstens: Führen Sie getrennte Listen — eine für die Tage zur ersten Tätigkeitsstätte, eine für die Tage zu jedem weiteren festen Ort, eine für die Wechseltage —, statt alle Strecken in einem Kalender zu vermischen. Zweitens: Tragen Sie die Listen laufend ein, Monat für Monat, statt sie am Jahresende aus dem Gedächtnis zu rekonstruieren. Drittens: Bewahren Sie die Unterlagen zur Zuordnung zusammen mit dem Kalender auf, damit die Trennung zwischen den Zielen auch Monate später noch nachvollziehbar ist. Die Fristen für die Abgabe und die Belege, die man aufbewahren sollte, stehen in unserer Übersicht zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen 2026</a>; die Anleitung zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a> erklärt, wo die Angaben hingehören.</p>
+
+<h2 id="fehler">Die 5 häufigsten Fehler</h2>
+<p><strong>1. Alle Arbeitstage angesetzt, auch die Wechseltage.</strong> Die Pauschale folgt den Fahrten zur ersten Tätigkeitsstätte. Wer alle 220 Arbeitstage ansetzt, obwohl nur 138 davon zur ersten Tätigkeitsstätte führten, rechnet mit Wegen, die er so nicht gefahren ist — und die Pauschale stimmt nicht mehr mit der Wirklichkeit überein.</p>
+<p><strong>2. Wechseltage mit 0,38 € je Kilometer in die Pauschale eingerechnet.</strong> Fahrten zu wechselnden Einsatzorten, die nicht die erste Tätigkeitsstätte sind, gehören nicht in die Rechnung Entfernung × 0,38&nbsp;€ × Fahrtage. Sie werden getrennt erfasst und getrennt dokumentiert; dieser Artikel nennt für sie keinen Satz.</p>
+<p><strong>3. Entfernungen gemittelt.</strong> Der Durchschnitt aus den Entfernungen zu allen Orten entspricht keiner tatsächlich gefahrenen Strecke. Rechnen Sie jeden Ort mit seinen eigenen Tagen — erste Tätigkeitsstätte mit ihren Tagen, zweiter fester Ort mit seinen Tagen, Wechseltage getrennt davon.</p>
+<p><strong>4. Homeoffice-Tage und Dienstreisen mitgezählt.</strong> An Homeoffice-Tagen gibt es keine Pendlerpauschale — dafür die Homeoffice-Pauschale. Und Dienstreisen, bei denen nicht zur ersten Tätigkeitsstätte gefahren wurde, zählen ebenfalls nicht als Pauschale-Tage. Wer sie mitzählt, übertreibt die Fahrtage und wird bei einer Prüfung nachgefragt.</p>
+<p><strong>5. Nur eine Zeile für mehrere feste Orte geführt.</strong> Für jede Tätigkeitsstätte gibt es in der Anlage N eine eigene Zeile mit eigener Entfernung und eigenen Fahrtagen. Wer zwei feste Orte in einer Zeile zusammenfasst, vermischt Entfernungen und Tage, die getrennt gehören — und verliert bei Nachfragen den Überblick, welcher Tag wohin führte.</p>
+
+<h2 id="ausblick">Was 2027 bringt — und was nicht</h2>
+<p>Zum Steuerjahr 2027 gibt es Stand November 2026 <strong>keine festen Regeln</strong>: Weder ein neuer Kilometersatz noch eine Änderung der Entfernungspauschale oder der 4.500-€-Grenze ist beschlossen. Wer im Internet einen „Pendlerpauschale 2027"-Satz findet, sollte misstrauisch sein — bis der Gesetzgeber etwas beschliesst, gibt es keinen neuen Satz, auf den man sich verlassen könnte. Das gilt für Pendler mit wechselnden Einsatzorten genauso wie für alle anderen: Planen Sie Ihre Steuererklärung 2026 mit dem Satz von 0,38&nbsp;€ und der Grenze von 4.500&nbsp;€, und rechnen Sie für 2027 erst dann mit etwas Neuem, wenn es offiziell verkündet wird. Wir aktualisieren unsere Übersicht, sobald der Gesetzgeber die Regeln für 2027 festlegt — die bestehende Übersicht zur <a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a> wird dann angepasst. Bis dahin gilt: Wer seine Fahrten sauber dokumentiert — Zielort, Entfernung, Fahrtage, getrennt nach erster Tätigkeitsstätte und wechselnden Einsatzorten —, hat 2027 deutlich weniger Arbeit, egal welcher Satz dann gilt.</p>
+
+</div>
+
+</div>
+<h2 id="faq">Häufige Fragen</h2>
+<details>
+<summary>Kann ich die Pendlerpauschale für Fahrten zu wechselnden Einsatzorten ansetzen?</summary>
+<p>Nur für Wege zur ersten Tätigkeitsstätte: Die Entfernungspauschale von 0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer gilt für den Weg zwischen Wohnung und erster Tätigkeitsstätte. Fahrten zu wechselnden Orten, die nicht die erste Tätigkeitsstätte sind, werden nicht in die Pauschale eingerechnet; dieser Artikel nennt dafür bewusst keinen Satz.</p>
+</details>
+<details>
+<summary>Was ist die erste Tätigkeitsstätte, wenn ich an mehreren Orten arbeite?</summary>
+<p>Die Tätigkeitsstätte, der Sie dauerhaft zugeordnet sind. Wer regelmässig an verschiedenen Orten arbeitet, muss die Wege getrennt erfassen: Für jede Tätigkeitsstätte gibt es in der <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Anlage N</a> eine eigene Zeile mit eigener Entfernung und eigenen Fahrtagen.</p>
+</details>
+<details>
+<summary>Wie viele Tage darf ich ansetzen, wenn ich nur an manchen Tagen zur festen Arbeitsstätte fahre?</summary>
+<p>Nur die Tage, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind. Urlaub, Krankheit, Homeoffice-Tage und Dienstreisen zu anderen Orten zählen nicht mit. Beispiel: 18 km an 138 Tagen ergeben 943,92&nbsp;€ Pauschale im Jahr.</p>
+</details>
+<details>
+<summary>Wo trage ich die Pendlerpauschale bei wechselnden Einsatzorten in der Steuererklärung ein?</summary>
+<p>Die Pendlerpauschale gehört in die <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Anlage N</a>, mit einfacher Entfernung, Fahrtagen und Verkehrsmittel je erster Tätigkeitsstätte. Die genaue Anleitung steht in der Anlage-N-Übersicht und wird hier nicht wiederholt. Für 2027 ist Stand November 2026 noch kein neuer Satz festgelegt.</p>
+</details>
+
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="34" height="34">PendlerRechner</div>
+        <p>Der unabhängige Pendlerpauschale-Rechner für 2026: Entfernungspauschale berechnen, Neuregelung verstehen, Steuerersparnis schätzen.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Ratgeber</h4>
+        <ul>
+          <li><a href="index.html">Pendlerpauschale-Rechner</a></li>
+          <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+          <li><a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a></li>
+          <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+          <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+          <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+          <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+          <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug: Wohnortwechsel 2026</a></li>
+          <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+          <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+          <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+          <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+          <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+          <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+          <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+          <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+          <li><a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung: Anlage N</a></li>
+          <li><a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a></li>
+          <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="jahr">2026</span> PendlerRechner. Alle Rechte vorbehalten.</span>
+      <span>Unverbindliche Schätzung – keine Steuerberatung.</span>
+    </div>
+  </div>
+</footer>
+<div class="disclaimer-strip">Alle Berechnungen sind unverbindlich und ohne Gewähr – keine Steuerberatung.</div>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <div class="container">
+    <p>Wir verwenden nur technisch notwendige Speicherung (z.&nbsp;B. Ihre Cookie-Auswahl). Es findet kein Tracking statt. Details in der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.</p>
+    <div class="btn-row" style="margin-top:0">
+      <button class="btn" id="cookie-accept">Alle akzeptieren</button>
+      <button class="btn btn-ghost" id="cookie-necessary">Nur notwendige</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
