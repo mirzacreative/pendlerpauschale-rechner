@@ -1,0 +1,363 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/pendlerpauschale-rechner
+  Target filename: pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html
+  Target URL: https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html
+  Post-upload steps (for the publisher): add the URL to sitemap.xml (lastmod 2026-11-30), link it from index.html (guide section), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: this draft follows the site's existing template (pendlerpauschale-wechselnde-einsatzorte-2026.html). 2026 rate 0,38 EUR/km from the first kilometre; Homeoffice-Pauschale 6 EUR/day; Arbeitnehmer-Pauschbetrag 1.230 EUR; 4.500 EUR cap for non-car users with the actual-ticket-costs exception; 220-230 days guideline; only days actually travelled to the erste Tatigkeitsstatte count — all verified against the LIVE Arbeitstage page (arbeitstage-berechnen.html: 365-104=261 weekdays, minus Urlaub 30, Feiertage 10, Krankheit 5 = 216 days; minus 92 Homeoffice days = 124 days) and the LIVE Homeoffice page (homeoffice-pendlerpauschale-2026.html: one day one allowance, 6 EUR/day, 46/92/138 days = 276/552/828 EUR, 1.230 EUR threshold, 4.500 EUR cap), both fetched live 2026-11-30; the filing guide itself is linked, NOT repeated. NO 2027 rate is stated anywhere. No tax figures beyond the site's own published rules: day-type classification applies only the site's published principle (only days actually travelled count; one day, one allowance) to day types, with ambiguous cases flagged to check. All worked examples recomputed in Python with half-up rounding: 25 km x 216 days x 0,38 EUR = 2.052 EUR; 25 km x 124 x 0,38 EUR = 1.178 EUR + 92 x 6 EUR = 552 EUR = 1.730 EUR (500 EUR over the 1.230 EUR Pauschbetrag = 150 EUR at an illustrative 30% marginal rate); 30 km x 138 x 0,38 EUR = 1.573,20 EUR + 552 EUR = 2.125,20 EUR (895,20 EUR over = 268,56 EUR at 30%); 20 km x 216 x 0,38 EUR = 1.641,60 EUR; 25 km x 221 = 2.099,50 EUR; 25 km x 246 = 2.337 EUR; 5 sick days x 9,50 EUR = 47,50 EUR; 30 sick days = 285 EUR; 92 forgotten Homeoffice days = 874 EUR overstated. Anti-cannibalization CHECK (strong) 2026-11-30: live sitemap.xml fetched (25 entries, last pendlerpauschale-wechselnde-einsatzorte-2026.html 2026-11-28); Arbeitstage page covers the counting FORMULA and typical values, Homeoffice page covers the combination rule and Anlage N filing, Fristen/Belege covers deadlines/proof, Teilzeit covers pro-rata counting, Schichtarbeiter covers roster-based counting — NONE classifies individual day types (sick/vacation/half-days/business trips/training days) or gives the three-bucket rule; this post links all five and does not repeat the filing guide. No substitution — queued filename kept.
+  Keyword basis: gap hypothesis (no measured Search Console numbers supplied for this keyword).
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendlerpauschale: Krankheit, Urlaub, Homeoffice (2026)</title>
+<meta name="description" content="Krankheit, Urlaub oder Homeoffice: Welche Tage zählen für die Pendlerpauschale 2026? Tages-Regel, 0,38 € pro Kilometer, Beispiele und Checkliste.">
+<meta name="keywords" content="pendlerpauschale krankheit urlaub homeoffice, welche tage zählen pendlerpauschale, pendlerpauschale krankheitstage, pendlerpauschale urlaubstage, arbeitstage zählen 2026">
+<link rel="canonical" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">
+<link rel="alternate" hreflang="de" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e1a3a">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PendlerRechner">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Pendlerpauschale: Krankheit, Urlaub, Homeoffice (2026)">
+<meta property="og:description" content="Krankheit, Urlaub oder Homeoffice: Nur tatsächlich gefahrene Tage zählen für die Pendlerpauschale 2026 — mit Tages-Übersicht, 0,38 € pro Kilometer und Checkliste.">
+<meta property="og:url" content="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pendlerpauschale: Krankheit, Urlaub, Homeoffice (2026)">
+<meta name="twitter:description" content="Welche Tage zählen für die Pendlerpauschale 2026? Krankheit, Urlaub und Homeoffice richtig einsortieren — mit Beispielen und Checkliste.">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/#website",
+      "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/",
+      "name": "PendlerRechner",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html#article",
+      "headline": "Pendlerpauschale: Krankheit, Urlaub, Homeoffice (2026)",
+      "description": "Pendlerpauschale: Krankheit, Urlaub, Homeoffice (2026): Was die 0,38-€-Pauschale abdeckt, was getrennt läuft und wie Sie Tage und Orte sauber trennen.",
+      "inLanguage": "de",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pendlerpauschale: Krankheit, Urlaub, Homeoffice (2026)",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Zählen Krankheitstage für die Pendlerpauschale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Krankheitstage, an denen Sie zu Hause geblieben sind, sind keine Pendeltage: Sie sind an diesen Tagen nicht zur ersten Tätigkeitsstätte gefahren. Sie werden von der Tageszahl abgezogen, zusammen mit Urlaub und Feiertagen — im Beispiel der Arbeitstage-Übersicht 5 Krankheitstage. Wer trotz Krankheit gefahren ist, zählt den Tag als Pendeltag, denn entscheidend ist die tatsächlich zurückgelegte Fahrt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zählen Urlaubstage und Feiertage für die Pendlerpauschale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Urlaubstage zählen nie als Pendeltage, und Feiertage, die auf einen Werktag fallen, werden ebenfalls abgezogen — je nach Bundesland 9 bis 13 Tage. Brückentage, die Sie als Urlaub nehmen, zählen wie Urlaubstage. Im Beispiel: 261 Werktage minus 30 Urlaubstage minus 10 Feiertage minus 5 Krankheitstage ergeben 216 Tage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was gilt an einem halben Tag — vormittags im Büro, nachmittags im Homeoffice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der Tag zählt als Pendeltag, denn Sie sind an diesem Tag zur ersten Tätigkeitsstätte gefahren. Es gilt: ein Tag, eine Pauschale — die Homeoffice-Pauschale von 6 € gibt es für denselben Tag nicht dazu. Die Pauschale kennt keine halben Tage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zählen Dienstreisen zu Kunden als Pendeltage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Tage, an denen Sie statt zur ersten Tätigkeitsstätte zu einem wechselnden Einsatzort gefahren sind, zählen nicht als Pendeltage und werden getrennt erfasst. Wer zuerst zur ersten Tätigkeitsstätte fährt und von dort weiter zum Kunden, zählt den Tag mit der Strecke zur ersten Tätigkeitsstätte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Tage darf ich höchstens ansetzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das Finanzamt akzeptiert in der Regel bis zu 230 Tage ohne nähere Prüfung; darüber hinaus sollten Sie Ihre Angaben belegen können, etwa mit einer Arbeitgeberbescheinigung oder Dienstplänen. Als Faustformel gelten für Vollzeitbeschäftigte 220 bis 230 Arbeitstage pro Jahr. Für 2027 ist Stand November 2026 noch kein neuer Satz festgelegt."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="38" height="38">PendlerRechner</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Rechner</a></li>
+        <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+        <li><a href="pendlerpauschale-2027.html">Pauschale 2027</a></li>
+        <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+        <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+        <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+        <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+        <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug 2026</a></li>
+        <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+        <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+        <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+        <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+        <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+        <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+          <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+        <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html" class="active">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+        <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+        <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+        <li><a href="arbeitstage-berechnen.html">Arbeitstage</a></li>
+        <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <span class="badge">KRANKHEIT · URLAUB · HOMEOFFICE · 2026</span>
+    <h1>Pendlerpauschale bei Krankheit, Urlaub und Homeoffice: Welche Tage zählen 2026?</h1>
+    <p class="lead">Krankheit, Urlaub oder Homeoffice — an welchen Tagen zählt die Fahrt zur Arbeit für die Pendlerpauschale? Nur an Tagen, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind: <strong>Urlaubs-, Krankheits- und Feiertage zählen nicht</strong>, Homeoffice-Tage bringen stattdessen die <strong>Homeoffice-Pauschale von 6&nbsp;€</strong>. Mit dem Satz von <strong>0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer</strong> sind 216 gefahrene Tage bei 25 km <strong>2.052&nbsp;€</strong> im Jahr. Diese Übersicht sortiert jeden Tagestyp in den richtigen Korb — mit Rechenbeispielen, Checkliste und den häufigsten Fehlern. Die Ausfüllanleitung für die Anlage N steht in der verlinkten Übersicht und wird hier nicht wiederholt.</p>
+  </div>
+</section>
+
+<main class="container" id="inhalt">
+  <div class="section">
+    <div class="breadcrumbs"><a href="index.html">Start</a> › Krankheit, Urlaub und Homeoffice: welche Tage zählen?</div>
+    <div class="card article">
+<div class="toc">
+<strong>Inhalt</strong>
+<ul>
+<li><a href="#antwort">Die Antwort in Kürze</a></li>
+<li><a href="#regel">Die Tages-Regel: Ein Tag, eine Pauschale</a></li>
+<li><a href="#tabelle">Welche Tage zählen? Die Übersicht</a></li>
+<li><a href="#krankheit">Krankheitstage: Was abgezogen wird</a></li>
+<li><a href="#urlaub">Urlaub, Feiertage und Brückentage</a></li>
+<li><a href="#homeoffice">Homeoffice-Tage: 6 € statt Pendlerpauschale</a></li>
+<li><a href="#beispiele">Rechenbeispiele: 216 Tage, Hybrid und 30 km</a></li>
+<li><a href="#sonderfaelle">Sonderfälle: Halbe Tage, Dienstreisen, Fortbildung</a></li>
+<li><a href="#checkliste">Die Zähl-Checkliste für das Jahr</a></li>
+<li><a href="#grenzen">Grenzen: 4.500 € und der Pauschbetrag von 1.230 €</a></li>
+<li><a href="#fehler">Die 5 häufigsten Fehler beim Tagezählen</a></li>
+<li><a href="#ausblick">Was 2027 bringt — und was nicht</a></li>
+<li><a href="#faq">Häufige Fragen</a></li>
+</ul>
+</div>
+
+<h2 id="antwort">Die Antwort in Kürze</h2>
+<p>Für die Pendlerpauschale 2026 zählt nur, was wirklich gefahren wurde: <strong>Jeder Tag, an dem Sie den Weg zwischen Wohnung und erster Tätigkeitsstätte tatsächlich zurückgelegt haben, zählt — jeder andere Tag zählt nicht.</strong> Krankheitstage, Urlaubstage und Feiertage sind deshalb keine Pendeltage, und Homeoffice-Tage sind ebenfalls keine Pendeltage: Für sie gibt es stattdessen die Homeoffice-Pauschale von 6&nbsp;€ pro Tag. Die Regel dahinter ist einfach und steht in allen Beiträgen dieser Website: <strong>Ein Tag, eine Pauschale</strong> — ein Tag ist entweder ein Pendeltag oder ein Homeoffice-Tag, niemals beides, und ein Tag, an dem Sie weder gefahren sind noch von zu Hause gearbeitet haben, bringt keine der beiden Pauschalen. Der Satz 2026 beträgt <strong>0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer</strong> der einfachen Strecke. Bei 25 km und 216 tatsächlich gefahrenen Tagen sind das <strong>2.052&nbsp;€</strong> Pendlerpauschale im Jahr; bei 25 km und 124 Pendeltagen plus 92 Homeoffice-Tagen sind es <strong>1.178&nbsp;€ plus 552&nbsp;€, zusammen 1.730&nbsp;€</strong> Werbungskosten. Wie Sie auf Ihre Tageszahl kommen, zeigt unser <a href="arbeitstage-berechnen.html">Arbeitstage-Rechner</a> — die Formel 365 minus Wochenenden minus Urlaub minus Feiertage minus Krankheitstage steht dort. Dieser Artikel beantwortet die Frage, die danach kommt: <strong>Welche einzelnen Tage gehören in die Zählung, und welche nicht?</strong> Die Ausfüllanleitung für die Anlage N steht in der verlinkten Übersicht zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a> und wird hier nicht wiederholt. Den Rechner selbst finden Sie auf der <a href="index.html">Startseite</a>.</p>
+
+<h2 id="regel">Die Tages-Regel: Ein Tag, eine Pauschale</h2>
+<p>Die Pendlerpauschale — amtlich Entfernungspauschale — hängt an drei Grössen: der einfachen Entfernung, der Zahl der tatsächlich gefahrenen Tage und dem Satz von 0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer. Die Tageszahl ist dabei die Grösse, bei der die meisten Fehler passieren, weil sie nicht im Arbeitsvertrag steht, sondern sich aus dem gelebten Jahr ergibt. Die Regel, nach der jeder einzelne Tag einsortiert wird, lautet: <strong>Gefahren oder nicht gefahren — und wenn nicht gefahren, von zu Hause gearbeitet oder nicht?</strong> Daraus ergeben sich drei Körbe, in die jeder Kalendertag des Jahres fällt. Erstens die <strong>Pendeltage</strong>: Tage, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind — nur sie zählen für die Pendlerpauschale, mit der Entfernung zu genau diesem Ort. Zweitens die <strong>Homeoffice-Tage</strong>: Tage, an denen Sie überwiegend zu Hause gearbeitet haben und nicht zur ersten Tätigkeitsstätte gefahren sind — für sie gilt die Homeoffice-Pauschale von 6&nbsp;€ pro Tag, wie der <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice-Beitrag</a> im Detail erklärt. Drittens die <strong>Weder-noch-Tage</strong>: Urlaub, Krankheit, Feiertage und alle anderen Tage, an denen Sie weder gefahren sind noch von zu Hause gearbeitet haben — sie bringen keine der beiden Pauschalen und werden von der Tageszahl abgezogen. Das Finanzamt akzeptiert in der Regel bis zu 230 Tage ohne nähere Prüfung; darüber hinaus sollten Sie Ihre Angaben belegen können, wie die <a href="arbeitstage-berechnen.html">Arbeitstage-Übersicht</a> erklärt. Als Faustformel gelten für Vollzeitbeschäftigte 220 bis 230 Arbeitstage pro Jahr — doch die exakte Zahl hängt von Ihrem Urlaubsanspruch, Ihrem Bundesland und Ihrem Arbeitsmodell ab. Entscheidend ist deshalb nicht die Faustformel, sondern Ihre eigene Zählung: Jeder Tag wird einmal einsortiert, und die Summe der Pendeltage ergibt, zusammen mit der Entfernung, Ihre Pauschale. Wer die drei Körbe sauber trennt, hat am Jahresende eine Zahl, die er belegen kann — und vermeidet den teuersten Fehler überhaupt: Tage zu zählen, an denen gar nicht gefahren wurde.</p>
+
+<h2 id="tabelle">Welche Tage zählen? Die Übersicht</h2>
+<p>Die folgende Übersicht sortiert die Tagesarten, die im Arbeitsalltag vorkommen, in die drei Körbe. Sie ersetzt keine Einzelfallprüfung — im Zweifel gilt die Grundregel: Nur wer tatsächlich gefahren ist, zählt den Tag als Pendeltag.</p>
+<table class="data">
+<tr><th>Tagesart</th><th>Pendeltag?</th><th>Homeoffice-Tag?</th><th>Was gilt</th></tr>
+<tr><td>Normaler Arbeitstag, zur ersten Tätigkeitsstätte gefahren</td><td><strong>Ja</strong></td><td>Nein</td><td>0,38&nbsp;€ je km, einfache Strecke</td></tr>
+<tr><td>Urlaubstag</td><td>Nein</td><td>Nein</td><td>Keine Pauschale, Tag wird abgezogen</td></tr>
+<tr><td>Krankheitstag (zu Hause geblieben)</td><td>Nein</td><td>Nein</td><td>Keine Pauschale, Tag wird abgezogen</td></tr>
+<tr><td>Feiertag an einem Werktag</td><td>Nein</td><td>Nein</td><td>Keine Pauschale, Tag wird abgezogen</td></tr>
+<tr><td>Brückentag, als Urlaub genommen</td><td>Nein</td><td>Nein</td><td>Wie ein Urlaubstag, Tag wird abgezogen</td></tr>
+<tr><td>Homeoffice-Tag (überwiegend zu Hause gearbeitet)</td><td>Nein</td><td><strong>Ja</strong></td><td>6&nbsp;€ Homeoffice-Pauschale</td></tr>
+<tr><td>Halber Tag: vormittags im Büro, nachmittags zu Hause</td><td><strong>Ja</strong></td><td>Nein</td><td>Gefahren zählt: ein Tag, eine Pauschale</td></tr>
+<tr><td>Dienstreise zu einem anderen Ort, nicht zur ersten Tätigkeitsstätte</td><td>Nein</td><td>Nein</td><td>Getrennt erfassen, nicht in die Pauschale</td></tr>
+<tr><td>Tag mit Fahrt zur ersten Tätigkeitsstätte und Weiterfahrt zum Kunden</td><td><strong>Ja</strong></td><td>Nein</td><td>Strecke zur ersten Tätigkeitsstätte zählt</td></tr>
+<tr><td>Fortbildungstag am Ort der ersten Tätigkeitsstätte</td><td><strong>Ja</strong></td><td>Nein</td><td>Gefahren zählt, wie ein normaler Arbeitstag</td></tr>
+<tr><td>Fortbildungstag von zu Hause (online)</td><td>Nein</td><td><strong>Ja</strong></td><td>Homeoffice-Pauschale, wenn überwiegend zu Hause gearbeitet</td></tr>
+<tr><td>Fortbildung an einem externen Ort (nicht erste Tätigkeitsstätte)</td><td>Nein</td><td>Nein</td><td>Wie eine Dienstreise: getrennt erfassen</td></tr>
+<tr><td>Teilzeittag, an dem gefahren wurde</td><td><strong>Ja</strong></td><td>Nein</td><td>Zählt voll als Pendeltag, anteilige Wochenzahl</td></tr>
+<tr><td>Schicht- oder Nachtdienst, zur ersten Tätigkeitsstätte gefahren</td><td><strong>Ja</strong></td><td>Nein</td><td>Uhrzeit spielt keine Rolle, Dienstplan zählt</td></tr>
+</table>
+<p>Zwei Zeilen der Tabelle verdienen einen zweiten Blick, weil sie am häufigsten falsch einsortiert werden. Die erste ist der halbe Tag: Wer morgens ins Büro fährt und nachmittags von zu Hause weiterarbeitet, ist an diesem Tag gefahren — der Tag zählt als Pendeltag, und die Homeoffice-Pauschale gibt es für denselben Tag nicht dazu. Umgekehrt gilt: Wer morgens von zu Hause arbeitet und erst am Nachmittag für einen kurzen Termin zur ersten Tätigkeitsstätte fährt, ist an diesem Tag ebenfalls gefahren — auch dieser Tag ist ein Pendeltag, kein Homeoffice-Tag. Die zweite ist die Dienstreise: Wer statt zur ersten Tätigkeitsstätte direkt zu einem Kunden oder einer Baustelle fährt, zählt diesen Tag nicht als Pendeltag, wie der Beitrag zu den <a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">wechselnden Einsatzorten</a> erklärt. Die Tage werden getrennt erfasst und getrennt dokumentiert; dieser Artikel nennt für sie bewusst keinen Satz. Wer dagegen zuerst zur ersten Tätigkeitsstätte fährt und von dort weiter zum Kunden, zählt den Tag mit der Strecke zur ersten Tätigkeitsstätte — die Weiterfahrt gehört nicht in die Pauschale.</p>
+
+<h2 id="krankheit">Krankheitstage: Was abgezogen wird</h2>
+<p>Krankheitstage sind die Tagesart, bei der die Zählung am schnellsten schiefgeht — nicht, weil die Regel kompliziert wäre, sondern weil Krankheitstage im Kalender leicht untergehen. Die Regel aus der <a href="arbeitstage-berechnen.html">Arbeitstage-Übersicht</a> ist eindeutig: Von den 261 Werktagen des Jahres werden die tatsächlichen Krankheitstage abgezogen, zusammen mit Urlaub und Feiertagen. Ein Krankheitstag, an dem Sie zu Hause geblieben sind, ist kein Pendeltag: Sie sind an diesem Tag nicht zur ersten Tätigkeitsstätte gefahren, also gibt es für ihn keine Pendlerpauschale — und auch keine Homeoffice-Pauschale, denn Sie haben an diesem Tag nicht von zu Hause gearbeitet, sondern waren krank. Das gilt für einzelne Tage genauso wie für längere Krankphasen: Wer beispielsweise sechs Wochen am Stück krank ist, zieht diese rund 30 Werktage von der Tageszahl ab, und die Pauschale sinkt entsprechend. Bei 25 km einfacher Strecke kostet jeder Krankheitstag 9,50&nbsp;€ Pauschale (25 km × 0,38&nbsp;€) — fünf Krankheitstage im Jahr sind 47,50&nbsp;€ weniger Pauschale, dreissig Krankheitstage sind 285&nbsp;€ weniger. Deshalb lohnt es sich, Krankheitstage von Anfang an mitzuzählen: Notieren Sie sie im selben Kalender, in dem Sie Ihre Pendeltage führen, mit Datum und einem kurzen Vermerk. Bei Nachfragen des Finanzamts ist die Arbeitgeberbescheinigung über die Anwesenheitstage der Beleg, der die Zählung stützt — die Details dazu stehen in der Übersicht zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen 2026</a>. Zwei Grenzfälle sollten Sie kennen. Erstens: Krankheit während des Urlaubs ändert an der Tageszählung nichts — der Tag war ohnehin kein Pendeltag, ob als Urlaubs- oder als Krankheitstag gezählt. Zweitens: Wer trotz Krankheit zur ersten Tätigkeitsstätte fährt, ist gefahren — der Tag zählt als Pendeltag, auch wenn er sich krank gefühlt hat. Entscheidend ist immer die tatsächlich zurückgelegte Fahrt, nicht der Grund, warum Sie gefahren sind oder nicht. Und wer nach einer längeren Krankheit stufenweise wieder einsteigt und nur an manchen Tagen fährt, zählt nur die Tage, an denen er tatsächlich gefahren ist — die übrigen Tage bleiben Weder-noch-Tage.</p>
+
+<h2 id="urlaub">Urlaub, Feiertage und Brückentage</h2>
+<p>Urlaubstage sind die grösste Einzelposition unter den Abzügen — und der häufigste Fehler in der Tageszählung ist, sie zu vergessen. Die <a href="arbeitstage-berechnen.html">Arbeitstage-Übersicht</a> rechnet mit einem Beispielurlaub von 30 Tagen: 261 Werktage minus 30 Urlaubstage minus 10 Feiertage minus 5 Krankheitstage ergeben 216 Arbeitstage. Wer den Urlaub nicht abzieht und stattdessen mit 246 Tagen rechnet, übertreibt die Pauschale bei 25 km um 285&nbsp;€ (30 Tage × 9,50&nbsp;€) — eine Abweichung, die bei einer Prüfung sofort auffällt, weil der Urlaubsanspruch aus dem Arbeitsvertrag hervorgeht. Urlaubstage zählen nie als Pendeltage, auch dann nicht, wenn Sie im Urlaub zufällig am Arbeitsort vorbeikommen oder im Urlaub E-Mails beantworten: Entscheidend ist, ob Sie den Weg zur ersten Tätigkeitsstätte als Arbeitsweg zurückgelegt haben, und im Urlaub tun Sie das nicht. Dasselbe gilt für Brückentage, die Sie als Urlaub nehmen: Ein Brückentag zwischen Feiertag und Wochenende, an dem Sie frei haben, ist ein Urlaubstag und wird abgezogen — auch wenn Ihre Kollegen an diesem Tag arbeiten. Feiertage, die auf einen Werktag fallen, werden ebenfalls abgezogen: Je nach Bundesland sind das 9 bis 13 Tage im Jahr, und nur Feiertage an Werktagen reduzieren die Tageszahl — ein Feiertag am Samstag oder Sonntag kostet keinen Pendeltag, weil Sie an diesem Tag ohnehin nicht gefahren wären. Wichtig ist die jahresweise Betrachtung: Gezählt wird nach Kalendertagen im Steuerjahr 2026, also nach den Tagen, an denen Sie im Jahr 2026 tatsächlich gefahren sind. Resturlaub aus dem Vorjahr, den Sie im Januar 2026 nehmen, ist ein Urlaubstag im Jahr 2026 und wird dort abgezogen; Urlaub, den Sie im Dezember 2026 nehmen, gehört ebenfalls ins Jahr 2026. Führen Sie deshalb Urlaub, Feiertage und Krankheitstage in einem Kalender pro Jahr — dann passt die Summe am Jahresende ohne Rätselraten. Wer in <a href="pendlerpauschale-teilzeit-2026.html">Teilzeit</a> arbeitet, zieht Urlaub und Feiertage anteilig ab: Nur die Tage, an denen Sie ohnehin gefahren wären, können überhaupt als Pendeltage wegfallen, und die anteilige Rechnung steht im verlinkten Teilzeit-Beitrag.</p>
+
+<h2 id="homeoffice">Homeoffice-Tage: 6 € statt Pendlerpauschale</h2>
+<p>Homeoffice-Tage sind keine verlorenen Tage — sie bringen nur eine andere Pauschale. Für jeden Tag, an dem Sie überwiegend zu Hause arbeiten und nicht zur ersten Tätigkeitsstätte gefahren sind, gibt es die <strong>Homeoffice-Pauschale von 6&nbsp;€ pro Tag</strong>, wie der <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice-Beitrag</a> erklärt. Die Richtwerte aus diesem Beitrag zeigen, wie schnell sich das summiert: Bei einem Homeoffice-Tag pro Woche sind das rund 46 Tage und 276&nbsp;€ im Jahr, bei zwei Tagen rund 92 Tage und 552&nbsp;€, bei drei Tagen rund 138 Tage und 828&nbsp;€. Entscheidend für die Tageszählung ist die Trennung: Jeder Homeoffice-Tag reduziert die Zahl der Pendeltage um eins, bringt aber 6&nbsp;€ Homeoffice-Pauschale ein. Das Beispiel aus der <a href="arbeitstage-berechnen.html">Arbeitstage-Übersicht</a> macht das sichtbar: 216 Arbeitstage nach Abzug von Urlaub, Feiertagen und Krankheit minus 92 Homeoffice-Tage bei zwei Tagen pro Woche ergeben 124 Pendeltage — und die 92 Homeoffice-Tage stehen daneben als eigene Position mit 552&nbsp;€. Wer die Homeoffice-Tage vergisst und stattdessen 216 Pendeltage ansetzt, übertreibt die Pendlerpauschale bei 25 km um 874&nbsp;€ (92 Tage × 9,50&nbsp;€) und unterschlägt gleichzeitig die 552&nbsp;€ Homeoffice-Pauschale — die Rechnung stimmt dann in beide Richtungen nicht. Die Grundregel „ein Tag, eine Pauschale" gilt auch hier ohne Ausnahme: Ein Tag ist entweder ein Pendeltag oder ein Homeoffice-Tag, niemals beides. Wer an einem Tag morgens von zu Hause arbeitet und nachmittags zur ersten Tätigkeitsstätte fährt, hat einen Pendeltag — die Fahrt entscheidet. Wer dagegen den ganzen Tag zu Hause arbeitet und nur kurz zum Briefkasten geht, hat einen Homeoffice-Tag. Und wer ein Arbeitszimmer als Werbungskosten absetzt, kann für dieselben Tage keine Homeoffice-Pauschale ansetzen — beides zusammen geht nicht, wie der Homeoffice-Beitrag erklärt. Die Einzelheiten zur Kombination, zur 1.230-€-Schwelle und zur Eintragung in der Anlage N stehen im verlinkten Homeoffice-Beitrag und werden hier nicht wiederholt.</p>
+
+<h2 id="beispiele">Rechenbeispiele: 216 Tage, Hybrid und 30 km</h2>
+<p>Drei Beispiele zeigen, wie die Tageszählung in Euro wird — alle mit dem Satz von 0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer und der Homeoffice-Pauschale von 6&nbsp;€ pro Tag:</p>
+<table class="data">
+<tr><th>Fall</th><th>Rechnung</th><th>Ergebnis im Jahr</th></tr>
+<tr><td>Vollzeit vor Ort, 25 km, 216 Tage</td><td>25 km × 0,38&nbsp;€ × 216 Tage</td><td><strong>2.052&nbsp;€</strong> Pendlerpauschale</td></tr>
+<tr><td>Hybrid, 25 km, 124 Pendeltage + 92 Homeoffice-Tage</td><td>25 km × 0,38&nbsp;€ × 124 Tage + 92 × 6&nbsp;€</td><td><strong>1.178&nbsp;€ + 552&nbsp;€ = 1.730&nbsp;€</strong> Werbungskosten</td></tr>
+<tr><td>Hybrid, 30 km, 138 Pendeltage + 92 Homeoffice-Tage</td><td>30 km × 0,38&nbsp;€ × 138 Tage + 92 × 6&nbsp;€</td><td><strong>1.573,20&nbsp;€ + 552&nbsp;€ = 2.125,20&nbsp;€</strong> Werbungskosten</td></tr>
+<tr><td>Vollzeit vor Ort, 20 km, 216 Tage</td><td>20 km × 0,38&nbsp;€ × 216 Tage</td><td><strong>1.641,60&nbsp;€</strong> Pendlerpauschale</td></tr>
+</table>
+<p>Die Beispiele zeigen drei Lehren. Erstens: Die Tageszahl schlägt die Entfernung. Der Vollzeitfall mit 25 km und 216 Tagen (2.052&nbsp;€) liegt über dem Hybridfall mit 30 km und 138 Pendeltagen (1.573,20&nbsp;€ Pendlerpauschale) — obwohl die Strecke länger ist, zählt die Zahl der tatsächlich gefahrenen Tage mehr. Zweitens: Die Homeoffice-Tage retten den Hybridfall über die Schwelle. Die 1.730&nbsp;€ aus dem zweiten Beispiel liegen 500&nbsp;€ über dem Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€ — das sind rund 150&nbsp;€ Steuerersparnis im Jahr bei einem beispielhaften Grenzsteuersatz von 30&nbsp;%; Ihr eigener Satz kann höher oder niedriger sein. Die Pendlerpauschale allein (1.178&nbsp;€) läge noch unter der Schwelle und wirkte gar nicht. Drittens: Jeder vergessene Abzug verzerrt das Ergebnis in Euro, nicht nur in Tagen. Wer im ersten Beispiel die 5 Krankheitstage vergisst und mit 221 statt 216 Tagen rechnet, kommt auf 2.099,50&nbsp;€ statt 2.052&nbsp;€ — 47,50&nbsp;€ zu viel. Wer den Urlaub von 30 Tagen vergisst, kommt auf 2.337&nbsp;€ statt 2.052&nbsp;€ — 285&nbsp;€ zu viel. Die Tageszählung ist deshalb keine Formsache, sondern der Teil der Rechnung, an dem die Pauschale steht oder fällt. Rechnen Sie Ihr eigenes Modell mit unserem <a href="index.html">Pendlerpauschale-Rechner 2026</a> nach — dort geben Sie Entfernung, Arbeitstage und Homeoffice-Tage getrennt ein.</p>
+
+<h2 id="sonderfaelle">Sonderfälle: Halbe Tage, Dienstreisen, Fortbildung</h2>
+<p>Neben den Standardfällen gibt es Tage, die sich nicht auf Anhieb in einen Korb einsortieren lassen. Für sie alle gilt dieselbe Frage: <strong>Sind Sie an diesem Tag zur ersten Tätigkeitsstätte gefahren — ja oder nein?</strong> Halbe Tage beantworten sich damit von selbst: Wer an einem Tag gefahren ist, zählt den Tag als Pendeltag, egal ob er den Rest des Tages zu Hause verbracht hat — und wer nicht gefahren ist, zählt ihn nicht, egal wie viele Stunden er gearbeitet hat. Die Pauschale kennt keine halben Tage: Es gibt nur ganze Pendeltage, ganze Homeoffice-Tage und Weder-noch-Tage. Dienstreisen sind der zweite Sonderfall: Wer an einem Tag statt zur ersten Tätigkeitsstätte direkt zu einem Kunden, einer Baustelle oder einem wechselnden Einsatzort fährt, zählt diesen Tag nicht als Pendeltag — die Tage werden getrennt erfasst, wie der Beitrag zu den <a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">wechselnden Einsatzorten</a> erklärt. Wer dagegen zuerst zur ersten Tätigkeitsstätte fährt und von dort weiter zum Kunden, zählt den Tag mit der Strecke zur ersten Tätigkeitsstätte. Fortbildungstage folgen derselben Logik: Findet die Fortbildung am Ort der ersten Tätigkeitsstätte statt und Sie fahren dorthin, ist es ein Pendeltag wie jeder andere. Findet sie von zu Hause aus statt — etwa als Online-Schulung —, ist es ein Homeoffice-Tag, wenn Sie überwiegend zu Hause gearbeitet haben. Findet sie an einem externen Ort statt, der nicht Ihre erste Tätigkeitsstätte ist, zählt der Tag nicht als Pendeltag und wird wie eine Dienstreise getrennt erfasst. <a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter</a> zählen ihre Tage aus dem Dienstplan, Ort für Ort: Eine Fahrt um drei Uhr nachts zur ersten Tätigkeitsstätte zählt genauso wie eine Fahrt um acht Uhr morgens, und Nachtschichten, die über Mitternacht gehen, zählen als der Tag, an dem die Fahrt stattfand. Wer mitten im Jahr anfängt oder aufhört, rechnet anteilig: Nur die Tage im Beschäftigungszeitraum können Pendeltage sein, und Urlaub, Krankheit und Feiertage werden für diesen Zeitraum genauso abgezogen. Wer in einer Sechs-Tage-Woche arbeitet und über 230 Tage kommt, sollte die Tageszahl besonders sorgfältig belegen — die Details dazu stehen in der <a href="arbeitstage-berechnen.html">Arbeitstage-Übersicht</a> und in der Übersicht zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen 2026</a>. In allen Sonderfällen gilt: Im Zweifel dokumentieren Sie den Tag mit Datum, Ziel und Strecke — dann lässt sich die Einsortierung auch Monate später noch nachvollziehen. Dieser Artikel gibt allgemeine Informationen und ist keine Steuerberatung; für Ihren Einzelfall fragen Sie Ihren Steuerberater oder das Finanzamt.</p>
+
+<h2 id="checkliste">Die Zähl-Checkliste für das Jahr</h2>
+<p>Mit fünf Schritten kommen Sie von 365 Kalendertagen zu Ihrer Pendeltagzahl — und die Checkliste funktioniert für jedes Arbeitsmodell, ob Vollzeit, Teilzeit, Schicht oder Hybrid:</p>
+<p><strong>Schritt 1 — Werktage bestimmen.</strong> Ausgangspunkt sind 365 Kalendertage minus 104 Wochenendtage = 261 Tage. Bei einer Sechs-Tage-Woche oder Schichtarbeit weicht der Ausgangspunkt ab — dann zählt der Dienstplan, nicht die 261.</p>
+<p><strong>Schritt 2 — Urlaub, Feiertage und Krankheit abziehen.</strong> Ziehen Sie Ihren tatsächlichen Jahresurlaub ab (im Beispiel der Arbeitstage-Übersicht 30 Tage), die Feiertage, die auf Werktage fallen (je nach Bundesland 9 bis 13 Tage), und Ihre tatsächlichen Krankheitstage (im Beispiel 5 Tage). Im Beispiel: 261 − 30 − 10 − 5 = 216 Tage.</p>
+<p><strong>Schritt 3 — Homeoffice-Tage abziehen und separat notieren.</strong> Jeder regelmässige Homeoffice-Tag reduziert die Pendeltage: Bei zwei Tagen pro Woche sind das rund 92 Tage im Jahr. Im Beispiel: 216 − 92 = 124 Pendeltage, plus 92 Homeoffice-Tage mit je 6&nbsp;€.</p>
+<p><strong>Schritt 4 — Dienstreisen und Wechseltage herausnehmen.</strong> Tage, an denen Sie nicht zur ersten Tätigkeitsstätte, sondern zu einem wechselnden Einsatzort gefahren sind, gehören nicht in die Pendeltagzahl. Führen Sie sie in einer eigenen Liste — Datum, Ziel, Strecke —, getrennt von den Pendeltagen.</p>
+<p><strong>Schritt 5 — Plausibilität prüfen.</strong> Vergleichen Sie das Ergebnis mit der Faustformel: Vollzeit vor Ort liegt bei 220 bis 230 Tagen, Vollzeit mit einem Homeoffice-Tag pro Woche bei 175 bis 185 Tagen, mit zwei Homeoffice-Tagen bei 120 bis 135 Tagen, Teilzeit mit drei Tagen vor Ort bei 130 bis 140 Tagen. Liegt Ihre Zahl deutlich darüber — etwa über 230 Tagen —, prüfen Sie, ob Urlaub, Krankheit oder Homeoffice-Tage versehentlich mitgezählt wurden, und legen Sie Belege bereit: Arbeitgeberbescheinigung, Dienstpläne oder Ihren Kalender. Liegt sie deutlich darunter, prüfen Sie, ob Sie Tage vergessen haben, an denen Sie tatsächlich gefahren sind.</p>
+<p>Führen Sie den Kalender am besten laufend, Monat für Monat, statt ihn am Jahresende aus dem Gedächtnis zu rekonstruieren: Datum, Ziel, Strecke und Verkehrsmittel genügen, und zwei Minuten pro Woche reichen dafür. Die Nachweise müssen zu Ihren Angaben in der Anlage N passen — widersprüchliche Zahlen wecken Misstrauen, wie die Arbeitstage-Übersicht warnt.</p>
+
+<h2 id="grenzen">Grenzen: 4.500 € und der Pauschbetrag von 1.230 €</h2>
+<p>Zwei Grenzen bestimmen, was von der gezählten Tageszahl am Ende ankommt — und beide hängen nicht von der Tagesart ab, sondern vom Verkehrsmittel und von den gesamten Werbungskosten. Die erste ist die <strong>4.500-€-Obergrenze</strong>: Wer kein eigenes Kraftfahrzeug nutzt — also mit Bus und Bahn, mit dem Fahrrad oder als Mitfahrer unterwegs ist —, kann die Pendlerpauschale nur bis zu 4.500&nbsp;€ im Jahr ansetzen. Ausnahme: Sind die tatsächlichen Kosten für öffentliche Verkehrsmittel höher als 4.500&nbsp;€, dürfen die tatsächlichen Kosten angesetzt werden. Autofahrer sind von der Grenze nicht betroffen. Die Tageszählung ändert an der Grenze nichts: Auch wer 230 Tage mit 50 km fährt und auf 4.370&nbsp;€ kommt (50 km × 0,38&nbsp;€ × 230 Tage = 4.370&nbsp;€), bleibt unter der Grenze — erst bei längeren Strecken oder mehr Tagen wird sie relevant, wie der Beitrag zu <a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV und Monatsticket 2026</a> zeigt. Die Homeoffice-Pauschale ist von der 4.500-€-Grenze nicht betroffen — sie zählt separat. Die zweite Grenze ist der <strong>Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€</strong>: Dieser Betrag wird jedem Arbeitnehmer automatisch gewährt, ohne dass etwas eingetragen werden muss. Die Werbungskosten wirken sich erst steuermindernd aus, wenn sie insgesamt über 1.230&nbsp;€ liegen. Das ist für die Tageszählung besonders wichtig, weil eine kleine Tageszahl die Pauschale schnell unter die Schwelle drückt: Mit 25 km und 124 Pendeltagen (1.178&nbsp;€) wirkt die Pendlerpauschale allein noch gar nicht — erst zusammen mit den 552&nbsp;€ Homeoffice-Pauschale (insgesamt 1.730&nbsp;€) wird sie wirksam. Mit 20 km und 216 Tagen (1.641,60&nbsp;€) liegt man dagegen schon mit der Pauschale allein über der Schwelle. Die Pauschalen werden also getrennt gezählt, aber gemeinsam betrachtet, wenn es darum geht, ob die Schwelle überschritten ist. Ein Beispiel zur Einordnung mit einem beispielhaften Grenzsteuersatz von 30&nbsp;%: Wer 2.125,20&nbsp;€ Werbungskosten hat, liegt 895,20&nbsp;€ über dem Pauschbetrag, rund 268,56&nbsp;€ Steuerersparnis im Jahr. Wer dagegen mit 25 km und 124 Pendeltagen nur auf 1.178&nbsp;€ kommt und keine weiteren Werbungskosten hat, spart durch die Pauschale allein nichts — erst zusammen mit anderen Werbungskosten wird sie wirksam.</p>
+
+<h2 id="fehler">Die 5 häufigsten Fehler beim Tagezählen</h2>
+<p><strong>1. Urlaub nicht abgezogen.</strong> Der häufigste Fehler — zählen Sie nur Tage, an denen Sie wirklich gefahren sind. 30 Urlaubstage sind bei 25 km 285&nbsp;€ Pauschale, die es nicht gibt.</p>
+<p><strong>2. Krankheitstage vergessen.</strong> Krankheitstage, an denen Sie zu Hause geblieben sind, sind keine Pendeltage und keine Homeoffice-Tage. Wer sie mitzählt, übertreibt die Tageszahl um die Zahl der Fehltage.</p>
+<p><strong>3. Homeoffice-Tage als Pendeltage gezählt.</strong> Ein Tag ist entweder ein Pendeltag oder ein Homeoffice-Tag — nie beides. Wer 216 Tage als Pendeltage ansetzt und zusätzlich 92 Homeoffice-Tage, hat 308 Tage angegeben und wird nachgefragt.</p>
+<p><strong>4. Feiertage am Wochenende mitgezählt.</strong> Nur Feiertage an Werktagen reduzieren die Tageszahl. Ein Feiertag am Samstag kostet keinen Pendeltag.</p>
+<p><strong>5. Dienstreisen und Wechseltage in die Pauschale eingerechnet.</strong> Tage, an denen Sie nicht zur ersten Tätigkeitsstätte gefahren sind, gehören nicht in die Rechnung Entfernung × 0,38&nbsp;€ × Fahrtage. Sie werden getrennt erfasst und getrennt dokumentiert — und für sie nennt dieser Artikel bewusst keinen Satz.</p>
+
+<h2 id="ausblick">Was 2027 bringt — und was nicht</h2>
+<p>Zum Steuerjahr 2027 gibt es Stand November 2026 <strong>keine festen Regeln</strong>: Weder ein neuer Kilometersatz noch eine Änderung der Entfernungspauschale, der Homeoffice-Pauschale oder der 4.500-€-Grenze ist beschlossen. Wer im Internet einen „Pendlerpauschale 2027"-Satz findet, sollte misstrauisch sein — bis der Gesetzgeber etwas beschliesst, gibt es keinen neuen Satz, auf den man sich verlassen könnte. Das gilt für die Tageszählung genauso wie für alle anderen Pendler: Planen Sie Ihre Steuererklärung 2026 mit dem Satz von 0,38&nbsp;€, der Homeoffice-Pauschale von 6&nbsp;€ pro Tag und der Grenze von 4.500&nbsp;€, und rechnen Sie für 2027 erst dann mit etwas Neuem, wenn es offiziell verkündet wird. Wir aktualisieren unsere Übersicht, sobald der Gesetzgeber die Regeln für 2027 festlegt — die bestehende Übersicht zur <a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a> wird dann angepasst. Bis dahin gilt: Wer seine Tage sauber dokumentiert — Datum, Ziel, Strecke, getrennt nach Pendeltagen, Homeoffice-Tagen und Weder-noch-Tagen —, hat 2027 deutlich weniger Arbeit, egal welcher Satz dann gilt. Dieser Artikel dient der allgemeinen Information und stellt keine Steuerberatung dar. Alle Angaben ohne Gewähr; massgeblich sind die gesetzlichen Regelungen und Ihr Steuerbescheid.</p>
+
+    </div>
+
+</div>
+<h2 id="faq">Häufige Fragen</h2>
+<details>
+<summary>Zählen Krankheitstage für die Pendlerpauschale?</summary>
+<p>Nein. Krankheitstage, an denen Sie zu Hause geblieben sind, sind keine Pendeltage: Sie sind an diesen Tagen nicht zur ersten Tätigkeitsstätte gefahren. Sie werden von der Tageszahl abgezogen, zusammen mit Urlaub und Feiertagen — im Beispiel der Arbeitstage-Übersicht 5 Krankheitstage. Wer trotz Krankheit gefahren ist, zählt den Tag als Pendeltag, denn entscheidend ist die tatsächlich zurückgelegte Fahrt.</p>
+</details>
+<details>
+<summary>Zählen Urlaubstage und Feiertage für die Pendlerpauschale?</summary>
+<p>Nein. Urlaubstage zählen nie als Pendeltage, und Feiertage, die auf einen Werktag fallen, werden ebenfalls abgezogen — je nach Bundesland 9 bis 13 Tage. Brückentage, die Sie als Urlaub nehmen, zählen wie Urlaubstage. Im Beispiel: 261 Werktage minus 30 Urlaubstage minus 10 Feiertage minus 5 Krankheitstage ergeben 216 Tage.</p>
+</details>
+<details>
+<summary>Was gilt an einem halben Tag — vormittags im Büro, nachmittags im Homeoffice?</summary>
+<p>Der Tag zählt als Pendeltag, denn Sie sind an diesem Tag zur ersten Tätigkeitsstätte gefahren. Es gilt: ein Tag, eine Pauschale — die Homeoffice-Pauschale von 6&nbsp;€ gibt es für denselben Tag nicht dazu. Die Pauschale kennt keine halben Tage.</p>
+</details>
+<details>
+<summary>Zählen Dienstreisen zu Kunden als Pendeltage?</summary>
+<p>Nein. Tage, an denen Sie statt zur ersten Tätigkeitsstätte zu einem wechselnden Einsatzort gefahren sind, zählen nicht als Pendeltage und werden getrennt erfasst. Wer zuerst zur ersten Tätigkeitsstätte fährt und von dort weiter zum Kunden, zählt den Tag mit der Strecke zur ersten Tätigkeitsstätte. Die Details stehen im Beitrag zu den <a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">wechselnden Einsatzorten</a>.</p>
+</details>
+<details>
+<summary>Wie viele Tage darf ich höchstens ansetzen?</summary>
+<p>Das Finanzamt akzeptiert in der Regel bis zu 230 Tage ohne nähere Prüfung; darüber hinaus sollten Sie Ihre Angaben belegen können, etwa mit einer Arbeitgeberbescheinigung oder Dienstplänen. Als Faustformel gelten für Vollzeitbeschäftigte 220 bis 230 Arbeitstage pro Jahr. Für 2027 ist Stand November 2026 noch kein neuer Satz festgelegt.</p>
+</details>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="34" height="34">PendlerRechner</div>
+        <p>Der unabhängige Pendlerpauschale-Rechner für 2026: Entfernungspauschale berechnen, Neuregelung verstehen, Steuerersparnis schätzen.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Ratgeber</h4>
+        <ul>
+          <li><a href="index.html">Pendlerpauschale-Rechner</a></li>
+          <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+          <li><a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a></li>
+          <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+          <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+          <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+          <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+          <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug: Wohnortwechsel 2026</a></li>
+          <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+          <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+          <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+          <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+          <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+          <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+          <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+        <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html" class="active">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+          <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+          <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+          <li><a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung: Anlage N</a></li>
+          <li><a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a></li>
+          <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="jahr">2026</span> PendlerRechner. Alle Rechte vorbehalten.</span>
+      <span>Unverbindliche Schätzung – keine Steuerberatung.</span>
+    </div>
+  </div>
+</footer>
+<div class="disclaimer-strip">Alle Berechnungen sind unverbindlich und ohne Gewähr – keine Steuerberatung.</div>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <div class="container">
+    <p>Wir verwenden nur technisch notwendige Speicherung (z.&nbsp;B. Ihre Cookie-Auswahl). Es findet kein Tracking statt. Details in der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.</p>
+    <div class="btn-row" style="margin-top:0">
+      <button class="btn" id="cookie-accept">Alle akzeptieren</button>
+      <button class="btn btn-ghost" id="cookie-necessary">Nur notwendige</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
