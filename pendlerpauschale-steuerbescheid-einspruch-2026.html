@@ -1,0 +1,326 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/pendlerpauschale-rechner
+  Target filename: pendlerpauschale-steuerbescheid-einspruch-2026.html
+  Target URL: https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-steuerbescheid-einspruch-2026.html
+  Post-upload steps (for the publisher): add the URL to sitemap.xml (lastmod 2026-12-01), link it from index.html (guide section), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: this draft follows the site's existing template (pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html). 2026 rate 0,38 EUR/km from the first kilometre; Homeoffice-Pauschale 6 EUR/day; Arbeitnehmer-Pauschbetrag 1.230 EUR; 4.500 EUR cap for non-car users with the actual-ticket-costs exception; 220-230 days guideline; only days actually travelled count; Anlage N section "Wege zwischen Wohnung und erster Tatigkeitsstatte", one line per Tatigkeitsstatte, distance = shortest road connection in whole kilometres, one-way — all verified against the LIVE Anlage N page, the LIVE Fristen/Belege page and the LIVE Krankheit/Urlaub/Homeoffice page, all fetched live 2026-12-01. The ONLY deadline/procedure stated for checking a Bescheid is the site's own published rule from the Fristen/Belege page: keep Belege at least until the Bescheid is bestandskraftig, i.e. until the one-month Einspruchsfrist after Bekanntgabe has expired, and the Festsetzungsfrist is generally four years from the end of the year in which the tax arose. NO other deadline, form, or filing procedure is asserted anywhere in this draft: readers are told to check the notes in their own Bescheid and to ask the Finanzamt or a Steuerberater. NO 2027 rate is stated anywhere. All worked examples recomputed in Python with half-up rounding: 25 km x 216 days x 0,38 EUR = 2.052 EUR; 25 km x 210 days = 1.995 EUR (57 EUR less; 17,10 EUR at an illustrative 30% marginal rate); 24 km x 216 = 1.969,92 EUR (82,08 EUR less; 24,62 EUR at 30%); old split 25 km (20 x 0,30 + 5 x 0,38 = 7,90 EUR/day) x 216 = 1.706,40 EUR (345,60 EUR less; 103,68 EUR at 30%; the 1,60 EUR/day shortfall is the same for every distance over 20 km); 50 km x 230 = 4.370 EUR (under the 4.500 EUR cap); 55 km x 230 = 4.807 EUR, capped at 4.500 EUR (307 EUR over the cap); 25 km x 124 + 92 x 6 EUR = 1.730 EUR (500 EUR over the 1.230 EUR Pauschbetrag = 150 EUR at 30%); 20 km x 216 = 1.641,60 EUR; two Tatigkeitsstatten: 25 km x 180 = 1.710 EUR + 18 km x 36 = 246,24 EUR = 1.956,24 EUR. Anti-cannibalization CHECK (strong) 2026-12-01: live sitemap.xml fetched (28 entries, last pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html); the Fristen/Belege page covers Abgabe deadlines, Belege and retention and mentions the one-month Einspruchsfrist only in one sentence about keeping documents, the Anlage N page covers HOW to enter the Pauschale, the Krankheit page covers WHICH days count — NONE gives a Bescheid line-by-line check, the five typical Bescheid deviations, or a check plan for the recognised amount. This post links all three and does not repeat the filing guide, the Abgabe deadlines, or the day-counting rules in full. No substitution — queued filename kept.
+  Keyword basis: gap hypothesis (no measured Search Console numbers supplied for this keyword).
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendlerpauschale: Steuerbescheid prüfen &amp; Einspruch</title>
+<meta name="description" content="Steuerbescheid prüfen: Stimmt die Pendlerpauschale 2026? Die 5 typischen Abweichungen bei Kilometern, Tagen und 0,38 € — mit Rechenbeispielen und Prüfplan.">
+<meta name="keywords" content="pendlerpauschale steuerbescheid prüfen, einspruch steuerbescheid pendlerpauschale, steuerbescheid falsch pendlerpauschale, pendlerpauschale bescheid abweichung, einspruchsfrist steuerbescheid">
+<link rel="canonical" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-steuerbescheid-einspruch-2026.html">
+<link rel="alternate" hreflang="de" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-steuerbescheid-einspruch-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e1a3a">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PendlerRechner">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Pendlerpauschale: Steuerbescheid prüfen &amp; Einspruch">
+<meta property="og:description" content="Steuerbescheid prüfen: Stimmt die Pendlerpauschale 2026? Die 5 typischen Abweichungen bei Kilometern, Tagen und 0,38 € — mit Rechenbeispielen und Prüfplan.">
+<meta property="og:url" content="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-steuerbescheid-einspruch-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pendlerpauschale: Steuerbescheid prüfen &amp; Einspruch">
+<meta name="twitter:description" content="Steuerbescheid prüfen und Einspruch einlegen: Die Pendlerpauschale 2026 Zeile für Zeile nachrechnen — Kilometer, Tage, 4.500-€-Grenze und Pauschbetrag.">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/#website",
+      "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/",
+      "name": "PendlerRechner",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-steuerbescheid-einspruch-2026.html#article",
+      "headline": "Pendlerpauschale: Steuerbescheid prüfen und Einspruch einlegen (2026)",
+      "description": "Pendlerpauschale: Steuerbescheid prüfen und Einspruch einlegen (2026): Wie Sie die anerkannte Entfernungspauschale Zeile für Zeile mit Ihren eigenen Werten vergleichen — Kilometer, Tage, Verkehrsmittel — und was die Einspruchsfrist von einem Monat bedeutet.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-steuerbescheid-einspruch-2026.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pendlerpauschale: Steuerbescheid prüfen und Einspruch einlegen",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-steuerbescheid-einspruch-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie prüfe ich, ob die Pendlerpauschale im Steuerbescheid stimmt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rechnen Sie Entfernung × 0,38 € × tatsächlich gefahrene Tage selbst nach und vergleichen Sie das Ergebnis mit dem im Bescheid anerkannten Betrag. Prüfen Sie dabei die drei Eingabewerte einzeln: die einfache Entfernung in vollen Kilometern, die Zahl der Pendeltage und das Verkehrsmittel mit Blick auf die 4.500-€-Grenze."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist die häufigste Abweichung im Steuerbescheid bei der Pendlerpauschale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eine zu niedrige Tageszahl oder eine gekürzte Entfernung. Sechs fehlende Tage kosten bei 25 km bereits 57 € Pauschale, ein fehlender Kilometer bei 216 Tagen 82,08 €. Die teuerste Abweichung ist die alte Staffelung mit 0,30 € bis Kilometer 20: Sie unterschlägt 1,60 € pro Tag, also 345,60 € bei 216 Tagen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie lange habe ich Zeit, gegen den Steuerbescheid Einspruch einzulegen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nach der auf dieser Website veröffentlichten Regel beträgt die Einspruchsfrist einen Monat nach Bekanntgabe des Bescheids; danach wird der Bescheid bestandskräftig. Belege sollten Sie mindestens bis dahin aufbewahren. Wie der Einspruch im Einzelnen einzulegen ist, entnehmen Sie den Hinweisen in Ihrem Bescheid oder erfragen Sie beim Finanzamt oder bei einem Steuerberater."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum wirkt sich eine niedrigere Pendlerpauschale im Bescheid manchmal gar nicht aus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wegen des Arbeitnehmer-Pauschbetrags von 1.230 €: Werbungskosten wirken sich erst aus, wenn sie insgesamt über 1.230 € liegen. Eine Pauschale von 1.178 € allein wirkt noch gar nicht — erst zusammen mit weiteren Werbungskosten, etwa der Homeoffice-Pauschale, wird sie wirksam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was mache ich, wenn der Bescheid eine höhere Pendlerpauschale anerkennt, als ich angesetzt habe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prüfen Sie den Wert genauso sorgfältig wie einen zu niedrigen: Vergleichen Sie Kilometer, Tage und Verkehrsmittel mit Ihren eigenen Unterlagen. Solange das Finanzamt den Bescheid noch ändern kann — die Festsetzungsfrist beträgt in der Regel vier Jahre ab Ende des Jahres, in dem die Steuer entstanden ist — lohnt sich der Abgleich in beide Richtungen."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="38" height="38">PendlerRechner</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Rechner</a></li>
+        <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+        <li><a href="pendlerpauschale-2027.html">Pauschale 2027</a></li>
+        <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+        <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+        <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+        <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+        <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug 2026</a></li>
+        <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+        <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+        <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+        <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+        <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+        <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+        <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+        <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html" class="active">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+        <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+        <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+        <li><a href="arbeitstage-berechnen.html">Arbeitstage</a></li>
+        <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+  <div class="container">
+    <span class="badge">STEUERBESCHEID · EINSPRUCH · 2026</span>
+    <h1>Pendlerpauschale: Steuerbescheid prüfen und Einspruch einlegen — was 2026 zu prüfen ist</h1>
+    <p class="lead">Der Steuerbescheid ist da — aber stimmt die Pendlerpauschale darin? Prüfen Sie drei Werte: <strong>Entfernung, Tage und Verkehrsmittel</strong>. Mit dem Satz von <strong>0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer</strong> sind 25 km × 216 Tage <strong>2.052&nbsp;€</strong>. Sechs fehlende Tage kosten schon <strong>57&nbsp;€</strong>, ein fehlender Kilometer <strong>82,08&nbsp;€</strong>, die alte Staffelung mit 0,30&nbsp;€ sogar <strong>345,60&nbsp;€</strong>. Dieser Artikel zeigt den Zeile-für-Zeile-Abgleich, die fünf typischen Abweichungen und was die <strong>Einspruchsfrist von einem Monat</strong> nach Bekanntgabe des Bescheids bedeutet. Die Ausfüllanleitung für die Anlage N, die Abgabefristen und die Tageszählung stehen in den verlinkten Beiträgen und werden hier nicht wiederholt.</p>
+  </div>
+</section>
+
+<main class="container" id="inhalt">
+  <div class="section">
+    <div class="breadcrumbs"><a href="index.html">Start</a> › Steuerbescheid prüfen und Einspruch einlegen</div>
+    <div class="card article">
+<div class="toc">
+<strong>Inhalt</strong>
+<ul>
+<li><a href="#antwort">Die Antwort in Kürze</a></li>
+<li><a href="#abgleich">Der Abgleich in drei Schritten</a></li>
+<li><a href="#eingaben">Die drei Eingabewerte einzeln prüfen</a></li>
+<li><a href="#abweichungen">Die 5 typischen Abweichungen — mit Euro-Beträgen</a></li>
+<li><a href="#pruefplan">Der Prüfplan: Bescheid, Erklärung, Kalender</a></li>
+<li><a href="#einspruch">Wenn etwas nicht stimmt: Einspruchsfrist und Belege</a></li>
+<li><a href="#kein-fehler">Wenn es kein Fehler ist: Pauschbetrag und Vorauszahlung</a></li>
+<li><a href="#ausblick">Was 2027 bringt — und was nicht</a></li>
+<li><a href="#faq">Häufige Fragen</a></li>
+</ul>
+</div>
+
+<h2 id="antwort">Die Antwort in Kürze</h2>
+<p>Die Pendlerpauschale im Steuerbescheid prüfen Sie mit einer einzigen Rechnung, die Sie selbst nachrechnen können: <strong>einfache Entfernung in Kilometern × 0,38&nbsp;€ × Zahl der tatsächlich gefahrenen Tage</strong>. Stimmen die drei Eingabewerte — Entfernung, Tage, Verkehrsmittel — mit dem überein, was Sie in der Anlage N angegeben haben, dann stimmt in der Regel auch der Betrag. Weicht der anerkannte Betrag von Ihrer Rechnung ab, liegt der Unterschied fast immer in einem dieser drei Werte, in der alten Staffelung mit 0,30&nbsp;€ bis Kilometer 20 oder in der 4.500-€-Grenze für alle, die kein eigenes Kraftfahrzeug nutzen. Der Abgleich lohnt sich, weil die Beträge schnell dreistellig werden: Bei 25 km und 216 Tagen sind 2.052&nbsp;€ Pauschale im Spiel, und eine Abweichung von 345,60&nbsp;€ — die alte Staffelung — entspricht bei einem beispielhaften Grenzsteuersatz von 30&nbsp;% rund 103,68&nbsp;€ Steuer im Jahr. Wichtig ist der Zeitpunkt: Nach der auf dieser Website veröffentlichten Regel beträgt die <strong>Einspruchsfrist einen Monat nach Bekanntgabe des Bescheids</strong>; danach wird der Bescheid bestandskräftig. Prüfen Sie den Bescheid deshalb, sobald er kommt, und bewahren Sie Ihre Belege mindestens bis dahin auf — die Details dazu stehen in der Übersicht zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen 2026</a>. Wie Sie die Pauschale in der Erklärung eintragen, zeigt die Anleitung zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a>; welche Tage überhaupt zählen, erklärt der Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice</a>. Den Rechner selbst finden Sie auf der <a href="index.html">Startseite</a>. Dieser Artikel ist allgemeine Information und keine Steuerberatung.</p>
+
+<h2 id="abgleich">Der Abgleich in drei Schritten</h2>
+<p>Der Abgleich braucht drei Unterlagen: den Steuerbescheid, Ihre Steuererklärung mit den Angaben zur Pendlerpauschale und Ihre eigenen Aufzeichnungen — Kalender, Arbeitgeberbescheinigung und die Entfernungsberechnung, etwa ein Routenplaner-Ausdruck, wie sie in der Übersicht zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen</a> genannt werden. Legen Sie die drei Unterlagen nebeneinander und arbeiten Sie in dieser Reihenfolge. <strong>Schritt 1 — Eigene Rechnung aufstellen.</strong> Rechnen Sie Ihre Pauschale selbst nach: Entfernung × 0,38&nbsp;€ × Pendeltage, zuzüglich der Homeoffice-Pauschale von 6&nbsp;€ pro Homeoffice-Tag, wenn Sie welche hatten. Das Ergebnis ist Ihr Vergleichswert — im Beispiel 25 km × 216 Tage × 0,38&nbsp;€ = 2.052&nbsp;€. <strong>Schritt 2 — Bescheidwert danebenlegen.</strong> Suchen Sie im Bescheid den anerkannten Betrag für die Wege zwischen Wohnung und erster Tätigkeitsstätte und vergleichen Sie ihn mit Ihrem Vergleichswert. Stimmen die Beträge überein, ist die Prüfung in der Sache erledigt — lesen Sie trotzdem die Erläuterungen des Bescheids, falls das Finanzamt einen Hinweis zu Ihren Angaben vermerkt hat. <strong>Schritt 3 — Abweichung aufschlüsseln.</strong> Weichen die Beträge ab, rechnen Sie rückwärts: Teilen Sie die Differenz durch 0,38&nbsp;€ und durch die Entfernung, und Sie sehen, ob die Differenz eher einer Tageszahl oder einer Kilometerzahl entspricht. Eine Differenz von 57&nbsp;€ bei 25 km sind genau 6 Tage (57&nbsp;€ ÷ 9,50&nbsp;€ pro Tag); eine Differenz von 82,08&nbsp;€ bei 216 Tagen ist genau 1 Kilometer (82,08&nbsp;€ ÷ 216 Tage ÷ 0,38&nbsp;€). Passt die Differenz zu keinem der beiden Muster, prüfen Sie die 4.500-€-Grenze und die alte Staffelung — die beiden Fälle stehen im nächsten Abschnitt mit ihren Euro-Beträgen. Notieren Sie jede Abweichung mit dem vermuteten Grund, bevor Sie etwas unternehmen: Eine saubere Notiz — „Bescheid: 210 Tage statt 216, 6 Krankheitstage offenbar doppelt abgezogen" — ist die Grundlage für jede Rückfrage, egal ob Sie sie selbst stellen oder ein Steuerberater sie stellt.</p>
+
+<h2 id="eingaben">Die drei Eingabewerte einzeln prüfen</h2>
+<p>Die Pendlerpauschale hängt an genau drei Eingabewerten, und das Finanzamt berechnet den Betrag aus diesen Werten automatisch — Sie müssen die Pauschale in der Anlage N nicht selbst ausrechnen, sondern nur die richtigen Ausgangswerte angeben, wie die <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Anlage-N-Anleitung</a> erklärt. Prüfen Sie deshalb jeden Wert einzeln gegen Ihre eigenen Unterlagen. <strong>Erstens die Entfernung.</strong> Angegeben wird die einfache Strecke zur ersten Tätigkeitsstätte — die kürzeste Strassenverbindung in vollen Kilometern, nicht Hin- und Rückfahrt. Häufige Abweichung: Das Finanzamt setzt eine kürzere Strecke an als die von Ihnen gefahrene, etwa weil eine kürzere Route existiert, die Sie nicht fahren. Prüfen Sie die Kilometerzahl mit Ihrem Routenplaner-Ausdruck und mit dem Arbeitsvertrag oder der Arbeitgeberbescheinigung, in der die erste Tätigkeitsstätte steht. Jeder fehlende Kilometer kostet bei 216 Tagen 82,08&nbsp;€ Pauschale. <strong>Zweitens die Tage.</strong> Es zählen nur Tage, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind — Urlaub, Krankheitstage, Feiertage und Homeoffice-Tage sind keine Pendeltage, wie der Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice</a> im Detail zeigt. Das Finanzamt akzeptiert in der Regel bis zu 230 Tage ohne nähere Prüfung; darüber hinaus sollten die Angaben belegt werden können. Häufige Abweichung: Das Finanzamt zieht Tage ab, die Sie tatsächlich gefahren sind — etwa weil ein Dienstplan oder eine Bescheinigung fehlt — oder es erkennt Tage an, die Sie nicht gefahren sind. Jeder fehlende Tag kostet bei 25 km 9,50&nbsp;€. <strong>Drittens das Verkehrsmittel.</strong> Die Angabe entscheidet unter anderem, ob die 4.500-€-Obergrenze greift: Wer kein eigenes Kraftfahrzeug nutzt — also mit Bus und Bahn, mit dem Fahrrad oder als Mitfahrer unterwegs ist —, kann die Pauschale nur bis zu 4.500&nbsp;€ im Jahr ansetzen, es sei denn, die tatsächlichen Kosten für öffentliche Verkehrsmittel sind höher. Autofahrer sind von der Grenze nicht betroffen. Häufige Abweichung: Die Grenze wird angewendet, obwohl Sie mit dem Auto gefahren sind, oder sie wird nicht angewendet, obwohl Sie mit öffentlichen Verkehrsmitteln gefahren sind. Bei mehreren Tätigkeitsstätten gilt: Für jede Tätigkeitsstätte gibt es in der Anlage N eine eigene Zeile mit eigener Entfernung und eigenen Tagen — wer die Wege vermischt, bekommt einen Betrag, der zu keiner der beiden Strecken passt. Die getrennte Erfassung steht auch im Beitrag zu den <a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">wechselnden Einsatzorten</a> und im Beitrag zum <a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug</a>.</p>
+
+<h2 id="abweichungen">Die 5 typischen Abweichungen — mit Euro-Beträgen</h2>
+<p>Die folgende Übersicht zeigt die fünf Abweichungen, die beim Abgleich am häufigsten auftauchen — alle mit dem Satz von 0,38&nbsp;€ pro Kilometer und den Beispielwerten aus den anderen Beiträgen dieser Website, damit Sie Ihre eigene Differenz sofort einordnen können:</p>
+<table class="data">
+<tr><th>Abweichung</th><th>Beispielrechnung</th><th>Folge im Jahr</th></tr>
+<tr><td>1. Zu wenige Tage anerkannt (210 statt 216 Tage, 25 km)</td><td>25 km × 210 × 0,38&nbsp;€ = 1.995&nbsp;€ statt 2.052&nbsp;€</td><td><strong>57,00&nbsp;€ weniger</strong> Pauschale (17,10&nbsp;€ bei 30&nbsp;%)</td></tr>
+<tr><td>2. Entfernung gekürzt (24 statt 25 km, 216 Tage)</td><td>24 km × 216 × 0,38&nbsp;€ = 1.969,92&nbsp;€ statt 2.052&nbsp;€</td><td><strong>82,08&nbsp;€ weniger</strong> Pauschale (24,62&nbsp;€ bei 30&nbsp;%)</td></tr>
+<tr><td>3. Alte Staffelung angewendet (0,30&nbsp;€ bis km 20, 0,38&nbsp;€ ab km 21)</td><td>(20 × 0,30&nbsp;€ + 5 × 0,38&nbsp;€) × 216 = 1.706,40&nbsp;€ statt 2.052&nbsp;€</td><td><strong>345,60&nbsp;€ weniger</strong> Pauschale (103,68&nbsp;€ bei 30&nbsp;%)</td></tr>
+<tr><td>4. 4.500-€-Grenze falsch angewendet (55 km, 230 Tage, ÖPNV)</td><td>55 km × 230 × 0,38&nbsp;€ = 4.807&nbsp;€, begrenzt auf 4.500&nbsp;€</td><td><strong>307,00&nbsp;€ über der Grenze</strong> — nur die tatsächlichen Ticketkosten darüber hinaus sind ansetzbar</td></tr>
+<tr><td>5. Homeoffice-Tage doppelt gezählt oder Pauschale vergessen (124 Pendeltage + 92 Homeoffice-Tage, 25 km)</td><td>1.178&nbsp;€ + 552&nbsp;€ = 1.730&nbsp;€ statt 2.052&nbsp;€ bei 216 Pendeltagen</td><td><strong>322,00&nbsp;€ Unterschied</strong> in den Werbungskosten; 500&nbsp;€ über dem Pauschbetrag (150&nbsp;€ bei 30&nbsp;%)</td></tr>
+</table>
+<p>Drei der fünf Fälle verdienen einen zweiten Blick. Die alte Staffelung — Fall 3 — ist die teuerste Abweichung und zugleich die am leichtesten zu erkennende: Seit dem Steuerjahr 2026 gilt der einheitliche Satz von 0,38&nbsp;€ ab dem ersten Kilometer; die alte Staffelung mit 0,30&nbsp;€ bis Kilometer 20 und 0,38&nbsp;€ erst ab Kilometer 21 ist abgeschafft, wie die Übersicht zur <a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a> erklärt. Der Fehler unterschlägt bei jeder Strecke über 20 km genau 1,60&nbsp;€ pro Tag — die Differenz zwischen 9,50&nbsp;€ (25 km × 0,38&nbsp;€) und 7,90&nbsp;€ (20 × 0,30&nbsp;€ + 5 × 0,38&nbsp;€) —, also 345,60&nbsp;€ bei 216 Tagen, egal ob die Strecke 25 km oder 35 km lang ist: Bei 35 km sind es 2.527,20&nbsp;€ statt 2.872,80&nbsp;€, dieselbe Differenz von 345,60&nbsp;€. Der vierte Fall ist kein Fehler im engeren Sinn, sondern eine Grenze, die geprüft werden will: Bei 50 km und 230 Tagen sind es 4.370&nbsp;€ — unter der Grenze, alles in Ordnung. Bei 55 km und 230 Tagen sind es 4.807&nbsp;€ — über der Grenze, und nur die tatsächlichen Kosten für öffentliche Verkehrsmittel, die über 4.500&nbsp;€ liegen, dürfen darüber hinaus angesetzt werden. Wer mit dem Auto fährt, ist von der Grenze nicht betroffen: Wenn Ihr Bescheid trotzdem bei 4.500&nbsp;€ stoppt, prüfen Sie die Angabe zum Verkehrsmittel. Der fünfte Fall ist der subtilste: Ein Tag ist entweder ein Pendeltag oder ein Homeoffice-Tag, niemals beides — „ein Tag, eine Pauschale". Wer 216 Pendeltage ansetzt und zusätzlich 92 Homeoffice-Tage, hat 308 Tage angegeben. Umgekehrt gilt: Wer die Homeoffice-Tage aus den Pendeltagen herausnimmt, aber die Homeoffice-Pauschale von 6&nbsp;€ pro Tag vergisst, verschenkt 552&nbsp;€ Werbungskosten. Im Beispiel liegen die Werbungskosten mit 1.730&nbsp;€ um 500&nbsp;€ über dem Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€ — rund 150&nbsp;€ Steuerersparnis bei einem beispielhaften Grenzsteuersatz von 30&nbsp;% —, während die Pendlerpauschale allein mit 1.178&nbsp;€ noch unter der Schwelle läge und gar nicht wirken würde. Die Einzelheiten zur Kombination stehen im <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice-Beitrag</a>. Ein sechster Fall kommt bei Umzug oder Stellenwechsel hinzu: zwei Tätigkeitsstätten in einem Jahr. Im Beispiel 25 km an 180 Tagen zur ersten Tätigkeitsstätte (1.710&nbsp;€) und 18 km an 36 Tagen zur zweiten (246,24&nbsp;€) ergeben zusammen 1.956,24&nbsp;€ — in der Anlage N auf zwei Zeilen, mit jeweils eigener Entfernung und eigenen Tagen. Steht im Bescheid nur eine Zeile oder nur eine Strecke, fehlt die zweite.</p>
+
+<h2 id="pruefplan">Der Prüfplan: Bescheid, Erklärung, Kalender</h2>
+<p>Mit fünf Schritten prüfen Sie jeden Bescheid vollständig — und die Reihenfolge ist bewusst so gewählt, dass Sie zuerst rechnen und erst dann entscheiden, ob etwas zu unternehmen ist:</p>
+<p><strong>Schritt 1 — Eigene Rechnung aufschreiben.</strong> Entfernung, Tage und Verkehrsmittel aus Ihren Unterlagen, Pauschale nach der Formel Entfernung × 0,38&nbsp;€ × Tage, Homeoffice-Pauschale separat. Schreiben Sie die drei Eingabewerte und das Ergebnis auf ein Blatt — das ist Ihr Vergleichswert für alles Weitere.</p>
+<p><strong>Schritt 2 — Bescheidwert und Erläuterungen lesen.</strong> Vergleichen Sie den anerkannten Betrag mit Ihrem Vergleichswert und lesen Sie die Erläuterungen des Bescheids: Hat das Finanzamt einen Ihrer Werte geändert oder einen Hinweis vermerkt? Notieren Sie jede Änderung mit dem betroffenen Wert — Kilometer, Tage oder Verkehrsmittel.</p>
+<p><strong>Schritt 3 — Differenz einordnen.</strong> Rechnen Sie die Differenz in Tage oder Kilometer um, wie im Abgleich oben beschrieben, und ordnen Sie sie einem der fünf Fälle zu. Passt sie zu keinem Fall, prüfen Sie, ob zwei Tätigkeitsstätten vermischt wurden oder ob die 4.500-€-Grenze greift.</p>
+<p><strong>Schritt 4 — Belege bereitlegen.</strong> Für jeden strittigen Wert den passenden Beleg: Routenplaner-Ausdruck und Arbeitgeberbescheinigung für die Entfernung, Kalender und Dienstpläne für die Tage, Tickets oder Monatskarten für die tatsächlichen Kosten bei öffentlichen Verkehrsmitteln. Welche Belege für welchen Fall nötig sind, steht in der Übersicht zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen 2026</a> — für die Entfernungspauschale selbst sind kein Fahrtenbuch und keine Tankbelege nötig.</p>
+<p><strong>Schritt 5 — Entscheiden, ob etwas zu unternehmen ist.</strong> Nur wenn die Differenz nach Schritt 3 ein Fehler zu Ihren Ungunsten ist und sich — auch unter Berücksichtigung des Pauschbetrags von 1.230&nbsp;€ — steuerlich auswirkt, lohnt sich der nächste Schritt. Eine Differenz, die unter dem Pauschbetrag verschwindet, oder eine Differenz zu Ihren Gunsten, die auf einem Fehler in Ihren eigenen Angaben beruht, behandeln Sie anders: Im Zweifel fragen Sie Ihr Finanzamt oder Ihren Steuerberater, bevor die Einspruchsfrist abläuft.</p>
+<p>Führen Sie den Prüfplan am besten direkt nach Erhalt des Bescheids durch, nicht erst Wochen später: Die Frist läuft ab Bekanntgabe, und die Unterlagen — Kalender, Bescheinigung, Tickets — sind dann noch griffbereit. Wer den Bescheid erst nach Monaten prüft, muss die Unterlagen mühsam zusammensuchen, und die Frist kann bereits abgelaufen sein.</p>
+
+<h2 id="einspruch">Wenn etwas nicht stimmt: Einspruchsfrist und Belege</h2>
+<p>Wenn der Abgleich eine Abweichung zu Ihren Ungunsten zeigt, die sich steuerlich auswirkt, ist der nächste Schritt der Einspruch gegen den Bescheid — und hier gilt die eine Regel, die diese Website veröffentlicht: <strong>Die Einspruchsfrist beträgt einen Monat nach Bekanntgabe des Bescheids; danach wird der Bescheid bestandskräftig.</strong> Das steht in der Übersicht zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen 2026</a>, im Abschnitt zur Aufbewahrung: Belege sollten Sie mindestens aufbewahren, bis der Bescheid bestandskräftig ist — also bis die Einspruchsfrist abgelaufen ist und Sie keine Änderung mehr erwarten. Dieser Artikel nennt bewusst keine weiteren Fristen, Formulare oder Verfahrensschritte für den Einspruch: Wie der Einspruch im Einzelnen einzulegen ist, welche Angaben er enthalten muss und an wen er zu richten ist, entnehmen Sie den Hinweisen in Ihrem eigenen Bescheid oder erfragen Sie bei Ihrem Finanzamt oder bei einem Steuerberater. Was Sie in jedem Fall bereithalten sollten, sind die Belege aus Schritt 4 des Prüfplans — die Entfernung, die Tageszahl und, bei öffentlichen Verkehrsmitteln, die tatsächlichen Kosten. Zwei weitere Fristen aus derselben Übersicht helfen bei der Einordnung, ersetzen aber keine Beratung: Die Festsetzungsfrist des Finanzamts beträgt in der Regel vier Jahre ab Ende des Jahres, in dem die Steuer entstanden ist — solange kann das Finanzamt den Bescheid noch ändern, weshalb sich der Abgleich auch dann lohnt, wenn der Bescheid zu Ihren Gunsten abweicht. Und die Abgabefristen für die Erklärung selbst — ohne Berater bis 31. Juli 2027, mit Berater bis Ende Februar 2028 — betreffen die Abgabe der Erklärung für 2026, nicht den Einspruch gegen den Bescheid; sie stehen in der verlinkten Fristen-Übersicht und werden hier nicht wiederholt. Wenn Sie unsicher sind, ob eine Abweichung ein Fehler ist oder ob sich ein Einspruch lohnt, fragen Sie vor Ablauf der Frist: Ein Steuerberater oder ein Lohnsteuerhilfeverein kann die Rechnung in wenigen Minuten prüfen, und die Kosten dafür stehen in keinem Verhältnis zu einer Pauschale, die über Jahre falsch angesetzt wurde.</p>
+
+<h2 id="kein-fehler">Wenn es kein Fehler ist: Pauschbetrag und Vorauszahlung</h2>
+<p>Nicht jede Abweichung zwischen Ihrer Rechnung und dem Bescheid ist ein Fehler — und nicht jede Abweichung wirkt sich auf die Steuer aus. Der wichtigste Fall ist der <strong>Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€</strong>: Dieser Betrag wird jedem Arbeitnehmer automatisch gewährt, ohne dass etwas eingetragen werden muss, und die Werbungskosten wirken sich erst steuermindernd aus, wenn sie insgesamt über 1.230&nbsp;€ liegen. Mit 20 km und 216 Tagen (1.641,60&nbsp;€) liegen Sie schon mit der Pauschale allein über der Schwelle; mit 25 km und 124 Pendeltagen (1.178&nbsp;€) wirkt die Pendlerpauschale allein noch gar nicht — erst zusammen mit den 552&nbsp;€ Homeoffice-Pauschale (insgesamt 1.730&nbsp;€) wird sie wirksam. Wenn Ihr Bescheid also eine Pauschale unter 1.230&nbsp;€ zeigt und die Steuer trotzdem stimmt, ist das in der Regel kein Fehler, sondern der Pauschbetrag. Der zweite Fall betrifft die monatliche Lohnsteuer: Die Lohnsteuer, die monatlich vom Gehalt abgezogen wird, ist eine Vorauszahlung — der Bescheid stellt die endgültige Steuer für das Jahr fest. Eine Differenz zwischen der monatlichen Abrechnung und dem Bescheid ist deshalb normal und kein Hinweis auf einen Fehler bei der Pendlerpauschale. Prüfen Sie den Bescheid immer gegen Ihre eigene Jahresrechnung, nicht gegen eine einzelne Monatsabrechnung. Der dritte Fall betrifft die 4.500-€-Grenze: Wenn Sie mit öffentlichen Verkehrsmitteln fahren und Ihre tatsächlichen Ticketkosten unter 4.500&nbsp;€ liegen, ist ein Bescheidwert von 4.500&nbsp;€ kein Fehler, sondern die Grenze — erst wenn die tatsächlichen Kosten höher sind, dürfen sie darüber hinaus angesetzt werden, wie der Beitrag zu <a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV und Monatsticket 2026</a> zeigt. In allen drei Fällen gilt: Rechnen Sie nach, ordnen Sie die Differenz ein, und unternehmen Sie nur dann etwas, wenn die Differenz ein Fehler zu Ihren Ungunsten ist, der sich über den Pauschbetrag hinaus auswirkt. Rechnen Sie Ihr eigenes Modell mit unserem <a href="index.html">Pendlerpauschale-Rechner 2026</a> nach — dort geben Sie Entfernung, Arbeitstage und Homeoffice-Tage getrennt ein.</p>
+
+<h2 id="ausblick">Was 2027 bringt — und was nicht</h2>
+<p>Zum Steuerjahr 2027 gibt es Stand November 2026 <strong>keine festen Regeln</strong>: Weder ein neuer Kilometersatz noch eine Änderung der Entfernungspauschale, der Homeoffice-Pauschale oder der 4.500-€-Grenze ist beschlossen. Wer im Internet einen „Pendlerpauschale 2027"-Satz findet, sollte misstrauisch sein — bis der Gesetzgeber etwas beschliesst, gibt es keinen neuen Satz, auf den man sich verlassen könnte. Das gilt für die Bescheidprüfung genauso wie für die Erklärung selbst: Prüfen Sie den Bescheid für das Steuerjahr 2026 mit dem Satz von 0,38&nbsp;€, der Homeoffice-Pauschale von 6&nbsp;€ pro Tag und der Grenze von 4.500&nbsp;€, und rechnen Sie für 2027 erst dann mit etwas Neuem, wenn es offiziell verkündet wird. Wir aktualisieren unsere Übersicht, sobald der Gesetzgeber die Regeln für 2027 festlegt — die bestehende Übersicht zur <a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a> wird dann angepasst. Bis dahin gilt: Wer seine Tage sauber dokumentiert — Datum, Ziel, Strecke, getrennt nach Pendeltagen, Homeoffice-Tagen und Weder-noch-Tagen —, hat bei der nächsten Bescheidprüfung deutlich weniger Arbeit, egal welcher Satz dann gilt. Dieser Artikel dient der allgemeinen Information und stellt keine Steuerberatung dar. Alle Angaben ohne Gewähr; massgeblich sind die gesetzlichen Regelungen und Ihr Steuerbescheid.</p>
+
+    </div>
+
+</div>
+<h2 id="faq">Häufige Fragen</h2>
+<details>
+<summary>Wie prüfe ich, ob die Pendlerpauschale im Steuerbescheid stimmt?</summary>
+<p>Rechnen Sie Entfernung × 0,38&nbsp;€ × tatsächlich gefahrene Tage selbst nach und vergleichen Sie das Ergebnis mit dem im Bescheid anerkannten Betrag. Prüfen Sie dabei die drei Eingabewerte einzeln: die einfache Entfernung in vollen Kilometern, die Zahl der Pendeltage und das Verkehrsmittel mit Blick auf die 4.500-€-Grenze.</p>
+</details>
+<details>
+<summary>Was ist die häufigste Abweichung im Steuerbescheid bei der Pendlerpauschale?</summary>
+<p>Eine zu niedrige Tageszahl oder eine gekürzte Entfernung. Sechs fehlende Tage kosten bei 25 km bereits 57&nbsp;€ Pauschale, ein fehlender Kilometer bei 216 Tagen 82,08&nbsp;€. Die teuerste Abweichung ist die alte Staffelung mit 0,30&nbsp;€ bis Kilometer 20: Sie unterschlägt 1,60&nbsp;€ pro Tag, also 345,60&nbsp;€ bei 216 Tagen.</p>
+</details>
+<details>
+<summary>Wie lange habe ich Zeit, gegen den Steuerbescheid Einspruch einzulegen?</summary>
+<p>Nach der auf dieser Website veröffentlichten Regel beträgt die Einspruchsfrist einen Monat nach Bekanntgabe des Bescheids; danach wird der Bescheid bestandskräftig. Belege sollten Sie mindestens bis dahin aufbewahren. Wie der Einspruch im Einzelnen einzulegen ist, entnehmen Sie den Hinweisen in Ihrem Bescheid oder erfragen Sie beim Finanzamt oder bei einem Steuerberater.</p>
+</details>
+<details>
+<summary>Warum wirkt sich eine niedrigere Pendlerpauschale im Bescheid manchmal gar nicht aus?</summary>
+<p>Wegen des Arbeitnehmer-Pauschbetrags von 1.230&nbsp;€: Werbungskosten wirken sich erst aus, wenn sie insgesamt über 1.230&nbsp;€ liegen. Eine Pauschale von 1.178&nbsp;€ allein wirkt noch gar nicht — erst zusammen mit weiteren Werbungskosten, etwa der Homeoffice-Pauschale, wird sie wirksam.</p>
+</details>
+<details>
+<summary>Was mache ich, wenn der Bescheid eine höhere Pendlerpauschale anerkennt, als ich angesetzt habe?</summary>
+<p>Prüfen Sie den Wert genauso sorgfältig wie einen zu niedrigen: Vergleichen Sie Kilometer, Tage und Verkehrsmittel mit Ihren eigenen Unterlagen. Solange das Finanzamt den Bescheid noch ändern kann — die Festsetzungsfrist beträgt in der Regel vier Jahre ab Ende des Jahres, in dem die Steuer entstanden ist — lohnt sich der Abgleich in beide Richtungen.</p>
+</details>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="34" height="34">PendlerRechner</div>
+        <p>Der unabhängige Pendlerpauschale-Rechner für 2026: Entfernungspauschale berechnen, Neuregelung verstehen, Steuerersparnis schätzen.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Ratgeber</h4>
+        <ul>
+          <li><a href="index.html">Pendlerpauschale-Rechner</a></li>
+          <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+          <li><a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a></li>
+          <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+          <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+          <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+          <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+          <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug: Wohnortwechsel 2026</a></li>
+          <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+          <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+          <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+          <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+          <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+          <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+          <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+          <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+          <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+          <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+          <li><a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung: Anlage N</a></li>
+          <li><a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a></li>
+          <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="jahr">2026</span> PendlerRechner. Alle Rechte vorbehalten.</span>
+      <span>Unverbindliche Schätzung – keine Steuerberatung.</span>
+    </div>
+  </div>
+</footer>
+<div class="disclaimer-strip">Alle Berechnungen sind unverbindlich und ohne Gewähr – keine Steuerberatung.</div>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <div class="container">
+    <p>Wir verwenden nur technisch notwendige Speicherung (z.&nbsp;B. Ihre Cookie-Auswahl). Es findet kein Tracking statt. Details in der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.</p>
+    <div class="btn-row" style="margin-top:0">
+      <button class="btn" id="cookie-accept">Alle akzeptieren</button>
+      <button class="btn btn-ghost" id="cookie-necessary">Nur notwendige</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
