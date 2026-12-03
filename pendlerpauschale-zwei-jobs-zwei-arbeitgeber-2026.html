@@ -1,0 +1,343 @@
+<!--
+  DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/pendlerpauschale-rechner
+  Target filename: pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html
+  Target URL: https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html
+  Post-upload steps (for the publisher): add the URL to sitemap.xml (lastmod 2026-12-03), link it from index.html (guide section), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  Keyword basis: gap hypothesis (no measured Search Console numbers supplied for this keyword).
+  NOTE: SUBSTITUTE (2026-12-03 CHECK, strong): the queued pick 'Pendlerpauschale bei Umzug und Arbeitsplatzwechsel 2026' would duplicate the LIVE pendlerpauschale-umzug-wohnortwechsel-2026.html page. That live post was read in full (drafts/ copy verified live in the 2026-11-23 run): it covers the Wohnortwechsel with two addresses/two periods, the distance change (15 km vs 35 km), mid-year moves, Anlage N with two periods, Umzugskosten as a separate matter, AND expressly the case "Andert sich mit dem Umzug auch der Arbeitsort — etwa weil man den Arbeitgeber wechselt" (paired home/workplace periods, period by period). The wechselnde-einsatzorte post additionally covers changing workplaces and two fixed places, and the doppelte-haushaltsfuehrung post covers two homes/two distances. A combined Umzug+Arbeitsplatzwechsel post would restate those rules. This draft instead covers the DISTINCT two-employer/second-job angle: two jobs with two employers, each with its own erste Tatigkeitsstatte, days split between them and never double-counted. CHECK: the terms Zweitjob/Nebenjob/zwei Arbeitgeber/zweiter Arbeitgeber return ZERO hits in all pendlerpauschale-*.html drafts and no live sitemap entry covers two employers — live sitemap fetched 2026-12-03 lists: Neuerung, Arbeitstage, Anlage N, So funktioniert's, Werbungskosten, Was ist, FAQ, Homeoffice, Teilzeit, Fahrtenbuch, 2027, Dienstwagen, Fristen & Belege, Azubis & Studenten, Fahrgemeinschaft, Umzug, Grenzganger, Schichtarbeiter, OPNV/Monatsticket, doppelte Haushaltsfuhrung, wechselnde Einsatzorte, Krankheit/Urlaub/Homeoffice-Tage, Steuerbescheid/Einspruch, Entfernung messen. This draft follows the template drafts/pendlerpauschale-entfernung-messen-2026.html. All amounts/rules ONLY from the site's own published pages (drafts/pendlerpauschale-*.html + live pages fetched in prior runs): 0,38 EUR/km from the first kilometre, Homeoffice-Pauschale 6 EUR/day, Arbeitnehmer-Pauschbetrag 1.230 EUR (granted automatically; Werbungskosten only effective above it in total), 4.500 EUR cap for non-car users with the actual-ticket-costs exception, 220-230 days guideline, shortest road connection in whole kilometres rounded DOWN, one-way only, longer route only if regularly actually driven and obviously more traffic-favourable, Anlage N one line per Tatigkeitsstatte, no day counted twice (wechselnde-einsatzorte post). All worked examples recomputed in Python with half-up rounding: 22 km x 190 days x 0,38 = 1.588,40 EUR + 9 km x 96 days x 0,38 = 328,32 EUR = 1.916,72 EUR total (686,72 EUR above the 1.230 EUR Pauschbetrag); 30 km x 220 = 2.508,00 EUR + 14 km x 120 = 638,40 EUR = 3.146,40 EUR; 18 km x 230 = 1.573,20 EUR + 6 km x 80 = 182,40 EUR = 1.755,60 EUR; 60 km x 220 = 5.016 EUR capped at 4.500 EUR (non-car). NO 2027 rate stated; NO deadline or amount beyond the site's own published rules. General information only, not tax advice. No claim is made about a per-employer cap or per-employer Pauschbetrag — the cap and Pauschbetrag are stated only as the site states them (per person/year and in total).
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendlerpauschale bei zwei Jobs: Zwei Arbeitgeber 2026</title>
+<meta name="description" content="Pendlerpauschale bei zwei Jobs 2026: Zwei Arbeitgeber, zwei erste Tätigkeitsstätten — Entfernungen getrennt rechnen, Tage nicht doppelt zählen, 0,38 € je km.">
+<meta name="keywords" content="pendlerpauschale zwei jobs, pendlerpauschale zweiter arbeitgeber, pendlerpauschale nebenjob, zwei arbeitgeber pendlerpauschale, entfernungspauschale 2026 zwei jobs">
+<link rel="canonical" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">
+<link rel="alternate" hreflang="de" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e1a3a">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PendlerRechner">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Pendlerpauschale bei zwei Jobs: Zwei Arbeitgeber 2026">
+<meta property="og:description" content="Zwei Jobs, zwei Wege: Pendlerpauschale 2026 bei zwei Arbeitgebern — jede Strecke für sich rechnen, Tage sauber trennen, 0,38 € je Kilometer.">
+<meta property="og:url" content="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pendlerpauschale bei zwei Jobs: Zwei Arbeitgeber 2026">
+<meta name="twitter:description" content="Pendlerpauschale bei zwei Jobs 2026: zwei erste Tätigkeitsstätten, Tage nicht doppelt zählen, Anlage N mit einer Zeile je Tätigkeitsstätte.">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/#website",
+      "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/",
+      "name": "PendlerRechner",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html#article",
+      "headline": "Pendlerpauschale bei zwei Jobs: Zwei Arbeitgeber 2026",
+      "description": "Pendlerpauschale bei zwei Jobs 2026: Zwei Arbeitgeber, zwei erste Tätigkeitsstätten — Entfernungen getrennt rechnen, Tage nicht doppelt zählen, 0,38 € je km.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Zwei Jobs, zwei Arbeitgeber",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kann ich die Pendlerpauschale für zwei Jobs ansetzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, für die Wege zu jeder ersten Tätigkeitsstätte: Rechnen Sie jede Strecke für sich — einfache Entfernung mal 0,38 Euro mal die Tage, an denen Sie tatsächlich zu diesem Ort gefahren sind — und zählen Sie die beiden Teilbeträge zusammen. Kein Tag wird doppelt gezählt: Jeder Pendeltag gehört zu genau einem Ort."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zählt der Arbeitnehmer-Pauschbetrag von 1.230 Euro bei zwei Jobs doppelt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Der Arbeitnehmer-Pauschbetrag von 1.230 Euro wird jedem Arbeitnehmer automatisch gewährt. Ihre Werbungskosten — also die Pendlerpauschalen beider Jobs zusammen mit weiteren Werbungskosten — wirken sich erst steuermindernd aus, wenn sie insgesamt über 1.230 Euro liegen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gilt die 4.500-Euro-Grenze bei zwei Jobs für jeden Job einzeln?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die 4.500-Euro-Obergrenze gilt, wenn Sie kein eigenes Kraftfahrzeug nutzen, und sie greift pro Person und Jahr für die Wege zur ersten Tätigkeitsstätte, wie die Übersicht auf dieser Website erklärt. Rechnen Sie deshalb zuerst beide Teilbeträge zusammen und prüfen Sie die Grenze am Gesamtbetrag — nicht Job für Job getrennt. Ausnahme: Höhere tatsächliche Ticketkosten für den öffentlichen Nahverkehr dürfen angesetzt werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie trage ich zwei Jobs in der Anlage N ein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Für jede Tätigkeitsstätte tragen Sie eine eigene Zeile ein, mit der einfachen Entfernung und der Zahl der Tage, an denen Sie zu diesem Ort gefahren sind. Die Ausfüllanleitung steht in der Übersicht zur Steuererklärung mit Anlage N auf dieser Website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert, wenn ich einen der beiden Jobs mitten im Jahr wechsle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rechnen Sie jeden Zeitraum für sich: Die Tage vor dem Wechsel gehören zum alten Ort, die Tage nach dem Wechsel zum neuen Ort, jeweils mit der eigenen Entfernung. Die Trennlinie ist der erste Arbeitstag, an dem Sie zum neuen Ort gefahren sind."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="38" height="38">PendlerRechner</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Rechner</a></li>
+        <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+        <li><a href="pendlerpauschale-2027.html">Pauschale 2027</a></li>
+        <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+        <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+        <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+        <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+        <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug 2026</a></li>
+        <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+        <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+        <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+        <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+        <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+        <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+        <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html" class="active">Zwei Jobs 2026</a></li>
+        <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+        <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+        <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+        <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+        <li><a href="arbeitstage-berechnen.html">Arbeitstage</a></li>
+        <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero-compact">
+<div class="container">
+<span class="badge">ZWEI JOBS · 2026</span>
+<h1>Pendlerpauschale bei zwei Jobs: Zwei Arbeitgeber, zwei Wege</h1>
+<p class="lead">Zwei Jobs bedeuten zwei Wege — und zwei Rechnungen. Die Pendlerpauschale 2026 beträgt <strong>0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer</strong> der einfachen Strecke, für jede erste Tätigkeitsstätte getrennt: <strong>Entfernung × 0,38&nbsp;€ × tatsächlich gefahrene Tage</strong>, dann die Teilbeträge addieren. Beispiel: Hauptjob 22&nbsp;km an 190&nbsp;Tagen = <strong>1.588,40&nbsp;€</strong>, Nebenjob 9&nbsp;km an 96&nbsp;Tagen = <strong>328,32&nbsp;€</strong>, zusammen <strong>1.916,72&nbsp;€</strong>. Kein Tag wird doppelt gezählt, keine Entfernung wird gemittelt, und in der Anlage&nbsp;N bekommt jede Tätigkeitsstätte ihre eigene Zeile. Dieser Artikel erklärt die Trennung Schritt für Schritt — ohne die Regeln für Umzug, wechselnde Einsatzorte oder doppelte Haushaltsführung hier zu wiederholen: Dafür stehen die verlinkten Beiträge bereit.</p>
+</div>
+</section>
+<main class="container" id="inhalt">
+<div class="section">
+<div class="breadcrumbs"><a href="index.html">Start</a> › Zwei Jobs, zwei Arbeitgeber</div>
+<div class="card article">
+<div class="toc">
+<strong>Inhalt</strong>
+<ul>
+<li><a href="#regel">1. Die Regel in einem Satz</a></li>
+<li><a href="#zwei-orte">2. Zwei erste Tätigkeitsstätten: Was das bedeutet</a></li>
+<li><a href="#beispiele">3. Rechenbeispiele: Hauptjob plus Nebenjob</a></li>
+<li><a href="#tage">4. Tage zählen: Kein Tag doppelt</a></li>
+<li><a href="#entfernungen">5. Entfernungen messen: Jede Strecke für sich</a></li>
+<li><a href="#wechsel">6. Wenn ein Job mitten im Jahr wechselt oder wegfällt</a></li>
+<li><a href="#homeoffice">7. Homeoffice bei zwei Jobs</a></li>
+<li><a href="#grenzen">8. Grenzen: 4.500&nbsp;€ und der Pauschbetrag von 1.230&nbsp;€</a></li>
+<li><a href="#anlage-n">9. Eintragung in der Anlage N — kurz gefasst</a></li>
+<li><a href="#belege">10. Belege: Zwei Listen führen</a></li>
+<li><a href="#fehler">11. Die 5 häufigsten Fehler bei zwei Jobs</a></li>
+<li><a href="#faq">Häufige Fragen</a></li>
+</ul>
+</div>
+
+<h2 id="regel">1. Die Regel in einem Satz</h2>
+<p>Die Entfernungspauschale — die amtliche Bezeichnung der Pendlerpauschale — hängt an drei Größen: der einfachen Entfernung, der Zahl der tatsächlich gefahrenen Tage und dem Satz von 0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer. Bei zwei Jobs gilt diese Regel zweimal, einmal für jeden Job: Jeder Job hat seine eigene einfache Entfernung und seine eigene Tageszahl, und die Pauschale ist die Summe der beiden Teilbeträge. Das ist die vollständige Regel, und alles, was in diesem Artikel folgt, ist ihre Anwendung auf den Alltag mit zwei Arbeitgebern. Keine weitere Regel wird hier behauptet, und keine Zahl stammt aus einer anderen Quelle als den veröffentlichten Seiten dieser Website und den Rechnungen, die aus ihnen folgen. Die Grundlagen zum neuen Satz stehen in unserer Übersicht zur <a href="pendlerpauschale-2026-neuerung.html">Pendlerpauschale 2026: neue 0,38-€-Regel</a>, den Rechner selbst finden Sie auf der <a href="index.html">Startseite</a>. Wer nur einen Arbeitgeber hat, aber an wechselnden Orten arbeitet, liest den Beitrag zu den <a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">wechselnden Einsatzorten</a>; wer umzieht, liest den Beitrag zum <a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug und Wohnortwechsel</a>. Dieser Artikel behandelt nur den Fall, dass zwei voneinander unabhängige Arbeitsverhältnisse nebeneinander bestehen — Hauptjob und Nebenjob, zwei Teilzeitjobs, oder ein Job plus eine regelmäßige zweite Tätigkeit mit eigener erster Tätigkeitsstätte.</p>
+<p>Warum die Trennung so wichtig ist, zeigt ein Blick auf die Formel. Die Pauschale ist Entfernung mal Satz mal Tage: km × 0,38&nbsp;€ × Arbeitstage. Bei einem Job wirkt ein Fehler in der Entfernung an jedem Pendeltag des Jahres nach. Bei zwei Jobs wirkt er an jedem Pendeltag beider Jobs nach — und ein zweiter Fehler kommt hinzu, wenn die beiden Tageszahlen vermischt werden. Wer 190&nbsp;Tage zum Hauptjob fährt und 96&nbsp;Tage zum Nebenjob, hat 286 Pendeltage im Jahr, aber keine der beiden Entfernungen gilt für alle 286&nbsp;Tage. Wer alle Tage mit der längeren Entfernung rechnet, setzt 96&nbsp;Tage zu viel mit der falschen Strecke an; wer alle Tage mit der kürzeren rechnet, verschenkt 190&nbsp;Tage mit der längeren Strecke. Ein Kilometer mehr oder weniger kostet bei 230&nbsp;Tagen 87,40&nbsp;€ im Jahr, bei 216&nbsp;Tagen 82,08&nbsp;€ — und bei zwei Jobs kostet derselbe Messfehler zweimal, einmal je Strecke. Messen Sie also beide Strecken, bevor Sie eintragen, und notieren Sie beide, mit Datum und Route.</p>
+
+<h2 id="zwei-orte">2. Zwei erste Tätigkeitsstätten: Was das bedeutet</h2>
+<p>Die erste Tätigkeitsstätte ist der Ort, an dem Sie Ihre Arbeit für einen Arbeitgeber regelmäßig verrichten — in der Regel der Betrieb, das Büro oder der feste Standort, dem Sie zugeordnet sind. Bei zwei Arbeitgebern haben Sie in der Regel zwei erste Tätigkeitsstätten, eine je Arbeitsverhältnis. Das ist der entscheidende Unterschied zu den wechselnden Einsatzorten: Dort wechseln die Orte innerhalb eines einzigen Arbeitsverhältnisses, und nur die Wege zur ersten Tätigkeitsstätte zählen für die Pauschale, während die Wege zu anderen Einsatzorten getrennt erfasst werden. Bei zwei Jobs dagegen steht jeder Job für sich: Der Weg zum Hauptjob ist ein Pendelweg, und der Weg zum Nebenjob ist ebenfalls ein Pendelweg — nur eben ein anderer, mit einer anderen Entfernung und anderen Tagen. Die Anlage-N-Anleitung auf dieser Website sagt es so: Für jede Tätigkeitsstätte tragen Sie eine eigene Zeile ein, mit der einfachen Entfernung und den Tagen, an denen Sie zu diesem Ort gefahren sind. Genau diese Trennung ist der Kern dieses Artikels.</p>
+<p>Drei Abgrenzungen helfen, den Fall richtig einzuordnen. Erstens: Zwei Jobs bei demselben Arbeitgeber an zwei Standorten sind kein Fall von zwei Arbeitgebern, sondern ein Fall von zwei Tätigkeitsstätten — die Rechnung ist dieselbe, zwei Entfernungen und zwei Tageszahlen, aber die Zuordnung in der Anlage&nbsp;N folgt der Anleitung für mehrere Arbeitsorte, und der Beitrag zu den wechselnden Einsatzorten erklärt die Abgrenzung für Tage, an denen Sie gar nicht zur ersten Tätigkeitsstätte fahren. Zweitens: Ein Jobwechsel mitten im Jahr ist kein Fall von zwei Jobs, sondern ein Fall von zwei Zeiträumen — der Beitrag zum Umzug erklärt das Prinzip der paarweisen Betrachtung von Zeitraum und Ort, und Abschnitt&nbsp;6 unten wendet es auf den Jobwechsel an. Drittens: Eine selbstständige Nebentätigkeit neben dem Angestelltenjob folgt anderen Regeln für die Wege, die in diesem Artikel bewusst nicht behauptet werden — hier geht es um zwei Arbeitsverhältnisse als Arbeitnehmer, mit jeweils eigener erster Tätigkeitsstätte. Wenn Sie unsicher sind, welcher Fall auf Sie zutrifft, prüfen Sie zuerst die Zuordnung: Welchem Arbeitgeber gehört der Ort, zu dem Sie an einem bestimmten Tag gefahren sind? Die Antwort auf diese Frage entscheidet, in welche Zeile der Tag gehört — und sie entscheidet auch, ob Sie überhaupt zwei Zeilen brauchen.</p>
+<p>Ein praktischer Punkt gleich zu Beginn: Die beiden Jobs müssen nicht gleichzeitig bestehen, um getrennt gerechnet zu werden. Wer den Hauptjob das ganze Jahr hat und den Nebenjob nur von März bis Oktober, rechnet den Nebenjob nur mit den Tagen in diesem Zeitraum — die Monate davor und danach gehören nicht dazu. Umgekehrt gilt: Wer den Nebenjob erst im Laufe des Jahres aufnimmt, rechnet ab dem ersten Arbeitstag beim neuen Arbeitgeber, nicht rückwirkend ab Januar. Die Trennlinie ist immer der erste Arbeitstag, an dem Sie zum jeweiligen Ort gefahren sind, nicht das Datum des Vertrags oder der internen Mitteilung. Das ist dieselbe Logik wie beim Umzug, nur auf den Arbeitsort angewandt: Entscheidend ist, von wo aus und wohin Sie tatsächlich gefahren sind.</p>
+
+<h2 id="beispiele">3. Rechenbeispiele: Hauptjob plus Nebenjob</h2>
+<p>Drei Beispiele zeigen die Größenordnung — alle mit dem Satz von 0,38&nbsp;€ ab dem ersten Kilometer, einfacher Strecke, in vollen Kilometern abgerundet, und nur mit Tagen, an denen tatsächlich gefahren wurde.</p>
+<p><strong>Beispiel 1 — Hauptjob weit, Nebenjob nah.</strong> Eine Beschäftigte fährt an 190&nbsp;Tagen im Jahr 22&nbsp;km zum Hauptjob und an 96&nbsp;Tagen 9&nbsp;km zum Nebenjob, an unterschiedlichen Tagen. Die Rechnung lautet: 22&nbsp;km × 0,38&nbsp;€ × 190&nbsp;Tage = 1.588,40&nbsp;€ für den Hauptjob, plus 9&nbsp;km × 0,38&nbsp;€ × 96&nbsp;Tage = 328,32&nbsp;€ für den Nebenjob, zusammen 1.916,72&nbsp;€ Werbungskosten aus der Pendlerpauschale. Würde sie stattdessen alle 286&nbsp;Tage mit der längeren Entfernung von 22&nbsp;km rechnen, käme sie auf 4.130,96&nbsp;€ — mehr als das Doppelte des korrekten Betrags. Würde sie alle Tage mit der kürzeren Entfernung rechnen, käme sie auf 979,44&nbsp;€ — nur gut die Hälfte. Beide Fehler entstehen aus derselben Ursache: einer einzigen Entfernung für zwei verschiedene Wege.</p>
+<p><strong>Beispiel 2 — Zwei annähernd gleichwertige Jobs.</strong> Ein Beschäftigter fährt an 220&nbsp;Tagen 30&nbsp;km zum ersten Job und an 120&nbsp;Tagen 14&nbsp;km zum zweiten Job. Die Rechnung: 30&nbsp;km × 0,38&nbsp;€ × 220&nbsp;Tage = 2.508,00&nbsp;€, plus 14&nbsp;km × 0,38&nbsp;€ × 120&nbsp;Tage = 638,40&nbsp;€, zusammen 3.146,40&nbsp;€. Der zweite Job trägt hier gut ein Fünftel zum Gesamtbetrag bei — wer ihn vergisst, weil er „nur“ ein Nebenjob ist, verschenkt 638,40&nbsp;€ Pauschale. Umgekehrt zeigt das Beispiel auch, warum die Tageszahl so wichtig ist: Der zweite Job hat weniger als halb so viele Tage wie der erste, obwohl die Entfernung fast halb so groß ist — die Tageszahl entscheidet, nicht die Entfernung allein.</p>
+<p><strong>Beispiel 3 — Kurzer Nebenjob, viele Tage beim Hauptjob.</strong> Eine Beschäftigte fährt an 230&nbsp;Tagen 18&nbsp;km zum Hauptjob und an 80&nbsp;Tagen 6&nbsp;km zum Nebenjob. Die Rechnung: 18&nbsp;km × 0,38&nbsp;€ × 230&nbsp;Tage = 1.573,20&nbsp;€, plus 6&nbsp;km × 0,38&nbsp;€ × 80&nbsp;Tage = 182,40&nbsp;€, zusammen 1.755,60&nbsp;€. Auch die kurze Strecke von 6&nbsp;km zählt ab dem ersten Kilometer — die alte Staffelung mit 0,30&nbsp;€ bis Kilometer 20 ist seit 2026 abgeschafft, und es gibt keine Mindestentfernung, unterhalb derer die Pauschale entfällt. Wer den Nebenjob deshalb weglässt, weil „6&nbsp;km sich nicht lohnen“, verschenkt 182,40&nbsp;€ — und bei 230&nbsp;Tagen wäre selbst 1&nbsp;km schon 87,40&nbsp;€ wert. Rechnen Sie den Rechner auf der <a href="index.html">Startseite</a> für beide Strecken getrennt nach, und vergleichen Sie: Entfernung, Tage und Satz müssen in beiden Rechnungen stimmen, sonst stimmt die Summe nicht.</p>
+<p>Alle drei Beispiele haben eines gemeinsam: Die Summe ist größer als jeder einzelne Teilbetrag, aber kleiner als die Rechnung mit einer einzigen, gemittelten Entfernung — und genau das ist der Punkt. Die Pauschale belohnt nicht die längste Strecke, sondern die tatsächlich gefahrenen Strecken, Tag für Tag, Ort für Ort. Wer die Beispiele mit seinen eigenen Zahlen nachrechnet, sollte zuerst die beiden Tageszahlen festhalten und erst dann die Entfernungen einsetzen: Die Tageszahl ist die Größe, die am häufigsten falsch ist, weil Urlaub, Krankheit und Homeoffice-Tage herausfallen, wie der Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice-Tagen</a> erklärt.</p>
+
+<h2 id="tage">4. Tage zählen: Kein Tag doppelt</h2>
+<p>Die wichtigste Zählregel bei zwei Jobs lautet: Jeder Pendeltag gehört zu genau einer Tätigkeitsstätte — zu der, zu der Sie an diesem Tag gefahren sind. Kein Tag wird doppelt gezählt, und keine Entfernung wird auf zwei Orte angewandt. Das folgt direkt aus der Regel, die der Beitrag zu den wechselnden Einsatzorten für zwei feste Orte formuliert: Die Tage gehören zum jeweiligen Ort, kein Tag wird doppelt gezählt, und keine Entfernung wird gemittelt. Bei zwei Jobs gilt dieselbe Regel, nur dass die beiden Orte zu zwei verschiedenen Arbeitgebern gehören. Führen Sie deshalb zwei Tageslisten, eine je Job, und tragen Sie jeden Tag nur in eine Liste ein. Ein Tag, an dem Sie nur zum Hauptjob gefahren sind, gehört in die Hauptjob-Liste; ein Tag, an dem Sie nur zum Nebenjob gefahren sind, gehört in die Nebenjob-Liste; ein Tag, an dem Sie gar nicht gefahren sind — Urlaub, Krankheit, Homeoffice — gehört in keine der beiden Listen.</p>
+<p>Was gilt an einem Tag, an dem Sie zu beiden Orten fahren? Dieser Artikel behauptet dafür keine eigene Regel, weil die veröffentlichten Seiten dieser Website für den Zwei-Arbeitgeber-Fall keine ausdrückliche Same-Day-Regel nennen. Die saubere Lösung ist die, die auch die anderen Beiträge empfehlen: Dokumentieren Sie, wohin Sie an diesem Tag tatsächlich gefahren sind, und ordnen Sie den Tag dem Ort zu, zu dem die Fahrt tatsächlich führte — ohne dieselbe einfache Entfernung zweimal anzusetzen. Wer an einem Tag vom Wohnort zum Hauptjob und von dort weiter zum Nebenjob fährt, hat nicht zwei voneinander unabhängige einfache Strecken vom Wohnort aus gefahren, sondern eine Kette von Wegen; die einfache Entfernung vom Wohnort zum Nebenjob beschreibt diesen Tag nicht. In einem solchen Fall ist die Rückfrage beim Steuerberater oder die Nachfrage im Beitrag zum <a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Prüfen des Steuerbescheids</a> der sicherere Weg, als den Tag zweimal mit voller Entfernung anzusetzen. Die allermeisten Zwei-Job-Fälle sind einfacher: Die Jobs liegen an unterschiedlichen Tagen — wochentags der Hauptjob, am Wochenende oder an festen Abenden der Nebenjob — und dann ist die Trennung eindeutig. Wenn Ihre Jobs so liegen, ist die Zählung eine reine Addition: Tage des Hauptjobs plus Tage des Nebenjobs, jede Liste für sich, keine Überschneidung.</p>
+<p>Die Tageszahl selbst folgt der 220- bis 230-Tage-Richtlinie, die in der Übersicht auf dieser Website genannt wird: Wer fünf Tage in der Woche arbeitet und Urlaub, Feiertage, Krankheit und Homeoffice-Tage abzieht, landet in der Regel bei 220 bis 230&nbsp;Tagen — für den Hauptjob. Der Nebenjob hat seine eigene Tageszahl, die oft deutlich kleiner ist: ein oder zwei Tage in der Woche, ein Wochenende im Monat, oder eine Saison von wenigen Monaten. Rechnen Sie die Tageszahl des Nebenjobs nicht aus der des Hauptjobs hoch, und runden Sie sie nicht auf: 96&nbsp;Tage sind 96&nbsp;Tage, auch wenn 100&nbsp;Tage runder klingen. Der Beitrag zum <a href="arbeitstage-berechnen.html">Berechnen der Arbeitstage</a> zeigt, wie Sie von den Kalendertagen zu den tatsächlich gefahrenen Tagen kommen — für jeden Job getrennt.</p>
+
+<h2 id="entfernungen">5. Entfernungen messen: Jede Strecke für sich</h2>
+<p>Für jede der beiden Strecken gilt dieselbe Messregel, die der Beitrag zum <a href="pendlerpauschale-entfernung-messen-2026.html">richtigen Messen der Entfernung</a> ausführlich erklärt: Maßgeblich ist die kürzeste Straßenverbindung zwischen Wohnung und erster Tätigkeitsstätte, abgerundet auf volle Kilometer, und nur die einfache Strecke. Eine längere, aber verkehrsgünstigere Route dürfen Sie nur ansetzen, wenn Sie sie regelmäßig tatsächlich fahren und sie offensichtlich verkehrsgünstiger ist — alle drei Bedingungen müssen erfüllt sein, für jede Strecke einzeln. Es ist möglich, dass für den Hauptjob die kürzeste Verbindung gilt, während für den Nebenjob die längere, offensichtlich verkehrsgünstigere Route angesetzt werden darf — oder umgekehrt. Prüfen Sie jede Strecke für sich, mit ihrem eigenen Routenplaner-Vergleich und ihrer eigenen Notiz. Die kürzeste Verbindung ist eine Eigenschaft der Straße, nicht des Routenplaners: Wenn zwei Messungen für dieselbe Verbindung auseinanderliegen, ist mindestens eine falsch, und die Prüfung besteht darin, beide Routen nachzuvollziehen und die kürzeste zu nehmen.</p>
+<p>Die Rundung verdient besondere Aufmerksamkeit, weil sie bei zwei Jobs zweimal zuschlägt. Die Entfernung wird abgerundet auf volle Kilometer: 24,7&nbsp;km werden zu 24&nbsp;km, 25,1&nbsp;km werden zu 25&nbsp;km, 25,0&nbsp;km bleiben 25&nbsp;km. Wer bei beiden Strecken jeweils einen Kilometer zu viel ansetzt, setzt bei 220&nbsp;Tagen und 96&nbsp;Tagen zusammen 167,20&nbsp;€ zu viel an — 83,60&nbsp;€ für die erste Strecke und 83,60&nbsp;€ für die zweite, wenn beide mit 220&nbsp;Tagen gerechnet würden, und entsprechend weniger, wenn die Tageszahlen kleiner sind. Wer bei beiden Strecken jeweils einen Kilometer zu wenig ansetzt, verschenkt denselben Betrag. Notieren Sie deshalb für jede Strecke die gemessene Entfernung mit Nachkommastelle, den abgerundeten Wert und das Datum der Messung — und messen Sie die zweite Strecke neu, statt die erste zu kopieren. Die beiden Strecken beginnen zwar an derselben Wohnung, aber sie enden an verschiedenen Orten, und die kürzeste Verbindung zu jedem Ort ist eine andere. Ein häufiger Fehler ist, die Entfernung zum Nebenjob aus der Entfernung zum Hauptjob zu schätzen („ungefähr halb so weit“): Schätzen ist bei der Entfernung immer falsch, weil der Fehler sich an jedem Pendeltag wiederholt.</p>
+<p>Auch ein Umzug wirkt auf beide Strecken, aber nicht unbedingt gleich: Wer umzieht, muss beide Entfernungen neu messen, denn die kürzeste Verbindung vom neuen Wohnort zum Hauptjob und vom neuen Wohnort zum Nebenjob sind zwei neue Zahlen. Der Beitrag zum <a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug</a> erklärt das Prinzip der zwei Zeiträume — vor dem Umzug mit der alten Entfernung, nach dem Umzug mit der neuen — und bei zwei Jobs gilt es für jeden Job: alte Entfernung mal alte Tage plus neue Entfernung mal neue Tage, je Job getrennt, dann die beiden Jobs addieren. Wer nur eine der beiden Strecken neu misst, rechnet die andere mit einer Entfernung, die seit dem Umzug nicht mehr stimmt.</p>
+
+<h2 id="wechsel">6. Wenn ein Job mitten im Jahr wechselt oder wegfällt</h2>
+<p>Zwei Jobs sind selten das ganze Jahr über unverändert: Ein Nebenjob endet, ein Hauptjob wird gewechselt, ein zweiter Job kommt im Sommer hinzu. Die Regel dafür ist dieselbe wie beim Umzug und bei den wechselnden Einsatzorten: Rechnen Sie jeden Zeitraum für sich. Die Trennlinie ist der erste Arbeitstag, an dem Sie zum neuen Ort gefahren sind, nicht das Datum der internen Mitteilung oder des Vertrags. Die Tage vor dem Wechsel gehören zum alten Ort, die Tage nach dem Wechsel zum neuen Ort, jeweils mit der eigenen Entfernung. Ein Beispiel: Wer bis Ende Juni 110&nbsp;Tage zu einem Nebenjob in 14&nbsp;km Entfernung fährt und ab Juli einen anderen Nebenjob in 20&nbsp;km Entfernung an 80&nbsp;Tagen ausübt, rechnet 14&nbsp;km × 110&nbsp;Tage × 0,38&nbsp;€ = 582,80&nbsp;€ für den alten Nebenjob und 20&nbsp;km × 80&nbsp;Tage × 0,38&nbsp;€ = 608,00&nbsp;€ für den neuen — zusammen 1.190,80&nbsp;€ für die Nebenjobs, plus die Pauschale des Hauptjobs, die davon unberührt bleibt. Wer dagegen das ganze Jahr mit einer der beiden Entfernungen rechnen würde, läge in beiden Richtungen falsch: Die alte Entfernung gilt nicht für die Tage nach dem Wechsel, und die neue gilt nicht rückwirkend für die Monate davor.</p>
+<p>Wenn ein Job ganz wegfällt, endet die Rechnung für diesen Job mit dem letzten tatsächlich gefahrenen Tag — nicht mit dem Ende des Vertrags, wenn danach keine Fahrt mehr stattgefunden hat, und nicht mit dem Ende des Jahres. Umgekehrt beginnt ein neuer Job mit dem ersten tatsächlich gefahrenen Tag. Das klingt selbstverständlich, wird aber häufig falsch gemacht, weil die Tageszahl aus dem Kalender oder aus dem Vertrag übernommen wird, statt aus den tatsächlich gefahrenen Tagen. Führen Sie deshalb für jeden Job eine eigene Liste mit Start- und Enddatum der tatsächlichen Fahrten, und prüfen Sie am Jahresende, ob die Listen lückenlos sind: Jeder Tag, an dem Sie gefahren sind, muss in genau einer Liste stehen, und kein Tag darf in beiden Listen stehen. Wenn ein Jobwechsel mit einem Umzug zusammenfällt, kommen beide Trennungen zusammen: neuer Wohnort und neuer Arbeitsort, Zeitraum für Zeitraum, paarweise betrachtet — der Beitrag zum Umzug erklärt, warum Wohnung und Arbeitsort immer paarweise betrachtet werden müssen, und bei zwei Jobs gilt das für jedes Paar aus Wohnung und Tätigkeitsstätte.</p>
+
+<h2 id="homeoffice">7. Homeoffice bei zwei Jobs</h2>
+<p>Homeoffice und Pendlerpauschale schließen sich an einem Tag für denselben Job aus: An einem Tag, an dem Sie für einen Job die Homeoffice-Pauschale von 6&nbsp;€ ansetzen, setzen Sie für diesen Job keine Pendlerpauschale an — und umgekehrt. Das ist die Regel, die der Beitrag zur <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice-Pauschale</a> und der Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice-Tagen</a> erklären, und sie gilt für jeden Job getrennt. Wer also an einem Tag von zu Hause für den Hauptjob arbeitet und am selben Tag zum Nebenjob fährt, setzt für den Hauptjob die Homeoffice-Pauschale an und für den Nebenjob die Pendlerpauschale — die beiden Jobs werden nicht vermischt, und der Tag wird nicht doppelt für dieselbe Tätigkeit gezählt. Wer an einem Tag für beide Jobs von zu Hause arbeitet, setzt die Homeoffice-Pauschale nach den Regeln an, die der Homeoffice-Beitrag erklärt, und keine Pendlerpauschale für diesen Tag. Die Homeoffice-Pauschale beträgt 6&nbsp;€ pro Tag; ein Beispiel zur Größenordnung: 100&nbsp;Homeoffice-Tage für einen Job ergeben 600&nbsp;€ Homeoffice-Pauschale für diesen Job — ein Betrag, der zu den Werbungskosten zählt, aber nicht mit der Pendlerpauschale desselben Tags addiert wird.</p>
+<p>Die praktische Folge für die Tageszählung ist einfach, aber fehleranfällig: Ziehen Sie die Homeoffice-Tage von der Tageszahl des jeweiligen Jobs ab, nicht von der Gesamttageszahl beider Jobs. Wenn Sie 30&nbsp;Tage im Jahr für den Hauptjob von zu Hause arbeiten und 10&nbsp;Tage für den Nebenjob, dann hat der Hauptjob 30&nbsp;Tage weniger und der Nebenjob 10&nbsp;Tage weniger — und nicht beide Jobs zusammen 40&nbsp;Tage weniger in einer gemeinsamen Liste. Führen Sie die Homeoffice-Tage deshalb in denselben zwei Listen wie die Pendeltage, mit einer eigenen Markierung, damit am Jahresende klar ist, welcher Tag welcher Kategorie angehört. Wer Teilzeit arbeitet, beachtet zusätzlich die Regeln des Beitrags zur <a href="pendlerpauschale-teilzeit-2026.html">Pendlerpauschale bei Teilzeit</a>: Die Tageszahl folgt den tatsächlich gefahrenen Tagen, nicht der vertraglichen Wochenarbeitszeit, und das gilt für jeden Job für sich. Und wer einen Dienstwagen für einen der beiden Jobs nutzt, liest den Beitrag zum <a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen</a> — die Regeln für den Dienstwagen gelten für den Job, zu dem der Wagen gehört, und ändern nichts an der Rechnung für den anderen Job.</p>
+
+<h2 id="grenzen">8. Grenzen: 4.500&nbsp;€ und der Pauschbetrag von 1.230&nbsp;€</h2>
+<p>Zwei Grenzen bestimmen, was von der Pauschale am Ende ankommt — und beide gelten für die Summe, nicht für jeden Job einzeln. Die erste ist die 4.500-€-Obergrenze: Wer kein eigenes Kraftfahrzeug nutzt — also mit öffentlichen Verkehrsmitteln fährt, mit dem Fahrrad fährt oder Mitfahrer in einer Fahrgemeinschaft ist —, kann die Pauschale nur bis zu 4.500&nbsp;€ im Jahr ansetzen, wie die Übersicht auf dieser Website und der Beitrag zum <a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV und Monatsticket</a> erklären. Die Grenze greift pro Person und Jahr für die Wege zur ersten Tätigkeitsstätte. Rechnen Sie deshalb zuerst beide Teilbeträge zusammen und prüfen Sie die Grenze am Gesamtbetrag. Ein Beispiel: Wer mit Bus und Bahn 60&nbsp;km an 220&nbsp;Tagen fährt, kommt rechnerisch auf 5.016&nbsp;€ — die auf 4.500&nbsp;€ gedeckelt werden, wenn kein eigenes Kraftfahrzeug genutzt wird. Die Ausnahme ist wichtig: Sind die tatsächlichen ÖPNV-Ticketkosten höher als 4.500&nbsp;€, dürfen die tatsächlichen Kosten angesetzt werden. Autofahrer sind von der Grenze nicht betroffen: Wer mit dem eigenen Auto fährt, kann die Pauschale auch über 4.500&nbsp;€ hinaus in voller Höhe ansetzen. Wer für den einen Job mit dem Auto fährt und für den anderen mit Bus und Bahn, prüft die Grenze für den Teil, der ohne eigenes Kraftfahrzeug zurückgelegt wurde, nach den Regeln, die der ÖPNV-Beitrag erklärt — und vermischt die beiden Verkehrsmittel nicht in einer einzigen Rechnung.</p>
+<p>Die zweite Grenze ist der Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€: Dieser Betrag wird jedem Arbeitnehmer automatisch gewährt, ohne dass etwas eingetragen werden muss. Ihre Werbungskosten wirken sich erst steuermindernd aus, wenn sie insgesamt über 1.230&nbsp;€ liegen. Das Wort „insgesamt“ ist bei zwei Jobs der entscheidende Punkt: Die Pendlerpauschalen beider Jobs werden zusammengezählt, zusammen mit weiteren Werbungskosten, und erst die Summe wird mit dem Pauschbetrag verglichen. Im Beispiel&nbsp;1 oben liegt die Summe bei 1.916,72&nbsp;€ — also 686,72&nbsp;€ über dem Pauschbetrag. Wer nur den Hauptjob betrachten würde, käme auf 1.588,40&nbsp;€ und damit ebenfalls über den Pauschbetrag; wer nur den Nebenjob betrachten würde, käme auf 328,32&nbsp;€ und damit allein noch nicht über den Pauschbetrag — aber zusammen mit dem Hauptjob wirkt auch der Nebenjob voll. Umgekehrt gilt: Wer mit beiden Jobs zusammen unter 1.230&nbsp;€ bleibt, hat von der Pauschale allein noch keine steuermindernde Wirkung — erst zusammen mit weiteren Werbungskosten wird sie wirksam. Das ist kein Nachteil des Nebenjobs, sondern die normale Wirkung des Pauschbetrags: Er wird einmal gewährt, und alles, was darüber liegt, zählt. Die Fahrgemeinschaftsregeln gelten übrigens für jeden Job getrennt, wenn Sie für einen Job in einer Fahrgemeinschaft mitfahren und für den anderen allein fahren: Der Beitrag zur <a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft</a> erklärt, wie Mitfahrer ihre Tage und Entfernungen ansetzen.</p>
+
+<h2 id="anlage-n">9. Eintragung in der Anlage N — kurz gefasst</h2>
+<p>Für jede Tätigkeitsstätte tragen Sie in der Anlage&nbsp;N eine eigene Zeile ein, mit der einfachen Entfernung und der Zahl der Tage, an denen Sie zu diesem Ort gefahren sind. Das ist die Regel, die die Anlage-N-Anleitung auf dieser Website und der Beitrag zum richtigen Messen der Entfernung wiederholen, und sie gilt bei zwei Jobs genauso wie bei zwei Tätigkeitsstätten eines Arbeitgebers. Tragen Sie also den Hauptjob in einer Zeile ein und den Nebenjob in einer zweiten Zeile — mit jeweils eigener Entfernung, eigenen Tagen und eigenem Verkehrsmittel, wenn das Verkehrsmittel je Job unterschiedlich ist. Die Angabe des Verkehrsmittels entscheidet unter anderem, ob die 4.500-€-Obergrenze greift, wie der ÖPNV-Beitrag erklärt: Wer für den einen Job mit dem eigenen Auto fährt und für den anderen mit Bus und Bahn, gibt das Verkehrsmittel je Tätigkeitsstätte an, nicht pauschal für das ganze Jahr. Die Ausfüllanleitung selbst steht in der Übersicht zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a> und wird hier bewusst nicht wiederholt — dieser Artikel erklärt nur, warum zwei Zeilen nötig sind und was in jede Zeile gehört: Entfernung und Tage, je Ort getrennt, ohne Durchschnitt und ohne Vermischung.</p>
+<p>Prüfen Sie vor dem Absenden drei Dinge. Erstens: Steht jeder Tag nur in einer Zeile? Zählen Sie die Tage beider Zeilen zusammen und vergleichen Sie die Summe mit Ihren beiden Tageslisten — sie muss übereinstimmen, Tag für Tag. Zweitens: Steht in jeder Zeile die Entfernung, die zu diesem Ort gehört, und nicht die Entfernung des anderen Jobs? Vertauschte Entfernungen sind der häufigste Eintragungsfehler bei zwei Jobs, weil die Zahlen ähnlich aussehen und die Zeilen nebeneinander stehen. Drittens: Ist das Verkehrsmittel je Zeile richtig angegeben? Ein falsch angegebenes Verkehrsmittel kann die 4.500-€-Grenze auslösen oder verhindern, obwohl die tatsächliche Nutzung eine andere war. Wenn Sie eine der drei Prüfungen nicht bestehen, korrigieren Sie die Eintragung, bevor Sie die Erklärung abgeben — nachträgliche Korrekturen sind möglich, aber aufwendiger, wie der Beitrag zum <a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Prüfen des Steuerbescheids</a> erklärt. Und wenn Sie unsicher sind, ob ein Ort überhaupt eine erste Tätigkeitsstätte ist, klären Sie die Zuordnung zuerst: Die Zeile in der Anlage&nbsp;N folgt der Zuordnung, nicht umgekehrt.</p>
+
+<h2 id="belege">10. Belege: Zwei Listen führen</h2>
+<p>Die Pendlerpauschale selbst braucht keine Tank- oder Ticketbelege: Sie deckt die Kosten pauschal ab, unabhängig vom Verkehrsmittel, wie der Beitrag zur Fahrgemeinschaft erklärt. Was Sie brauchen, sind zwei saubere Listen — eine je Job — mit Datum, Ort und, bei Bedarf, Verkehrsmittel. Die Listen sind Ihre Belege dafür, dass die Tageszahlen stimmen und dass kein Tag doppelt gezählt wurde. Der Beitrag zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen 2026</a> erklärt im Detail, welche Unterlagen das Finanzamt sehen will und wie lange Sie sie aufbewahren sollten; hier geht es nur um die Zwei-Job-Besonderheit: Führen Sie die Listen getrennt, von Anfang an, und nicht erst am Jahresende aus dem Gedächtnis. Ein Kalender, in dem Sie jeden Pendeltag mit einem Kürzel für den Job markieren, reicht völlig — Hauptsache, die Markierung ist eindeutig und die Liste ist vollständig. Wer die Listen erst im Dezember rekonstruiert, wird Tage vergessen oder doppelt zählen, und genau das ist der Fehler, den die Trennung verhindern soll.</p>
+<p>Zusätzlich zu den Tageslisten brauchen Sie für jede Strecke die Messnotiz: Startadresse, Zieladresse, gemessene Entfernung mit Nachkommastelle, abgerundeter Wert und Datum der Messung — und bei der Umweg-Regel der Grund für die längere Route. Bewahren Sie die Notizen für beide Strecken getrennt auf, damit Sie bei einer Nachfrage sofort zeigen können, wie jede Entfernung zustande gekommen ist. Wenn Sie für einen Job mit Bus und Bahn fahren und die tatsächlichen Ticketkosten höher sind als die gedeckelte Pauschale, brauchen Sie zusätzlich die Ticketbelege: Ticket, Abonnement und Zahlungsnachweise gehören dann zu den Unterlagen, wie der ÖPNV-Beitrag erklärt. Und wenn Sie für einen Job einen Dienstwagen nutzen, gelten die Belegregeln des Dienstwagen-Beitrags für diesen Job — die Fahrtenbuch-Regeln stehen im Beitrag <a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a> und werden hier nicht wiederholt. Die Faustregel für alle Belege lautet: Was Sie nicht notiert haben, können Sie bei einer Nachfrage nicht belegen — und was Sie nicht belegen können, steht gegen die Messung des Finanzamts.</p>
+
+<h2 id="fehler">11. Die 5 häufigsten Fehler bei zwei Jobs</h2>
+<p><strong>Fehler 1 — Eine Entfernung für beide Jobs.</strong> Wer alle Tage mit der längeren oder alle Tage mit der kürzeren Entfernung rechnet, liegt in beiden Fällen falsch. Rechnen Sie jede Strecke für sich, mit eigenen Tagen, und addieren Sie die Teilbeträge.</p>
+<p><strong>Fehler 2 — Tage doppelt zählen.</strong> Wer einen Tag in beiden Listen führt, setzt dieselbe Fahrt zweimal an. Jeder Tag gehört zu genau einem Ort. Prüfen Sie die Summe der Tageszahlen gegen Ihren Kalender.</p>
+<p><strong>Fehler 3 — Den Nebenjob vergessen.</strong> Wer den Nebenjob weglässt, weil er „nur“ ein Nebenjob ist, verschenkt die Pauschale für alle Tage dieses Jobs — im Beispiel&nbsp;2 sind das 638,40&nbsp;€. Auch kurze Strecken zählen ab dem ersten Kilometer.</p>
+<p><strong>Fehler 4 — Den Pauschbetrag je Job ansetzen.</strong> Der Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€ wird einmal gewährt, und die Werbungskosten wirken erst, wenn sie insgesamt darüber liegen. Wer den Pauschbetrag je Job abzieht, rechnet ihn doppelt.</p>
+<p><strong>Fehler 5 — Die 4.500-€-Grenze je Job prüfen.</strong> Die Grenze greift pro Person und Jahr für die Wege zur ersten Tätigkeitsstätte, wenn kein eigenes Kraftfahrzeug genutzt wird. Prüfen Sie sie am Gesamtbetrag, nicht Job für Job — und vergessen Sie die Ausnahme für höhere tatsächliche Ticketkosten nicht.</p>
+<p>Ein sechster Fehler, der in der Praxis häufig vorkommt, ist die Vermischung mit dem Umzug: Wer mitten im Jahr umzieht und gleichzeitig den Job wechselt, muss beide Trennungen sauber auseinanderhalten — neuer Wohnort und neuer Arbeitsort, Zeitraum für Zeitraum, paarweise. Der Beitrag zum Umzug erklärt das Prinzip, und Abschnitt&nbsp;6 oben wendet es auf den Jobwechsel an. Wer die beiden Trennungen vermischt, rechnet am Ende mit einer Entfernung, die weder zum alten noch zum neuen Paar aus Wohnung und Arbeitsort gehört. Allgemeine Information: Dieser Artikel erklärt die Regeln, wie sie auf den veröffentlichten Seiten dieser Website stehen, und ersetzt keine Steuerberatung. Für Ihre konkrete Situation — insbesondere bei Grenzgänger-Fällen, bei denen der Beitrag zu den <a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgängern</a> eigene Regeln erklärt — wenden Sie sich an Ihren Steuerberater oder an das Finanzamt.</p>
+
+<h2 id="faq">Häufige Fragen</h2>
+<details>
+<summary>Kann ich die Pendlerpauschale für zwei Jobs ansetzen?</summary>
+<p>Ja, für die Wege zu jeder ersten Tätigkeitsstätte: Rechnen Sie jede Strecke für sich — einfache Entfernung mal 0,38&nbsp;€ mal die Tage, an denen Sie tatsächlich zu diesem Ort gefahren sind — und zählen Sie die beiden Teilbeträge zusammen. Kein Tag wird doppelt gezählt: Jeder Pendeltag gehört zu genau einem Ort.</p>
+</details>
+<details>
+<summary>Zählt der Arbeitnehmer-Pauschbetrag von 1.230 € bei zwei Jobs doppelt?</summary>
+<p>Nein. Der Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€ wird jedem Arbeitnehmer automatisch gewährt. Ihre Werbungskosten — also die Pendlerpauschalen beider Jobs zusammen mit weiteren Werbungskosten — wirken sich erst steuermindernd aus, wenn sie insgesamt über 1.230&nbsp;€ liegen.</p>
+</details>
+<details>
+<summary>Gilt die 4.500-€-Grenze bei zwei Jobs für jeden Job einzeln?</summary>
+<p>Die 4.500-€-Obergrenze gilt, wenn Sie kein eigenes Kraftfahrzeug nutzen, und sie greift pro Person und Jahr für die Wege zur ersten Tätigkeitsstätte, wie die Übersicht auf dieser Website erklärt. Rechnen Sie deshalb zuerst beide Teilbeträge zusammen und prüfen Sie die Grenze am Gesamtbetrag. Ausnahme: Höhere tatsächliche Ticketkosten für den öffentlichen Nahverkehr dürfen angesetzt werden.</p>
+</details>
+<details>
+<summary>Wie trage ich zwei Jobs in der Anlage N ein?</summary>
+<p>Für jede Tätigkeitsstätte tragen Sie eine eigene Zeile ein, mit der einfachen Entfernung und der Zahl der Tage, an denen Sie zu diesem Ort gefahren sind. Die Ausfüllanleitung steht in der Übersicht zur Steuererklärung mit Anlage N auf dieser Website.</p>
+</details>
+<details>
+<summary>Was passiert, wenn ich einen der beiden Jobs mitten im Jahr wechsle?</summary>
+<p>Rechnen Sie jeden Zeitraum für sich: Die Tage vor dem Wechsel gehören zum alten Ort, die Tage nach dem Wechsel zum neuen Ort, jeweils mit der eigenen Entfernung. Die Trennlinie ist der erste Arbeitstag, an dem Sie zum neuen Ort gefahren sind.</p>
+</details>
+</div>
+</div>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="34" height="34">PendlerRechner</div>
+        <p>Der unabhängige Pendlerpauschale-Rechner für 2026: Entfernungspauschale berechnen, Neuregelung verstehen, Steuerersparnis schätzen.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Ratgeber</h4>
+        <ul>
+          <li><a href="index.html">Pendlerpauschale-Rechner</a></li>
+          <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+          <li><a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a></li>
+          <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+          <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+          <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+          <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+          <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug: Wohnortwechsel 2026</a></li>
+          <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+          <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+          <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+          <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+          <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+          <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+          <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">Zwei Jobs: Zwei Arbeitgeber 2026</a></li>
+          <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+          <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+          <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+          <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+          <li><a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung: Anlage N</a></li>
+          <li><a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a></li>
+          <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="jahr">2026</span> PendlerRechner. Alle Rechte vorbehalten.</span>
+      <span>Unverbindliche Schätzung – keine Steuerberatung.</span>
+    </div>
+  </div>
+</footer>
+<div class="disclaimer-strip">Alle Berechnungen sind unverbindlich und ohne Gewähr – keine Steuerberatung.</div>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <div class="container">
+    <p>Wir verwenden nur technisch notwendige Speicherung (z.&nbsp;B. Ihre Cookie-Auswahl). Es findet kein Tracking statt. Details in der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.</p>
+    <div class="btn-row" style="margin-top:0">
+      <button class="btn" id="cookie-accept">Alle akzeptieren</button>
+      <button class="btn btn-ghost" id="cookie-necessary">Nur notwendige</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
