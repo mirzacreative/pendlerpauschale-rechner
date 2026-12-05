@@ -1,0 +1,364 @@
+<!--
+DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/pendlerpauschale-rechner
+  Target filename: pendlerpauschale-1230-euro-grenze-2026.html
+  Target URL: https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-1230-euro-grenze-2026.html
+  Post-upload steps (for the publisher): upload this file, add the URL to sitemap.xml (lastmod 2026-12-05), link it from index.html (homepage), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: this draft follows the site's existing template (pendlerpauschale-erste-taetigkeitsstaette-2026.html, Dec 4). CHECK (strong) 2026-12-05: SUBSTITUTE keyword — the queued keyword "Pendlerpauschale bei Krankheit und Urlaub: was zählt als Arbeitstag 2026" was NOT drafted because live page pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html (in the live sitemap, lastmod 2026-11-30) already covers Krankheit/Urlaub/Homeoffice days as its core. The substitute angle here is ONLY break-even/threshold logic: the 1.230 EUR Werbungskostenpauschale, when the Pendlerpauschale alone exceeds it, worked break-even examples, the 4.500 EUR cap, and combining with other Werbungskosten in general terms. The Krankheit/Urlaub post touches the 1.230 EUR figure only in one section ("Grenzen: 4.500 EUR und der Pauschbetrag von 1.230 EUR") while answering which days count; it has no break-even table, no inverted formula, and no minimum-days/minimum-km logic — so this post does not duplicate its core. The 2026-neuerung, so-funktionierts and erste-Taetigkeitsstaette posts mention the 1.230 EUR figure only in passing. werbungskosten.html is listed in the live sitemap (lastmod 2026-10-17) but returned HTTP 404 on direct fetch 2026-12-05, so it is NOT linked from this draft. Target URL verified 404 and absent from the live sitemap 2026-12-05. Only site-published rules used: 0,38 EUR/km ab dem ersten Kilometer (2026-neuerung page; the old 0,30 EUR for the first 20 km applied only until 2025), 1.230 EUR Arbeitnehmer-Pauschbetrag, 4.500 EUR cap for those without their own car (exception: higher actual public-transport ticket costs), 6 EUR/day Homeoffice-Pauschale (no annual maximum stated on the site — none is stated here). NO 2027 rate invented. All worked examples recomputed in Python with half-up rounding: 10km x 230d = 874,00 (shortfall 356,00); 14km x 230d = 1.223,60 (shortfall 6,40); 15km x 216d = 1.231,20 (excess 1,20); 25km x 220d = 2.090,00 (excess 860,00); 28km x 138d = 1.468,32 + 92 x 6 EUR = 552,00, total 2.020,32 (excess 790,32); 12km x 210d = 957,60 + 400,00 other Werbungskosten = 1.357,60 (excess 127,60); 10km x 230d = 874,00 + 400,00 = 1.274,00 (excess 44,00); 8km x 220d = 668,80 + 46 x 6 EUR = 276,00, total 944,80 (shortfall 285,20); 50km x 240d = 4.560,00 capped to 4.500,00 (loss 60,00); 60km x 230d = 5.244,00 capped to 4.500,00 (loss 744,00); 50km x 230d = 4.370,00 (under cap).
+  Keyword basis: gap hypothesis (no measured Search Console numbers supplied for this keyword).
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendlerpauschale: 1.230-€-Grenze 2026 – ab wann sie wirkt</title>
+<meta name="description" content="1.230-€-Grenze 2026: Ab wann wirkt die Pendlerpauschale? Break-even-Tabelle für km × Tage × 0,38 €, 4.500-€-Grenze und Kombination mit weiteren Werbungskosten.">
+<meta name="keywords" content="pendlerpauschale 1230 euro grenze, arbeitnehmer-pauschbetrag 1230, ab wann lohnt sich pendlerpauschale, break-even pendlerpauschale, pendlerpauschale 2026 0,38 euro, 4500 euro grenze">
+<link rel="canonical" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-1230-euro-grenze-2026.html">
+<link rel="alternate" hreflang="de" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-1230-euro-grenze-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e1a3a">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PendlerRechner">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Pendlerpauschale: 1.230-€-Grenze 2026 – ab wann sie wirkt">
+<meta property="og:description" content="Ab wann wirkt die Pendlerpauschale 2026? Die 1.230-€-Grenze erklärt: Break-even für Kilometer und Tage, 4.500-€-Deckel und weitere Werbungskosten.">
+<meta property="og:url" content="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-1230-euro-grenze-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pendlerpauschale: 1.230-€-Grenze 2026 – ab wann sie wirkt">
+<meta name="twitter:description" content="Ab wann wirkt die Pendlerpauschale 2026? Die 1.230-€-Grenze erklärt: Break-even für Kilometer und Tage, 4.500-€-Deckel und weitere Werbungskosten.">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/#website",
+      "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/",
+      "name": "PendlerRechner",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-1230-euro-grenze-2026.html#article",
+      "headline": "Pendlerpauschale: 1.230-€-Grenze 2026 – ab wann sie wirkt",
+      "description": "1.230-€-Grenze 2026: Ab wann wirkt die Pendlerpauschale? Break-even-Tabelle für km × Tage × 0,38 €, 4.500-€-Grenze und Kombination mit weiteren Werbungskosten.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-1230-euro-grenze-2026.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "1.230-€-Grenze",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-1230-euro-grenze-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist die 1.230-€-Grenze bei der Pendlerpauschale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die 1.230 € sind der Arbeitnehmer-Pauschbetrag: ein Sockelbetrag an Werbungskosten, der jedem Arbeitnehmer automatisch gewährt wird, ohne dass etwas eingetragen werden muss. Nur die Werbungskosten, die insgesamt über 1.230 € liegen, wirken sich zusätzlich steuermindernd aus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ab wie vielen Kilometern lohnt sich die Pendlerpauschale 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt von den gefahrenen Tagen ab: Bei 220 bis 230 Pendeltagen braucht es mindestens 15 volle Kilometer einfache Strecke, damit die Pauschale allein die 1.230-€-Grenze erreicht (15 km × 0,38 € × 216 Tage = 1.231,20 €). Bei weniger Tagen braucht es entsprechend mehr Kilometer, bei mehr Tagen weniger."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zählt die Pendlerpauschale allein oder zusammen mit anderen Werbungskosten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zusammen: Für die 1.230-€-Grenze werden alle Werbungskosten addiert — die Pendlerpauschale, die Homeoffice-Pauschale und weitere Werbungskosten. Auch eine Pauschale unter 1.230 € ist deshalb ein vollwertiger Baustein, sobald die Summe über der Grenze liegt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert an der 4.500-€-Grenze?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wer kein eigenes Kraftfahrzeug nutzt, kann die Pendlerpauschale nur bis zu 4.500 € im Jahr ansetzen. Liegt die reine Rechnung darüber, wird der Betrag auf 4.500 € gekappt. Ausnahme: Höhere tatsächliche Kosten für öffentliche Verkehrsmittel dürfen angesetzt werden. Autofahrer sind von der Grenze nicht betroffen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Helfen Homeoffice-Tage, über die 1.230-€-Grenze zu kommen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, als eigener Baustein: Für jeden Tag, an dem Sie überwiegend zu Hause arbeiten und nicht zur ersten Tätigkeitsstätte fahren, gilt die Homeoffice-Pauschale von 6 € pro Tag. Jeder Tag zählt nur einmal — entweder als Pendeltag oder als Homeoffice-Tag — aber beide Pauschalen werden für die 1.230-€-Grenze zusammengezählt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wo trage ich die Pendlerpauschale in der Steuererklärung ein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Anlage N zur Einkommensteuererklärung: Für jede erste Tätigkeitsstätte eine eigene Zeile, mit der einfachen Entfernung und den Tagen, an denen Sie zu diesem Ort gefahren sind. Die Ausfüllanleitung steht in der Übersicht zur Steuererklärung mit Anlage N auf dieser Website."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="38" height="38">PendlerRechner</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Rechner</a></li>
+        <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+        <li><a href="pendlerpauschale-2027.html">Pauschale 2027</a></li>
+        <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+        <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+        <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+        <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+        <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug 2026</a></li>
+        <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+        <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+        <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+        <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+        <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+        <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+        <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">Zwei Jobs 2026</a></li>
+        <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+        <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+        <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+        <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+        <li><a href="arbeitstage-berechnen.html">Arbeitstage</a></li>
+        <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero hero-compact">
+<div class="container">
+<span class="badge">1.230-€-GRENZE · 2026</span>
+<h1>Pendlerpauschale und die 1.230-Euro-Grenze: Ab wann sich der Weg zur Arbeit lohnt (2026)</h1>
+<p class="lead">Die Pendlerpauschale 2026 beträgt <strong>0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer</strong> der einfachen Strecke — aber sie wirkt sich nicht automatisch steuermindernd aus. Erst wenn die Werbungskosten insgesamt über dem <strong>Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€</strong> liegen, senkt der darüber liegende Teil das zu versteuernde Einkommen zusätzlich. Dieser Beitrag beantwortet die Frage, ab wann sich der Weg zur Arbeit in diesem Sinne lohnt: mit der Break-even-Formel, mit Tabellen für die Mindesttage je Entfernung und die Mindestentfernung je Tageszahl, mit Rechenbeispielen knapp unter und knapp über der Grenze, mit der <strong>4.500-€-Grenze</strong> für alle ohne eigenes Kraftfahrzeug und mit der Kombination mit weiteren Werbungskosten. Welche einzelnen Tage als Pendeltage zählen, erklärt der Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice</a> — hier geht es nur um die Schwelle selbst: um die Rechnung, die entscheidet, ob die Pauschale allein oder erst zusammen mit anderen Werbungskosten über 1.230&nbsp;€ kommt. Ihre eigene Pauschale berechnen Sie mit dem <a href="index.html">Pendlerpauschale-Rechner</a> auf der Startseite.</p>
+</div>
+</section>
+<main class="container" id="inhalt">
+<div class="section">
+<div class="breadcrumbs"><a href="index.html">Start</a> › 1.230-€-Grenze</div>
+<div class="card article">
+<div class="toc">
+<strong>Inhalt</strong>
+<ul>
+<li><a href="#regel">1. Die Schwelle verstehen: Was die 1.230 € bedeuten</a></li>
+<li><a href="#formel">2. Die Break-even-Formel: Kilometer × Tage × 0,38 €</a></li>
+<li><a href="#tabelle-tage">3. Tabelle: Mindesttage je Entfernung</a></li>
+<li><a href="#tabelle-km">4. Tabelle: Mindestentfernung je Tageszahl</a></li>
+<li><a href="#beispiele">5. Rechenbeispiele: Knapp darunter, knapp darüber</a></li>
+<li><a href="#kombinieren">6. Mit weiteren Werbungskosten kombinieren</a></li>
+<li><a href="#homeoffice">7. Homeoffice als zweiter Baustein</a></li>
+<li><a href="#deckel">8. Die 4.500-€-Grenze: Wann der Deckel greift</a></li>
+<li><a href="#arbeitstage">9. Arbeitstage: Die Eingangsgrösse sauber zählen</a></li>
+<li><a href="#aufteilen">10. Wenn sich Entfernung oder Tage aufteilen</a></li>
+<li><a href="#anlage-n">11. Eintragung in der Anlage N und Prüfung mit dem Rechner</a></li>
+<li><a href="#fehler">12. Die 5 häufigsten Fehler an der Grenze</a></li>
+<li><a href="#faq">Häufige Fragen</a></li>
+</ul>
+</div>
+<h2 id="regel">1. Die Schwelle verstehen: Was die 1.230 € bedeuten</h2>
+<p>Die 1.230&nbsp;€ sind kein Freibetrag für die Pendlerpauschale und keine Grenze, unterhalb derer die Pauschale verboten wäre — sie sind der Arbeitnehmer-Pauschbetrag, ein Sockelbetrag an Werbungskosten, der jedem Arbeitnehmer automatisch gewährt wird, ohne dass etwas eingetragen oder nachgewiesen werden muss. Die praktische Folge ist einfach, wird aber oft missverstanden: Werbungskosten wirken sich erst dann zusätzlich steuermindernd aus, wenn sie insgesamt über 1.230&nbsp;€ liegen. Liegen sie darunter oder genau bei 1.230&nbsp;€, ändert sich durch die Eintragung rechnerisch nichts, weil der Sockelbetrag ohnehin angesetzt wird. Liegen sie darüber, senkt der Teil über 1.230&nbsp;€ das zu versteuernde Einkommen — und nur dieser übersteigende Teil bringt die zusätzliche Wirkung. Ein Beispiel macht den Unterschied deutlich: Eine Pendlerpauschale von 874&nbsp;€ allein liegt 356&nbsp;€ unter der Grenze und wirkt für sich genommen nicht zusätzlich. Eine Pauschale von 2.090&nbsp;€ dagegen liegt 860&nbsp;€ über der Grenze, und genau diese 860&nbsp;€ sind der Betrag, der zusätzlich wirkt. Daraus folgt die wichtigste Einsicht dieses Beitrags: Die Frage „Lohnt sich die Pendlerpauschale für mich?“ ist in Wahrheit fast immer die Frage „Komme ich mit allen Werbungskosten zusammen über 1.230&nbsp;€?“ — denn die Grenze gilt für die Summe, nicht für die Pauschale allein. Wer nur die Pauschale betrachtet und sie unter der Grenze findet, gibt unter Umständen zu früh auf: Zusammen mit weiteren Werbungskosten kann dieselbe Pauschale voll wirksam werden, wie Abschnitt 6 zeigt. Umgekehrt hilft auch die grösste Pauschale nichts, wenn sie falsch gerechnet ist: Entfernung, Tage und Satz müssen stimmen, sonst steht die Schwellenrechnung auf falschen Eingangsgrössen. Wie die Pauschale grundsätzlich funktioniert, erklärt die Übersicht <a href="so-funktionierts.html">So funktioniert die Pendlerpauschale 2026</a>; die neue 0,38-€-Regel ab dem ersten Kilometer erklärt die Seite zur <a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a>. Die alte Staffel — 0,30&nbsp;€ für die ersten 20 Kilometer und 0,38&nbsp;€ erst ab dem 21. Kilometer — galt nur bis 2025 und spielt für die 2026er-Rechnung keine Rolle mehr; wer mit der alten Staffel rechnet, unterschätzt gerade kurze Wege systematisch.</p>
+<h2 id="formel">2. Die Break-even-Formel: Kilometer × Tage × 0,38 €</h2>
+<p>Die Pendlerpauschale folgt einer einzigen Formel: <strong>volle Kilometer der einfachen Strecke × 0,38&nbsp;€ × tatsächlich gefahrene Tage</strong>. Die Break-even-Frage dreht diese Formel um: Statt zu fragen, wie hoch die Pauschale bei gegebener Entfernung und Tageszahl ist, fragen wir, welche Kombination aus Entfernung und Tagen nötig ist, um genau 1.230&nbsp;€ zu erreichen. Dazu teilen wir die Grenze durch den Satz: 1.230&nbsp;€ ÷ 0,38&nbsp;€ = 3.236,84. Das Produkt aus Entfernung und Tagen — die sogenannten Kilometer-Tage — muss also rechnerisch 3.236,84 erreichen, damit die Pauschale allein die Grenze erreicht. Weil nur volle Kilometer angesetzt werden und nur ganze Tage zählen, braucht es in der Praxis ein Produkt von mindestens rund 3.237 Kilometer-Tagen: 15 Kilometer × 216 Tage ergeben 3.240 Kilometer-Tage und damit 1.231,20&nbsp;€, also gerade eben über der Grenze, während 14 Kilometer × 230 Tage nur 3.220 Kilometer-Tage ergeben und damit 1.223,60&nbsp;€ — also 6,40&nbsp;€ unter der Grenze, trotz der höchstmöglichen Tageszahl im üblichen Rahmen. Diese Umkehrung ist der ganze Trick der Schwellenrechnung: Wer seine Entfernung kennt, kann sofort ausrechnen, wie viele Tage er mindestens fahren muss; wer seine Tageszahl kennt, kann sofort ausrechnen, wie viele Kilometer er mindestens brauchen würde. Die beiden Tabellen in den nächsten Abschnitten führen diese Umkehrung für die gängigen Entfernungen und Tageszahlen vollständig aus, sodass Sie Ihren eigenen Fall ablesen können, ohne selbst zu teilen. Wichtig ist dabei die Richtung der Rundung: Bei der Mindesttage-Tabelle wird immer auf den nächsten ganzen Tag aufgerundet, bei der Mindestentfernungs-Tabelle immer auf den nächsten vollen Kilometer — denn ein halber Tag oder ein halber Kilometer kann nicht angesetzt werden, und Abrunden würde die Grenze verfehlen. Und ebenso wichtig ist die Abgrenzung: Die Formel beschreibt nur die Pendlerpauschale allein. Sobald weitere Werbungskosten hinzukommen, sinkt die Schwelle, die die Pauschale selbst erreichen muss — die Formel bleibt dieselbe, aber der Zielwert ist dann nicht mehr 1.230&nbsp;€, sondern 1.230&nbsp;€ minus den übrigen Werbungskosten, wie Abschnitt 6 im Einzelnen zeigt.</p>
+<h2 id="tabelle-tage">3. Tabelle: Mindesttage je Entfernung</h2>
+<p>Die folgende Tabelle beantwortet die Frage: „Ich weiss, wie weit ich fahre — wie viele Tage muss ich mindestens fahren, damit die Pauschale allein die 1.230-€-Grenze erreicht?“ Die Mindesttage sind auf ganze Tage aufgerundet; die letzte Spalte zeigt die Pauschale genau bei dieser Mindesttagezahl, also den knappstmöglichen Wert über der Grenze. Lesen Sie die Tabelle von Ihrer Entfernung aus: Wer 10 Kilometer fährt, braucht 324 Tage — in einem einzigen Jahr nicht erreichbar, denn selbst bei 230 Tagen im üblichen Rahmen bleibt die Pauschale mit 874,00&nbsp;€ deutlich unter der Grenze. Wer 14 Kilometer fährt, braucht 232 Tage und verfehlt die Grenze im üblichen Rahmen von 220 bis 230 Tagen ebenfalls, wenn auch nur knapp: Bei 230 Tagen sind es 1.223,60&nbsp;€. Erst ab 15 Kilometern wird die Grenze im üblichen Rahmen erreichbar — 216 Tage genügen dann, und bei 230 Tagen sind es 1.311,00&nbsp;€. Ab 20 Kilometern sinkt die Mindesttagezahl auf 162 Tage, ab 30 Kilometern auf 108 Tage, und bei 50 Kilometern genügen 65 Tage. Die Tabelle zeigt damit auch, warum kurze Wege so oft unter der Grenze bleiben: Nicht weil der Satz zu niedrig wäre, sondern weil das Produkt aus Entfernung und Tagen zu klein ist — und weil die Tageszahl nach oben begrenzt ist, kann eine kurze Entfernung durch noch so viele Tage nicht mehr ausgeglichen werden, sobald die rechnerisch nötige Tagezahl über dem liegt, was ein Jahr hergibt.</p>
+<table>
+<tr><th>Entfernung (einfach)</th><th>Mindesttage für 1.230 €</th><th>Pauschale bei Mindesttagen</th><th>Pauschale bei 230 Tagen</th></tr>
+<tr><td>5 km</td><td>648 Tage</td><td>1.231,20 €</td><td>437,00 €</td></tr>
+<tr><td>8 km</td><td>405 Tage</td><td>1.231,20 €</td><td>699,20 €</td></tr>
+<tr><td>10 km</td><td>324 Tage</td><td>1.231,20 €</td><td>874,00 €</td></tr>
+<tr><td>12 km</td><td>270 Tage</td><td>1.231,20 €</td><td>1.048,80 €</td></tr>
+<tr><td>14 km</td><td>232 Tage</td><td>1.234,24 €</td><td>1.223,60 €</td></tr>
+<tr><td>15 km</td><td>216 Tage</td><td>1.231,20 €</td><td>1.311,00 €</td></tr>
+<tr><td>18 km</td><td>180 Tage</td><td>1.231,20 €</td><td>1.573,20 €</td></tr>
+<tr><td>20 km</td><td>162 Tage</td><td>1.231,20 €</td><td>1.748,00 €</td></tr>
+<tr><td>25 km</td><td>130 Tage</td><td>1.235,00 €</td><td>2.185,00 €</td></tr>
+<tr><td>30 km</td><td>108 Tage</td><td>1.231,20 €</td><td>2.622,00 €</td></tr>
+<tr><td>40 km</td><td>81 Tage</td><td>1.231,20 €</td><td>3.496,00 €</td></tr>
+<tr><td>50 km</td><td>65 Tage</td><td>1.235,00 €</td><td>4.370,00 €</td></tr>
+</table>
+<p>Zwei Zeilen verdienen einen zweiten Blick. Erstens die 14-Kilometer-Zeile: Sie ist die knappste Verfehlung der ganzen Tabelle — 232 Tage wären nötig, 230 Tage sind im üblichen Rahmen das Maximum, und die Differenz beträgt nur 6,40&nbsp;€. Wer 14 Kilometer fährt, sollte deshalb besonders genau prüfen, ob weitere Werbungskosten hinzukommen, denn schon ein kleiner weiterer Betrag hebt die Summe über die Grenze. Zweitens die 5- und 8-Kilometer-Zeilen: Sie zeigen, dass die Pauschale allein bei sehr kurzen Wegen die Grenze in einem Jahr grundsätzlich nicht erreichen kann — 648 beziehungsweise 405 Tage gibt es in keinem Jahr. Das ist kein Fehler in der Rechnung und kein Grund, die Fahrten nicht zu erfassen: Die Pauschale bleibt ein Baustein der Summe, und zusammen mit weiteren Werbungskosten wirkt sie trotzdem, wie Abschnitt 6 zeigt. Die Tabelle gilt für die Pauschale allein, ohne Homeoffice-Pauschale und ohne weitere Werbungskosten; sobald solche Bausteine hinzukommen, verschiebt sich die nötige Tageszahl nach unten, weil ein Teil der 1.230&nbsp;€ bereits durch die anderen Bausteine abgedeckt ist.</p>
+<h2 id="tabelle-km">4. Tabelle: Mindestentfernung je Tageszahl</h2>
+<p>Die zweite Tabelle dreht die Frage um: „Ich weiss, wie viele Tage ich fahre — wie weit muss ich mindestens fahren, damit die Pauschale allein die 1.230-€-Grenze erreicht?“ Die Mindestentfernung ist auf volle Kilometer aufgerundet; die letzte Spalte zeigt die Pauschale genau bei dieser Mindestentfernung und der genannten Tageszahl. Die Tabelle ist besonders nützlich für alle, deren Tageszahl durch Teilzeit, Homeoffice oder Schichtarbeit feststeht und nicht mehr verhandelbar ist: Wer nur 124 Pendeltage im Jahr hat — etwa bei zwei Homeoffice-Tagen pro Woche —, braucht 27 volle Kilometer, um die Grenze allein mit der Pauschale zu erreichen. Wer 138 Pendeltage hat, braucht 24 Kilometer. Wer 180 Tage fährt, braucht 18 Kilometer. Und wer 216, 220 oder 230 Tage fährt, braucht in allen drei Fällen 15 Kilometer — die Schwelle zwischen 14 und 15 Kilometern ist der Punkt, an dem die üblichen Vollzeit-Tageszahlen die Grenze kippen. Umgekehrt gelesen zeigt die Tabelle, warum Hybridmodelle die Grenze so oft verfehlen: Jeder Homeoffice-Tag senkt nicht nur die Pendeltage, sondern erhöht damit zugleich die Entfernung, die nötig wäre, um die Grenze allein mit der Pauschale zu erreichen — die Homeoffice-Pauschale selbst füllt diese Lücke aber teilweise wieder, wie Abschnitt 7 zeigt, sodass die Gesamtbetrachtung für Hybridmodelle günstiger ausfällt, als diese Tabelle allein vermuten lässt.</p>
+<table>
+<tr><th>Pendeltage im Jahr</th><th>Mindestentfernung für 1.230 €</th><th>Pauschale bei Mindestentfernung</th></tr>
+<tr><td>124 Tage</td><td>27 km</td><td>1.272,24 €</td></tr>
+<tr><td>138 Tage</td><td>24 km</td><td>1.258,56 €</td></tr>
+<tr><td>180 Tage</td><td>18 km</td><td>1.231,20 €</td></tr>
+<tr><td>200 Tage</td><td>17 km</td><td>1.292,00 €</td></tr>
+<tr><td>216 Tage</td><td>15 km</td><td>1.231,20 €</td></tr>
+<tr><td>220 Tage</td><td>15 km</td><td>1.254,00 €</td></tr>
+<tr><td>230 Tage</td><td>15 km</td><td>1.311,00 €</td></tr>
+</table>
+<p>Beachten Sie bei beiden Tabellen die Messregel, die hinter jeder Entfernung steht: Es zählt die kürzeste Strassenverbindung zwischen Wohnung und erster Tätigkeitsstätte, abgerundet auf volle Kilometer, und nur die einfache Strecke — nicht Hin- und Rückweg zusammen. Ein Messfehler von einem Kilometer verändert die Pauschale bei 220 Tagen um 83,60&nbsp;€ (1 Kilometer × 0,38&nbsp;€ × 220 Tage) und kann damit allein über das Erreichen oder Verfehlen der Grenze entscheiden, wenn Sie knapp an der Schwelle liegen. Wie die Entfernung richtig gemessen wird, erklärt der Beitrag <a href="pendlerpauschale-entfernung-messen-2026.html">Entfernung richtig messen</a>. Und beachten Sie die Tagesregel: Es zählen nur Tage, an denen Sie tatsächlich gefahren sind — die Tageszahlen in dieser Tabelle sind Pendeltage, keine Kalendertage und keine Arbeitstage im arbeitsrechtlichen Sinne. Wer mit der Faustformel von 220 bis 230 Tagen rechnet, ohne Urlaub, Feiertage und Krankheitstage abzuziehen, überschätzt seine Tageszahl und damit seine Position zur Grenze; die genaue Zählung steht in Abschnitt 9 und in der Übersicht <a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a>.</p>
+<h2 id="beispiele">5. Rechenbeispiele: Knapp darunter, knapp darüber</h2>
+<p>Alle Beispiele rechnen mit der 2026er-Regel: 0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer, einfache Entfernung in vollen Kilometern, nur tatsächlich gefahrene Tage. Die Beispiele sind bewusst um die Grenze herum gebaut — zwei liegen darunter, zwei liegen nur knapp darüber, eines liegt deutlich darüber —, damit Sie sehen, wie klein die Abstände an der Schwelle sind und wie gross sie weiter oben werden.</p>
+<p><strong>Beispiel A — Deutlich darunter: kurzer Weg, volle Tageszahl.</strong> Einfache Strecke 10&nbsp;km, 230 tatsächlich gefahrene Tage. 10&nbsp;km × 0,38&nbsp;€ × 230 Tage = 874,00&nbsp;€. Der Betrag liegt 356,00&nbsp;€ unter dem Pauschbetrag von 1.230&nbsp;€. Allein wirkt die Pauschale hier nicht zusätzlich — aber das ist kein Grund, sie wegzulassen: 874,00&nbsp;€ sind bereits mehr als zwei Drittel der Grenze, und jeder weitere Werbungskosten-Baustein muss nur noch 356,00&nbsp;€ beisteuern, damit die Summe wirkt. Wer die Pauschale in diesem Fall nicht einträgt, verschenkt genau diesen Baustein und muss die 1.230&nbsp;€ vollständig mit anderen Werbungskosten erreichen.</p>
+<p><strong>Beispiel B — Die knappste Verfehlung: 14 Kilometer, volle Tageszahl.</strong> Einfache Strecke 14&nbsp;km, 230 tatsächlich gefahrene Tage. 14&nbsp;km × 0,38&nbsp;€ × 230 Tage = 1.223,60&nbsp;€. Es fehlen nur 6,40&nbsp;€ bis zur Grenze — weniger als der Wert von zwei Pendeltagen bei dieser Entfernung. Zwei Tage mehr würden die Grenze rechnerisch erreichen, aber die Tageszahl lässt sich nicht erfinden: Nur tatsächlich gefahrene Tage zählen. In diesem Fall ist die richtige Folgerung nicht, nach zwei zusätzlichen Tagen zu suchen, sondern die Summe zu prüfen: Schon geringe weitere Werbungskosten heben die Gesamtsumme über 1.230&nbsp;€, und dann wirkt auch diese Pauschale voll mit. Beispiel B ist deshalb der wichtigste Fall dieses Beitrags: Er zeigt, dass „knapp unter der Grenze“ kein Scheitern ist, sondern eine fast erreichte Schwelle, bei der die übrigen Werbungskosten den Ausschlag geben.</p>
+<p><strong>Beispiel C — Die knappste Überschreitung: 15 Kilometer, 216 Tage.</strong> Einfache Strecke 15&nbsp;km, 216 tatsächlich gefahrene Tage. 15&nbsp;km × 0,38&nbsp;€ × 216 Tage = 1.231,20&nbsp;€. Der Betrag liegt 1,20&nbsp;€ über dem Pauschbetrag — die Pauschale allein wirkt also gerade eben zusätzlich, und der zusätzlich wirksame Teil beträgt 1,20&nbsp;€. Das Beispiel zeigt, wie empfindlich die Schwelle ist: Ein Tag weniger — 215 Tage — ergäbe 1.225,50&nbsp;€ und läge wieder darunter; ein Kilometer weniger — 14 Kilometer bei 216 Tagen — ergäbe 1.149,12&nbsp;€ und läge deutlich darunter. Wer knapp über der Grenze liegt, sollte seine Tageszählung deshalb besonders sorgfältig führen, denn jeder Tag, der bei einer Prüfung wegfällt, kann die Schwelle wieder kippen. Die Belegführung für solche knappen Fälle steht im Beitrag zu den <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen</a>.</p>
+<p><strong>Beispiel D — Deutlich darüber: mittlere Strecke, Vollzeit.</strong> Einfache Strecke 25&nbsp;km, 220 tatsächlich gefahrene Tage. 25&nbsp;km × 0,38&nbsp;€ × 220 Tage = 2.090,00&nbsp;€. Der Betrag liegt 860,00&nbsp;€ über dem Pauschbetrag — der zusätzlich wirksame Teil ist also 860,00&nbsp;€, und weitere Werbungskosten addieren sich vollständig dazu, weil die Grenze bereits überschritten ist. In diesem Bereich spielt die genaue Tageszahl keine Schwellenrolle mehr: Ob 220 oder 210 Tage, die Pauschale bleibt über der Grenze (bei 210 Tagen wären es 1.995,00&nbsp;€, also immer noch 765,00&nbsp;€ darüber). Die Schwellenfrage stellt sich hier nicht mehr — hier zählt nur noch die genaue Rechnung, damit kein Euro verloren geht.</p>
+<p><strong>Beispiel E — Hybrid: weniger Pendeltage, dafür Homeoffice-Tage.</strong> Einfache Strecke 28&nbsp;km, 138 Pendeltage im Jahr, dazu 92 Homeoffice-Tage, an denen überwiegend zu Hause gearbeitet wurde. Pendelteil: 28&nbsp;km × 0,38&nbsp;€ × 138 Tage = 1.468,32&nbsp;€. Homeoffice-Teil: 92 Tage × 6&nbsp;€ = 552,00&nbsp;€. Zusammen 2.020,32&nbsp;€ Werbungskosten — 790,32&nbsp;€ über dem Pauschbetrag von 1.230&nbsp;€. Bemerkenswert ist, dass der Pendelteil allein mit 1.468,32&nbsp;€ bereits über der Grenze liegt, obwohl die Tageszahl mit 138 Tagen deutlich unter den Vollzeitwerten liegt: Die längere Strecke von 28 Kilometern gleicht die geringere Tageszahl mehr als aus. Die Tagesregel gilt auch hier ohne Ausnahme: Jeder Tag zählt nur einmal, entweder als Pendeltag oder als Homeoffice-Tag. Die Einzelheiten zur Kombination stehen im Beitrag <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice und Pendlerpauschale</a>; die Tageszählung für Hybridmodelle steht in Abschnitt 9.</p>
+<p><strong>Beispiel F — Unter der Grenze, aber mit der 4.500-€-Grenze ohne Berührung.</strong> Einfache Strecke 45&nbsp;km, 230 tatsächlich gefahrene Tage, mit dem eigenen Auto. 45&nbsp;km × 0,38&nbsp;€ × 230 Tage = 3.933,00&nbsp;€. Der Betrag liegt 2.703,00&nbsp;€ über dem Pauschbetrag und deutlich unter der 4.500-€-Obergrenze — die Obergrenze spielt hier also keine Rolle, weil sie nur für alle ohne eigenes Kraftfahrzeug gilt. Das Beispiel zeigt den mittleren Bereich, in dem weder die untere noch die obere Grenze ein Problem ist: Die Pauschale wirkt voll, jeder weitere Werbungskosten-Baustein addiert sich dazu, und die einzige Aufgabe ist die genaue Zählung von Entfernung und Tagen. Erst bei noch längeren Strecken oder noch mehr Tagen nähert sich die Rechnung der Obergrenze, wie Abschnitt 8 zeigt.</p>
+<h2 id="kombinieren">6. Mit weiteren Werbungskosten kombinieren</h2>
+<p>Die 1.230-€-Grenze gilt für die Summe aller Werbungskosten, nicht für die Pendlerpauschale allein — und das verändert die Schwellenrechnung grundlegend. Sobald weitere Werbungskosten hinzukommen, sinkt der Betrag, den die Pendlerpauschale selbst erreichen muss: Sie muss dann nicht mehr 1.230&nbsp;€ erreichen, sondern nur noch 1.230&nbsp;€ minus die übrigen Werbungskosten. Ein Beispiel mit einem runden, ausdrücklich als Beispiel gewählten Betrag macht das sichtbar: Wer 12 Kilometer fährt und 210 Tage pendelt, kommt auf 12&nbsp;km × 0,38&nbsp;€ × 210 Tage = 957,60&nbsp;€ Pendlerpauschale — allein 272,40&nbsp;€ unter der Grenze. Kommen weitere Werbungskosten von beispielsweise 400,00&nbsp;€ hinzu, beträgt die Summe 1.357,60&nbsp;€ und liegt 127,60&nbsp;€ über der Grenze — die Pauschale wirkt dann voll mit, obwohl sie allein unter der Grenze geblieben wäre. Dasselbe Muster zeigt sich beim kurzen Weg aus Beispiel A: 10 Kilometer × 230 Tage = 874,00&nbsp;€, plus 400,00&nbsp;€ weitere Werbungskosten, ergeben 1.274,00&nbsp;€ und damit 44,00&nbsp;€ über der Grenze. Die Lehre ist eine Reihenfolge-Frage: Rechnen Sie zuerst die Summe, dann die Schwelle — nicht umgekehrt. Wer die Pauschale isoliert betrachtet und sie unter der Grenze findet, unterschätzt seine Position systematisch, sobald auch nur geringe weitere Werbungskosten vorliegen. Dieser Beitrag nennt für die übrigen Werbungskosten bewusst keine Einzelbeträge und keine Liste von Positionen: Welche Kosten im Einzelfall als Werbungskosten gelten und in welcher Höhe, hängt von den jeweiligen Regeln und Nachweisen ab und gehört nicht in eine Schwellenrechnung, die nur die Logik der Grenze erklären soll. Die allgemeine Regel lautet: Alle Werbungskosten werden addiert, die Summe wird mit 1.230&nbsp;€ verglichen, und nur der Teil über 1.230&nbsp;€ wirkt zusätzlich. Wer unsicher ist, welche weiteren Kosten er ansetzen kann, sollte die Übersicht zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a> lesen und im Zweifel seinen Steuerberater oder das Finanzamt fragen — die Schwellenlogik dieses Beitrags gilt unabhängig davon, welche Positionen die Summe im Einzelfall bilden. Ein letzter Punkt zur Reihenfolge: Die Pauschale muss eingetragen werden, damit sie in die Summe eingeht. Der Pauschbetrag von 1.230&nbsp;€ wird zwar automatisch gewährt, aber die Pauschale darüber hinaus — und die Pauschale als Baustein einer Summe, die erst mit ihr über die Grenze kommt — muss in der Anlage N stehen, sonst fehlt sie in der Summe. Das Weglassen einer „zu kleinen“ Pauschale ist deshalb der teuerste Fehler an der Grenze: Sie kostet nicht nur die Pauschale selbst, sondern unter Umständen die gesamte Überschreitung, die erst durch sie zustande gekommen wäre.</p>
+<h2 id="homeoffice">7. Homeoffice als zweiter Baustein</h2>
+<p>Homeoffice-Tage sind keine Pendeltage, aber sie sind auch keine verlorenen Tage: Für jeden Tag, an dem Sie überwiegend zu Hause arbeiten und nicht zur ersten Tätigkeitsstätte fahren, gilt die Homeoffice-Pauschale von 6&nbsp;€ pro Tag. Für die Schwellenrechnung ist das ein zweiter Baustein neben der Pendlerpauschale, der nach derselben Summenlogik funktioniert wie die weiteren Werbungskosten in Abschnitt 6: Pendlerpauschale plus Homeoffice-Pauschale werden addiert, und die Summe wird mit 1.230&nbsp;€ verglichen. Ein Beispiel zeigt, wie das die Schwelle verschiebt: Wer 8 Kilometer fährt und 220 Pendeltage hat, kommt auf 8&nbsp;km × 0,38&nbsp;€ × 220 Tage = 668,80&nbsp;€ Pendlerpauschale — weit unter der Grenze. Mit 46 Homeoffice-Tagen zu je 6&nbsp;€ kommen 276,00&nbsp;€ hinzu, die Summe beträgt 944,80&nbsp;€ und liegt immer noch 285,20&nbsp;€ unter der Grenze. Das Beispiel zeigt beide Seiten zugleich: Die Homeoffice-Pauschale hebt die Summe deutlich an, aber bei sehr kurzen Wegen reicht auch die Kombination aus beiden Pauschalen allein nicht, um die Grenze zu erreichen — dann braucht es weitere Werbungskosten, um die Lücke zu schliessen. Umgekehrt zeigt Beispiel E aus Abschnitt 5 die günstige Seite: Dort hebt die Homeoffice-Pauschale eine ohnehin schon überschreitende Summe weiter an, und jeder Euro der Homeoffice-Pauschale wirkt dann zusätzlich, weil die Grenze bereits überschritten ist. Die Tagesregel bleibt dabei strikt: Jeder Tag zählt nur einmal, entweder als Pendeltag oder als Homeoffice-Tag, niemals beides. Wer an einem Tag ins Büro fährt, kann denselben Tag nicht zusätzlich als Homeoffice-Tag ansetzen, und wer die Homeoffice-Tage vergisst und stattdessen alle Tage als Pendeltage zählt, übertreibt die Pauschale und unterschlägt zugleich die Homeoffice-Pauschale. Einen Jahreshöchstbetrag für die Homeoffice-Pauschale nennt diese Website nicht, und dieser Beitrag nennt ebenfalls keinen: Der Betrag ergibt sich aus den tatsächlichen Homeoffice-Tagen zu je 6&nbsp;€. Die Einzelheiten zur Kombination, zu den Voraussetzungen und zur Abgrenzung stehen im Beitrag <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice und Pendlerpauschale</a>; die Tageszählung für Hybridmodelle steht im Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice</a> und wird hier nicht wiederholt. Für die Schwellenrechnung genügt die eine Regel: Zählen Sie beide Pauschalen getrennt, addieren Sie sie, vergleichen Sie die Summe mit 1.230&nbsp;€.</p>
+<h2 id="deckel">8. Die 4.500-€-Grenze: Wann der Deckel greift</h2>
+<p>Neben der unteren Grenze von 1.230&nbsp;€ gibt es eine obere Grenze: die 4.500-€-Obergrenze für alle, die kein eigenes Kraftfahrzeug nutzen — also mit Bus und Bahn, mit dem Fahrrad oder als Mitfahrer unterwegs sind. Liegt die reine Rechnung über 4.500&nbsp;€, wird der ansetzbare Betrag auf 4.500&nbsp;€ gekappt; Autofahrer sind von der Grenze nicht betroffen. Zwei Beispiele zeigen, wann der Deckel greift und wann nicht. Erstens: 50 Kilometer einfache Strecke, 240 tatsächlich gefahrene Tage, ohne eigenes Kraftfahrzeug. Ungekappt wären das 50&nbsp;km × 0,38&nbsp;€ × 240 Tage = 4.560,00&nbsp;€. Der ansetzbare Betrag ist dann 4.500,00&nbsp;€ — also 60,00&nbsp;€ weniger als die reine Rechnung. Zweitens: 60 Kilometer, 230 Tage, ohne eigenes Kraftfahrzeug. Ungekappt wären das 60&nbsp;km × 0,38&nbsp;€ × 230 Tage = 5.244,00&nbsp;€. Der ansetzbare Betrag ist 4.500,00&nbsp;€ — also 744,00&nbsp;€ weniger. Dagegen bleibt die Rechnung aus Beispiel F — 50 Kilometer × 230 Tage = 4.370,00&nbsp;€ — unter dem Deckel, weil 230 Tage bei 50 Kilometern noch nicht ausreichen, um 4.500&nbsp;€ zu erreichen: Erst ab 237 Tagen würde die 50-Kilometer-Strecke den Deckel erreichen (4.500&nbsp;€ ÷ (50&nbsp;km × 0,38&nbsp;€) = 236,84 Tage, aufgerundet 237 Tage). Die praktische Folgerung ist, dass der Deckel nur lange Strecken mit vielen Tagen betrifft — und dass er die Schwellenfrage nicht verändert, sondern nur die Höhe des ansetzbaren Betrags: Wer den Deckel erreicht, liegt ohnehin weit über der 1.230-€-Grenze, und die Frage ist dann nicht mehr, ob die Pauschale wirkt, sondern wie viel von ihr angesetzt werden kann. Eine Ausnahme nennt die Website ausdrücklich: Sind die tatsächlichen Kosten für öffentliche Verkehrsmittel höher als 4.500&nbsp;€, dürfen die tatsächlichen Kosten angesetzt werden. Die Homeoffice-Pauschale ist von der 4.500-€-Grenze nicht betroffen — sie zählt separat und wird nicht mit der Pendlerpauschale zusammen gedeckelt. Wer regelmässig mit öffentlichen Verkehrsmitteln fährt, findet die Einzelheiten im Beitrag zu <a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV und Monatsticket</a>; wer in Teilzeit arbeitet und deshalb weniger Tage hat, im Beitrag zur <a href="pendlerpauschale-teilzeit-2026.html">Pendlerpauschale bei Teilzeit</a>. Für die Schwellenrechnung dieses Beitrags genügt die eine Regel: Rechnen Sie zuerst die Pauschale, prüfen Sie dann den Deckel, und vergleichen Sie erst danach mit der 1.230-€-Grenze — in dieser Reihenfolge, damit kein Schritt den anderen verdeckt.</p>
+<h2 id="arbeitstage">9. Arbeitstage: Die Eingangsgrösse sauber zählen</h2>
+<p>Die Schwellenrechnung steht und fällt mit der Tageszahl: Sie ist neben der Entfernung die zweite Eingangsgrösse der Formel, und ein Fehler von wenigen Tagen kann an der Grenze den Unterschied zwischen „darunter“ und „darüber“ ausmachen. Die Regel ist kurz: Es zählen nur Tage, an denen Sie den Weg zwischen Wohnung und erster Tätigkeitsstätte tatsächlich zurückgelegt haben. Urlaubs-, Krankheits- und Homeoffice-Tage zählen nicht als Pendeltage, und Feiertage, die auf Werktage fallen, werden ebenfalls abgezogen. Die genaue Zählung — Ausgangspunkt 365 Kalendertage minus Wochenenden, minus Urlaub, minus Feiertage, minus Krankheitstage, minus Homeoffice-Tage — steht in der Übersicht <a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a>, und die Einordnung der einzelnen Tagesarten steht im Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice</a>; beide werden hier nicht wiederholt, weil ihr Gegenstand die Tageszählung selbst ist und dieser Beitrag nur die Schwelle behandelt. Für die Schwellenrechnung genügen drei Zahlen aus diesen Beiträgen: Als Faustformel gelten für Vollzeitbeschäftigte 220 bis 230 Arbeitstage pro Jahr, das Finanzamt akzeptiert in der Regel bis zu 230 Tage ohne nähere Prüfung, und darüber hinaus sollten die Angaben belegt werden können. Wer mit diesen Faustformeln rechnet, ohne seine eigene Tageszahl zu bestimmen, läuft an der Grenze in beide Richtungen Gefahr: Wer zu viele Tage ansetzt, glaubt über der Grenze zu liegen und liegt in Wahrheit darunter; wer zu wenige Tage ansetzt, glaubt unter der Grenze zu liegen und verschenkt eine Überschreitung, die er tatsächlich hätte. Die saubere Methode ist deshalb eine laufende Aufzeichnung: ein Kalender, in dem jeder Arbeitstag mit genau einem Kennzeichen versehen wird — Pendeltag, Homeoffice-Tag oder weder noch —, Monat für Monat geführt, statt am Jahresende aus dem Gedächtnis rekonstruiert. Die Aufzeichnung kostet pro Woche wenige Minuten und ist zugleich der Beleg, der bei Nachfragen zählt: Arbeitgeberbescheinigung über die Anwesenheitstage, Dienst- oder Schichtpläne und der eigene Kalender müssen zu den Angaben in der Anlage N passen. Wer seine Tageszahl kennt, kann mit den Tabellen in den Abschnitten 3 und 4 sofort ablesen, wo er zur Grenze steht — und wer sie nicht kennt, sollte sie zuerst bestimmen, bevor er die Schwellenfrage überhaupt stellt.</p>
+<h2 id="aufteilen">10. Wenn sich Entfernung oder Tage aufteilen</h2>
+<p>Nicht jeder Fall passt in eine einzige Zeile „Entfernung × Tage“: Manchmal teilt sich die Rechnung auf mehrere Orte, mehrere Arbeitgeber oder mehrere Zeiträume auf, und dann muss die Schwellenrechnung für jeden Teil getrennt geführt und erst am Ende addiert werden. Der erste Fall ist die <a href="pendlerpauschale-erste-taetigkeitsstaette-2026.html">erste Tätigkeitsstätte</a>: Nur die Wege zu diesem Ort — dem Ort, dem Sie dauerhaft zugeordnet sind — werden mit der Entfernungspauschale angesetzt, und zwar mit der Entfernung zu genau diesem Ort und den Tagen, an denen Sie dorthin gefahren sind. Wer den Ort falsch bestimmt, rechnet von Anfang an mit der falschen Entfernung, und die Schwellenrechnung ist dann von der ersten Zeile an falsch. Der zweite Fall sind <a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">zwei Jobs bei zwei Arbeitgebern</a>: In der Regel haben Sie dann zwei erste Tätigkeitsstätten, eine je Arbeitsverhältnis, und jeder Weg wird für sich gerechnet — Entfernungen getrennt, Tage nicht doppelt gezählt, eine Zeile je Tätigkeitsstätte in der Anlage N. Für die Schwelle werden die Teilbeträge addiert: Zwei kleinere Pauschalen, die einzeln unter der Grenze lägen, können zusammen über der Grenze liegen, und genau deshalb dürfen sie nicht getrennt betrachtet werden, wenn es um die Summe geht. Der dritte Fall sind <a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">wechselnde Einsatzorte</a>: Nur die Wege zur ersten Tätigkeitsstätte zählen für die Pauschale, während die Wege zu anderen Einsatzorten getrennt erfasst werden. Wer die Tage an wechselnden Orten in die Pendeltage hineinrechnet, übertreibt die Pauschale und erreicht die Grenze auf dem Papier, aber nicht in der Sache — und muss die Tage am Ende wieder herausrechnen. Die gemeinsame Regel für alle drei Fälle lautet: Trennen Sie zuerst, rechnen Sie dann, addieren Sie zuletzt. Die Trennung erfolgt nach Ort und Zeitraum, die Rechnung erfolgt je Teil mit der eigenen Entfernung und den eigenen Tagen, und die Addition erfolgt erst für die Schwellenbetrachtung, wenn alle Teilbeträge feststehen. Wer diese Reihenfolge einhält, verwechselt die Fälle nicht mehr: Die Bestimmung des Ortes kommt zuerst, die Zählung der Tage folgt, die Schwelle wird zuletzt geprüft.</p>
+<h2 id="anlage-n">11. Eintragung in der Anlage N und Prüfung mit dem Rechner</h2>
+<p>In der Steuererklärung gehört die Pendlerpauschale in die Anlage N zur Einkommensteuererklärung: Für jede erste Tätigkeitsstätte tragen Sie eine eigene Zeile ein, mit der einfachen Entfernung und den Tagen, an denen Sie zu diesem Ort gefahren sind. Die Ausfüllanleitung im Einzelnen steht in der Übersicht zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a> und wird hier nicht wiederholt; für die Schwellenrechnung genügt die Reihenfolge: erst Entfernung und Tage je Tätigkeitsstätte eintragen, dann die Pauschale je Zeile prüfen, dann die Summe aller Werbungskosten mit 1.230&nbsp;€ vergleichen. Prüfen Sie Ihre Rechnung, bevor Sie sie eintragen: Rechnen Sie das Produkt aus Entfernung und Tagen nach, teilen Sie die Grenze von 1.230&nbsp;€ durch 0,38&nbsp;€ und vergleichen Sie das Ergebnis mit Ihrem Produkt, und prüfen Sie, ob die 4.500-€-Grenze greift, falls Sie kein eigenes Kraftfahrzeug nutzen. Der schnellste Weg zur Prüfung ist der <a href="index.html">Pendlerpauschale-Rechner</a> auf der Startseite dieser Website: Geben Sie Entfernung, Arbeitstage und Homeoffice-Tage getrennt ein und vergleichen Sie das Ergebnis mit Ihrer eigenen Rechnung — stimmen beide überein, steht die Schwellenrechnung; weichen sie ab, liegt der Fehler fast immer in der Tageszahl oder in der Entfernung, selten im Satz. Achten Sie darauf, dass Ihr Steuerprogramm die neue 0,38-€-Regel ab dem ersten Kilometer anwendet: Veraltete Software mit der alten Staffel würde gerade kurze Wege unterschätzen und die Schwellenrechnung verfälschen, wie die Seite zur <a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a> erklärt. Für 2027 nennt dieser Beitrag keinen neuen Satz und keine neue Grenze: Es gelten die 2026er-Regeln dieser Website — 0,38&nbsp;€ je Kilometer ab dem ersten Kilometer, 6&nbsp;€ pro Homeoffice-Tag, 1.230&nbsp;€ Pauschbetrag und 4.500&nbsp;€ Obergrenze ohne eigenes Kraftfahrzeug. Die Übersicht zur <a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a> fasst den Stand für das Folgejahr zusammen; bis der Gesetzgeber etwas anderes beschliesst, gibt es keinen neuen Satz, auf den man sich verlassen könnte. Bewahren Sie für die Eintragung die Unterlagen auf, aus denen Entfernung und Tage hervorgehen: eine Messnotiz zur Entfernung, den Kalender mit den Fahrtagen je Ziel und, bei einem Wechsel der Zuordnung oder des Arbeitgebers, die Notiz mit dem ersten Arbeitstag am neuen Ort. Bei hohen Beträgen fragt das Finanzamt gelegentlich nach — dann ist genau diese Mappe der Unterschied zwischen einer Rechnung, die steht, und einer, die neu aufgebaut werden muss, wie der Beitrag zu den <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen</a> erklärt.</p>
+<h2 id="fehler">12. Die 5 häufigsten Fehler an der Grenze</h2>
+<p><strong>1. Die Pauschale isoliert betrachten.</strong> Die Grenze gilt für die Summe aller Werbungskosten, nicht für die Pauschale allein. Wer eine Pauschale unter 1.230&nbsp;€ findet und aufgibt, ohne die übrigen Werbungskosten zu addieren, unterschätzt seine Position — oft um genau den Betrag, der die Grenze überschritten hätte.</p>
+<p><strong>2. Mit der alten Staffel rechnen.</strong> Bis 2025 gab es 0,30&nbsp;€ für die ersten 20 Kilometer und 0,38&nbsp;€ erst ab dem 21. Kilometer. Seit 2026 gilt 0,38&nbsp;€ ab dem ersten Kilometer. Wer mit der alten Staffel rechnet, unterschätzt kurze Wege um bis zu 26 Prozent und verfehlt die Grenze auf dem Papier, obwohl er sie in Wahrheit erreicht.</p>
+<p><strong>3. Hin- und Rückweg statt einfacher Strecke ansetzen.</strong> Es zählt nur die einfache Strecke, in vollen Kilometern, auf der kürzesten Verbindung. Wer Hin- und Rückweg addiert, verdoppelt die Pauschale und überschreitet die Grenze nur scheinbar — ein Fehler, der bei einer Prüfung sofort auffällt, weil die Entfernung aus der Messnotiz hervorgeht.</p>
+<p><strong>4. Tage zählen, an denen nicht gefahren wurde.</strong> Urlaub, Krankheit und Homeoffice sind keine Pendeltage. Wer sie mitzählt, übertreibt die Tageszahl und damit die Pauschale — und kippt die Schwelle in die falsche Richtung. Jeder Tag zählt nur einmal, und nur tatsächlich gefahrene Tage zählen für die Pauschale.</p>
+<p><strong>5. Die Pauschale weglassen, weil sie „zu klein“ ist.</strong> Eine Pauschale unter 1.230&nbsp;€ ist kein Fehler und kein Grund, sie nicht einzutragen: Sie ist ein Baustein der Summe, und erst zusammen mit den übrigen Werbungskosten wird sie wirksam. Wer sie weglässt, muss die Grenze vollständig mit anderen Werbungskosten erreichen — und verschenkt unter Umständen die gesamte Überschreitung, die erst durch die Pauschale zustande gekommen wäre.</p>
+<h2 id="faq">Häufige Fragen</h2>
+<details>
+<summary>Was ist die 1.230-€-Grenze bei der Pendlerpauschale?</summary>
+<p>Die 1.230&nbsp;€ sind der Arbeitnehmer-Pauschbetrag: ein Sockelbetrag an Werbungskosten, der jedem Arbeitnehmer automatisch gewährt wird, ohne dass etwas eingetragen werden muss. Nur die Werbungskosten, die insgesamt über 1.230&nbsp;€ liegen, wirken sich zusätzlich steuermindernd aus. Die Grenze gilt für die Summe aller Werbungskosten, nicht für die Pendlerpauschale allein.</p>
+</details>
+<details>
+<summary>Ab wie vielen Kilometern lohnt sich die Pendlerpauschale 2026?</summary>
+<p>Das hängt von den gefahrenen Tagen ab: Bei 220 bis 230 Pendeltagen braucht es mindestens 15 volle Kilometer einfache Strecke, damit die Pauschale allein die 1.230-€-Grenze erreicht. Bei 180 Tagen braucht es 18 Kilometer, bei 138 Tagen 24 Kilometer, bei 124 Tagen 27 Kilometer. Bei weniger Kilometern wirkt die Pauschale erst zusammen mit weiteren Werbungskosten.</p>
+</details>
+<details>
+<summary>Zählt die Pendlerpauschale allein oder zusammen mit anderen Werbungskosten?</summary>
+<p>Zusammen: Für die 1.230-€-Grenze werden alle Werbungskosten addiert — die Pendlerpauschale, die Homeoffice-Pauschale und weitere Werbungskosten. Auch eine Pauschale unter 1.230&nbsp;€ ist deshalb ein vollwertiger Baustein, sobald die Summe über der Grenze liegt. Rechnen Sie zuerst die Summe, dann die Schwelle.</p>
+</details>
+<details>
+<summary>Was passiert an der 4.500-€-Grenze?</summary>
+<p>Wer kein eigenes Kraftfahrzeug nutzt, kann die Pendlerpauschale nur bis zu 4.500&nbsp;€ im Jahr ansetzen; liegt die reine Rechnung darüber, wird der Betrag auf 4.500&nbsp;€ gekappt. Ausnahme: Höhere tatsächliche Kosten für öffentliche Verkehrsmittel dürfen angesetzt werden. Autofahrer sind von der Grenze nicht betroffen, und die Homeoffice-Pauschale zählt separat.</p>
+</details>
+<details>
+<summary>Helfen Homeoffice-Tage, über die 1.230-€-Grenze zu kommen?</summary>
+<p>Ja, als eigener Baustein: Für jeden Tag, an dem Sie überwiegend zu Hause arbeiten und nicht zur ersten Tätigkeitsstätte fahren, gilt die Homeoffice-Pauschale von 6&nbsp;€ pro Tag. Jeder Tag zählt nur einmal — entweder als Pendeltag oder als Homeoffice-Tag — aber beide Pauschalen werden für die 1.230-€-Grenze zusammengezählt.</p>
+</details>
+<details>
+<summary>Wo trage ich die Pendlerpauschale in der Steuererklärung ein?</summary>
+<p>In der Anlage N zur Einkommensteuererklärung: Für jede erste Tätigkeitsstätte eine eigene Zeile, mit der einfachen Entfernung und den Tagen, an denen Sie zu diesem Ort gefahren sind. Die Ausfüllanleitung steht in der Übersicht zur Steuererklärung mit Anlage N auf dieser Website. Prüfen Sie Ihre Rechnung vorher mit dem Pendlerpauschale-Rechner auf der Startseite.</p>
+</details>
+</div>
+</div>
+</main>
+
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="34" height="34">PendlerRechner</div>
+        <p>Der unabhängige Pendlerpauschale-Rechner für 2026: Entfernungspauschale berechnen, Neuregelung verstehen, Steuerersparnis schätzen.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Ratgeber</h4>
+        <ul>
+          <li><a href="index.html">Pendlerpauschale-Rechner</a></li>
+          <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+          <li><a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a></li>
+          <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+          <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+          <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+          <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+          <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug: Wohnortwechsel 2026</a></li>
+          <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+          <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+          <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+          <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+          <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+          <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+          <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">Zwei Jobs: Zwei Arbeitgeber 2026</a></li>
+          <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+          <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+          <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+          <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+          <li><a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung: Anlage N</a></li>
+          <li><a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a></li>
+          <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="jahr">2026</span> PendlerRechner. Alle Rechte vorbehalten.</span>
+      <span>Unverbindliche Schätzung – keine Steuerberatung.</span>
+    </div>
+  </div>
+</footer>
+<div class="disclaimer-strip">Alle Berechnungen sind unverbindlich und ohne Gewähr – keine Steuerberatung.</div>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <div class="container">
+    <p>Wir verwenden nur technisch notwendige Speicherung (z.&nbsp;B. Ihre Cookie-Auswahl). Es findet kein Tracking statt. Details in der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.</p>
+    <div class="btn-row" style="margin-top:0">
+      <button class="btn" id="cookie-accept">Alle akzeptieren</button>
+      <button class="btn btn-ghost" id="cookie-necessary">Nur notwendige</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
