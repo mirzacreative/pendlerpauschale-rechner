@@ -1,0 +1,327 @@
+<!--
+DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/pendlerpauschale-rechner
+  Target filename: pendlerpauschale-5-haeufige-fehler-2026.html
+  Target URL: https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-5-haeufige-fehler-2026.html
+  Post-upload steps (for the publisher): upload this file, add the URL to sitemap.xml (lastmod 2026-12-07), link it from index.html (homepage), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: this draft follows the site's existing template (pendlerpauschale-1230-euro-grenze-2026.html). DISTINCTNESS: this post is framed only as five mistakes with worked examples in euros. It does not repeat the core of haeufige-fragen.html (general FAQ), so-funktionierts.html (how the allowance works in general), the Anlage N guide (step-by-step filing instructions), the 1.230-EUR-Grenze post (break-even tables, inverted formula, minimum-days/minimum-km logic — linked, not repeated) or the Krankheit/Urlaub/Homeoffice post (which days count — linked, not repeated); the threshold and day-count rules are used here only to price the mistakes. Only site-published 2026 rules used: 0,38 EUR/km ab dem ersten Kilometer (live 2026-neuerung page checked 2026-12-07), 1.230 EUR Arbeitnehmer-Pauschbetrag, 4.500 EUR cap for those without their own car (exception: higher actual public-transport ticket costs), 6 EUR/day Homeoffice-Pauschale (site-published on the live homeoffice-pendlerpauschale-2026.html page checked 2026-12-07; no annual maximum stated on the site — none is stated here). NO 2027 rate, no invented deadline or amount. All worked examples recomputed in Python with half-up rounding: 12km x 230d old staffel 828,00 vs new 1.048,80 (diff 220,80); 18km x 230d old 1.242,00 vs new 1.573,20 (diff 331,20); 25km x 230d old 1.817,00 vs new 2.185,00 (diff 368,00); 23,7km rounded up 24km x 220d = 2.006,40 vs correct 23km = 1.922,80 (diff 83,60); doubled 23km x 220d = 3.845,60 vs correct 1.922,80; 30km x 230d = 2.622,00 vs x 196d = 2.234,40 (diff 387,60); hybrid 20km x 138d = 1.048,80 + 92 x 6 EUR = 552,00, total 1.600,80 vs wrong all-pendel 230d = 1.748,00 (diff 147,20); 55km x 230d = 4.807,00 capped to 4.500,00 (loss 307,00); 60km x 200d = 4.560,00 capped to 4.500,00 + 30 x 6 EUR = 180,00, total 4.680,00; 9km x 220d = 752,40 + 92 x 6 EUR = 552,00, total 1.304,40 (excess 74,40); two sites 18km x 110d = 752,40 + 32km x 100d = 1.216,00, total 1.968,40.
+  Keyword basis: gap hypothesis (no measured Search Console numbers supplied for this keyword).
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendlerpauschale: die 5 häufigsten Fehler 2026</title>
+<meta name="description" content="Pendlerpauschale 2026: Die 5 häufigsten Fehler kosten bares Geld – alte Staffel, falsche Entfernung, doppelte Tage, 4.500-€-Deckel. Mit Rechenbeispielen.">
+<meta name="keywords" content="pendlerpauschale fehler 2026, pendlerpauschale häufige fehler, pendlerpauschale falsch berechnet, pendlerpauschale 0,38 euro fehler, anlage n pendlerpauschale fehler">
+<link rel="canonical" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-5-haeufige-fehler-2026.html">
+<link rel="alternate" hreflang="de" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-5-haeufige-fehler-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e1a3a">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PendlerRechner">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Pendlerpauschale: die 5 häufigsten Fehler 2026">
+<meta property="og:description" content="Die 5 häufigsten Fehler bei der Pendlerpauschale 2026 — und was sie in Euro kosten: alte Staffel, falsche Entfernung, doppelte Tage, Deckel und vergessene Eintragung.">
+<meta property="og:url" content="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-5-haeufige-fehler-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pendlerpauschale: die 5 häufigsten Fehler 2026">
+<meta name="twitter:description" content="Die 5 häufigsten Fehler bei der Pendlerpauschale 2026 — und was sie in Euro kosten: alte Staffel, falsche Entfernung, doppelte Tage, Deckel und vergessene Eintragung.">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/#website",
+      "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/",
+      "name": "PendlerRechner",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-5-haeufige-fehler-2026.html#article",
+      "headline": "Pendlerpauschale: die 5 häufigsten Fehler 2026",
+      "description": "Pendlerpauschale 2026: Die 5 häufigsten Fehler kosten bares Geld – alte Staffel, falsche Entfernung, doppelte Tage, 4.500-€-Deckel. Mit Rechenbeispielen.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "author": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-5-haeufige-fehler-2026.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "5 häufige Fehler",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-5-haeufige-fehler-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist der häufigste Fehler bei der Pendlerpauschale 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die alte Staffel zu verwenden: 0,30 € für die ersten 20 Kilometer und 0,38 € erst ab dem 21. Kilometer galt nur bis 2025. Seit 2026 gilt einheitlich 0,38 € ab dem ersten Kilometer. Bei 12 Kilometern und 230 Tagen kostet die alte Rechnung 220,80 € Pauschale (828,00 € statt 1.048,80 €)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Darf ich Hin- und Rückweg zusammen ansetzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Es zählt nur die einfache Strecke in vollen Kilometern auf der kürzesten Strassenverbindung, abgerundet. Wer Hin- und Rückweg addiert, verdoppelt die Pauschale: Bei 23 Kilometern und 220 Tagen wären das 3.845,60 € statt der korrekten 1.922,80 €."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zählen Urlaub, Krankheit und Homeoffice als Pendeltage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Nur Tage, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind, zählen als Pendeltage. Homeoffice-Tage bringen stattdessen die Homeoffice-Pauschale von 6 € pro Tag. Jeder Tag zählt nur einmal — entweder als Pendeltag oder als Homeoffice-Tag."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gilt die 4.500-€-Grenze auch für Autofahrer und für Homeoffice-Tage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein, in beiden Fällen nicht. Die 4.500-€-Obergrenze gilt nur für alle ohne eigenes Kraftfahrzeug; Autofahrer sind nicht betroffen. Die Homeoffice-Pauschale zählt separat und wird nicht mit der Pendlerpauschale zusammen gedeckelt. Ausnahme: Höhere tatsächliche Kosten für öffentliche Verkehrsmittel dürfen angesetzt werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Lohnt es sich, eine kleine Pendlerpauschale überhaupt einzutragen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Die 1.230-€-Grenze gilt für die Summe aller Werbungskosten, nicht für die Pauschale allein. Eine Pauschale von 752,40 € plus 552,00 € Homeoffice-Pauschale ergibt 1.304,40 € und liegt damit 74,40 € über der Grenze — wer die Pauschale weglässt, verschenkt den Baustein, der die Summe erst über die Grenze hebt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wo trage ich die korrigierte Pendlerpauschale ein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Anlage N zur Einkommensteuererklärung, mit einer eigenen Zeile je erster Tätigkeitsstätte: einfache Entfernung und tatsächlich gefahrene Tage je Ort. Die Ausfüllanleitung steht in der Übersicht zur Steuererklärung mit Anlage N auf dieser Website."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="38" height="38">PendlerRechner</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Rechner</a></li>
+        <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+        <li><a href="pendlerpauschale-2027.html">Pauschale 2027</a></li>
+        <li><a href="pendlerpauschale-5-haeufige-fehler-2026.html" class="active">5 Fehler 2026</a></li>
+        <li><a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze 2026</a></li>
+        <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+        <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+        <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+        <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+        <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug 2026</a></li>
+        <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+        <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+        <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+        <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+        <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+        <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+        <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">Zwei Jobs 2026</a></li>
+        <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+        <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+        <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+        <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+        <li><a href="arbeitstage-berechnen.html">Arbeitstage</a></li>
+        <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        <li><a href="haeufige-fragen.html">Häufige Fragen</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero hero-compact">
+<div class="container">
+<span class="badge">PENDLERPAUSCHALE · 2026</span>
+<h1>Pendlerpauschale 2026: Die 5 häufigsten Fehler – und wie Sie sie vermeiden</h1>
+<p class="lead">Die Pendlerpauschale 2026 folgt einer einzigen Formel — <strong>volle Kilometer der einfachen Strecke × 0,38&nbsp;€ × tatsächlich gefahrene Tage</strong> — und trotzdem geht bei der Berechnung regelmässig Geld verloren oder wird zu viel angesetzt. Dieser Beitrag nennt die fünf Fehler, die dabei am häufigsten passieren, und beziffert jeden einzelnen in Euro: die alte Staffel aus der Zeit bis 2025, die falsch gemessene Entfernung, die falsch gezählten Tage, die falsch angewendete <strong>4.500-€-Grenze</strong> und die Pauschale, die gar nicht erst eingetragen wird. Die Regeln selbst erklärt die Übersicht <a href="so-funktionierts.html">So funktioniert die Pendlerpauschale 2026</a>; die neue 0,38-€-Regel ab dem ersten Kilometer erklärt die Seite zur <a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a>; die Antworten auf die gängigsten Einzelfragen stehen in den <a href="haeufige-fragen.html">häufigen Fragen</a>. Hier geht es nur um die Fehler — und darum, sie vor der Abgabe zu finden. Ihre eigene Pauschale berechnen Sie mit dem <a href="index.html">Pendlerpauschale-Rechner</a> auf der Startseite.</p>
+</div>
+</section>
+<main class="container" id="inhalt">
+<div class="section">
+<div class="breadcrumbs"><a href="index.html">Start</a> › 5 häufige Fehler</div>
+<div class="card article">
+<div class="toc">
+<strong>Inhalt</strong>
+<ul>
+<li><a href="#grundlagen">Die drei Eingangsgrössen — und wo die Fehler sitzen</a></li>
+<li><a href="#fehler1">Fehler 1: Mit der alten Staffel rechnen (0,30 € / 0,38 €)</a></li>
+<li><a href="#fehler2">Fehler 2: Die Entfernung falsch messen oder verdoppeln</a></li>
+<li><a href="#fehler3">Fehler 3: Tage zählen, an denen nicht gefahren wurde — oder Tage doppelt zählen</a></li>
+<li><a href="#fehler4">Fehler 4: Die 4.500-€-Grenze falsch anwenden</a></li>
+<li><a href="#fehler5">Fehler 5: Die Pauschale weglassen oder nur eine Tätigkeitsstätte eintragen</a></li>
+<li><a href="#pruefung">In 5 Minuten prüfen: Die Checkliste vor der Abgabe</a></li>
+<li><a href="#anlage-n">Anlage N: Wo die korrigierte Rechnung hingehört</a></li>
+<li><a href="#faq">Häufige Fragen</a></li>
+</ul>
+</div>
+<h2 id="grundlagen">Die drei Eingangsgrössen — und wo die Fehler sitzen</h2>
+<p>Jeder Fehler bei der Pendlerpauschale sitzt an einer von drei Stellen: an der Entfernung, an der Tageszahl oder an der Grenze, mit der das Ergebnis verglichen wird. Die Formel selbst ist seit 2026 denkbar einfach — volle Kilometer der einfachen Strecke × 0,38&nbsp;€ × tatsächlich gefahrene Tage —, aber jede Eingangsgrösse hat ihre eigene Messregel, und jede Messregel wird auf ihre eigene Weise falsch angewendet. Die Entfernung muss die kürzeste Strassenverbindung sein, abgerundet auf volle Kilometer, und nur die einfache Strecke. Die Tageszahl darf nur Tage enthalten, an denen tatsächlich gefahren wurde. Und das Ergebnis muss erst mit der 1.230-€-Grenze für die Summe aller Werbungskosten verglichen werden, dann — nur für alle ohne eigenes Kraftfahrzeug — mit der 4.500-€-Obergrenze. Wer diese drei Stellen sauber trennt, findet jeden Fehler in diesem Beitrag in seiner eigenen Rechnung wieder, bevor das Finanzamt ihn findet. Die fünf Fehler unten folgen genau dieser Reihenfolge: Die ersten drei betreffen die Formel selbst, der vierte die Obergrenze, der fünfte die Eintragung. Für die Schwellenlogik im Einzelnen — ab wann die Pauschale allein die 1.230-€-Grenze erreicht und wie sie sich mit weiteren Werbungskosten kombiniert — lesen Sie den Beitrag zur <a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze</a>; für die Einordnung der einzelnen Tagesarten den Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice</a>. Beide werden hier nicht wiederholt — hier steht nur, was die jeweiligen Fehler in Euro kosten.</p>
+<h2 id="fehler1">Fehler 1: Mit der alten Staffel rechnen (0,30 € / 0,38 €)</h2>
+<p>Der teuerste Fehler des Jahres 2026 ist ein Gewohnheitsfehler: Viele rechnen noch mit der Staffel, die von 2022 bis 2025 galt — 0,30&nbsp;€ für die ersten 20 Kilometer und 0,38&nbsp;€ erst ab dem 21. Kilometer. Seit dem Steuerjahr 2026 gilt dagegen ein einheitlicher Satz von 0,38&nbsp;€ ab dem allerersten Kilometer, ohne Knickstelle und ohne Aufteilung, wie die Seite zur <a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a> im Einzelnen erklärt. Wer mit der alten Staffel rechnet, unterschätzt seine Pauschale systematisch — und zwar gerade bei kurzen Wegen am stärksten, weil dort jeder Kilometer bisher nur mit 0,30&nbsp;€ bewertet wurde. Drei Beispiele zeigen die Grössenordnung des Verlusts, jeweils bei 230 tatsächlich gefahrenen Tagen. Bei 12 Kilometern einfacher Strecke ergibt die alte Staffel 12&nbsp;km × 0,30&nbsp;€ × 230 Tage = 828,00&nbsp;€; die neue Regel ergibt 12&nbsp;km × 0,38&nbsp;€ × 230 Tage = 1.048,80&nbsp;€ — ein Unterschied von 220,80&nbsp;€ Pauschale, die der alten Rechnung fehlt. Bei 18 Kilometern ergibt die alte Staffel 1.242,00&nbsp;€, die neue 1.573,20&nbsp;€ — ein Unterschied von 331,20&nbsp;€. Und bei 25 Kilometern ergibt die alte Staffel (20&nbsp;km × 0,30&nbsp;€ + 5&nbsp;km × 0,38&nbsp;€) × 230 Tage = 1.817,00&nbsp;€, die neue 2.185,00&nbsp;€ — ein Unterschied von 368,00&nbsp;€. Der Fehler ist besonders tückisch, weil die alte Rechnung nicht offensichtlich falsch aussieht: Sie liefert einen plausiblen Betrag, nur eben den falschen. Zwei Anzeichen verraten ihn sofort: Wenn Ihre Rechnung zwei Teilsummen enthält — eine für die ersten 20 Kilometer und eine für den Rest —, rechnen Sie mit der alten Staffel. Und wenn Ihr Steuerprogramm oder Ihr Merkblatt noch von einer Knickstelle bei Kilometer 21 spricht, ist es veraltet. Prüfen Sie vor der Abgabe, dass Programm und Merkblatt die 0,38-€-Regel ab dem ersten Kilometer anwenden; die alte Staffel spielt für das Steuerjahr 2026 keine Rolle mehr, und eine rückwirkende Anwendung der neuen Regel auf frühere Jahre gibt es ebenso wenig.</p>
+<table>
+<tr><th>Entfernung (einfach)</th><th>Alte Staffel (bis 2025)</th><th>Neue Regel 2026 (0,38 €)</th><th>Verlust durch alte Rechnung</th></tr>
+<tr><td>12 km × 230 Tage</td><td>828,00 €</td><td>1.048,80 €</td><td><strong>220,80 €</strong></td></tr>
+<tr><td>18 km × 230 Tage</td><td>1.242,00 €</td><td>1.573,20 €</td><td><strong>331,20 €</strong></td></tr>
+<tr><td>25 km × 230 Tage</td><td>1.817,00 €</td><td>2.185,00 €</td><td><strong>368,00 €</strong></td></tr>
+</table>
+<h2 id="fehler2">Fehler 2: Die Entfernung falsch messen oder verdoppeln</h2>
+<p>Der zweithäufigste Fehler sitzt an der Entfernung, und er hat drei Varianten, die alle denselben Effekt haben: Die Kilometerzahl stimmt nicht, und mit ihr stimmt die ganze Pauschale nicht. Die erste Variante ist das Verdoppeln: Wer Hin- und Rückweg zusammen ansetzt, verdoppelt die Pauschale. Es zählt aber nur die einfache Strecke. Bei 23 Kilometern und 220 Tagen wären das fälschlich 3.845,60&nbsp;€ statt der korrekten 1.922,80&nbsp;€ — eine Übertreibung um 1.922,80&nbsp;€, die bei einer Prüfung sofort auffällt, weil die Entfernung aus der Messnotiz hervorgeht. Die zweite Variante ist das Aufrunden: Es zählen volle Kilometer, abgerundet — 23,7 Kilometer sind also 23 Kilometer, nicht 24. Der eine Kilometer Unterschied kostet bei 220 Tagen 83,60&nbsp;€: 24&nbsp;km × 0,38&nbsp;€ × 220 Tage = 2.006,40&nbsp;€ statt der korrekten 1.922,80&nbsp;€. Die dritte Variante ist die falsche Strecke: Es zählt die kürzeste Strassenverbindung, nicht die gewohnte Route, nicht die schnellste über die Autobahn und nicht die Strecke mit dem Umweg über den Kindergarten. Wer die längere Route misst, rechnet mit Kilometern, die die Regel nicht anerkennt. Alle drei Varianten haben eine gemeinsame Ursache: Die Entfernung wird aus dem Gedächtnis oder aus dem Routenplaner mit der Standardeinstellung übernommen, statt einmal sauber gemessen und notiert zu werden. Die Messregel im Einzelnen — kürzeste Verbindung, volle Kilometer, einfache Strecke — erklärt der Beitrag <a href="pendlerpauschale-entfernung-messen-2026.html">Entfernung richtig messen</a>. Für die Fehlerprüfung genügt eine einzige Frage: Steht in Ihrer Rechnung die einfache, abgerundete Entfernung der kürzesten Verbindung — und nur diese eine Zahl, ohne Verdoppelung? Wenn die Antwort nein lautet, ist die Pauschale falsch, egal wie sorgfältig die Tageszahl gezählt wurde.</p>
+<h2 id="fehler3">Fehler 3: Tage zählen, an denen nicht gefahren wurde — oder Tage doppelt zählen</h2>
+<p>Der dritte Fehler sitzt an der Tageszahl, und er geht in beide Richtungen: zu viele Tage und doppelt gezählte Tage. Zu viele Tage entstehen, wenn Urlaub, Krankheitstage, Feiertage und Homeoffice-Tage als Pendeltage mitgezählt werden. Die Regel ist kurz: Es zählen nur Tage, an denen Sie den Weg zwischen Wohnung und erster Tätigkeitsstätte tatsächlich zurückgelegt haben. Ein Beispiel in Euro: Bei 30 Kilometern einfacher Strecke und 230 behaupteten Tagen ergibt die Rechnung 2.622,00&nbsp;€. Werden stattdessen nur die 196 tatsächlich gefahrenen Tage angesetzt — nach Abzug von Urlaub, Feiertagen und Krankheitstagen —, sind es 2.234,40&nbsp;€, also 387,60&nbsp;€ weniger. Die Übertreibung ist kein Kavaliersdelikt: Die Tageszahl muss mit Arbeitgeberbescheinigung, Dienstplänen und dem eigenen Kalender übereinstimmen, und bei hohen Beträgen fragt das Finanzamt gelegentlich nach. Die zweite Richtung ist das Doppelzählen im Hybridmodell: Jeder Tag zählt nur einmal, entweder als Pendeltag oder als Homeoffice-Tag, niemals beides. Wer 230 Tage als Pendeltage ansetzt und zusätzlich Homeoffice-Tage addiert, hat mehr Arbeitstage angegeben, als das Jahr hergibt. Das korrekte Hybridbeispiel zeigt den Unterschied: 20 Kilometer, 138 Pendeltage und 92 Homeoffice-Tage ergeben 20&nbsp;km × 0,38&nbsp;€ × 138 Tage = 1.048,80&nbsp;€ Pendlerpauschale plus 92 Tage × 6&nbsp;€ = 552,00&nbsp;€ Homeoffice-Pauschale, zusammen 1.600,80&nbsp;€. Wer stattdessen alle 230 Tage als Pendeltage rechnet, kommt auf 1.748,00&nbsp;€ — also 147,20&nbsp;€ zu viel, und obendrein mit der falschen Aufteilung, weil die Homeoffice-Pauschale fehlt. Welche Tagesarten im Einzelnen zählen, steht im Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice</a> und in der Übersicht <a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a>; die Kombination beider Pauschalen im Hybridmodell erklärt der Beitrag <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice und Pendlerpauschale</a>. Für die Fehlerprüfung genügt die Kalenderprobe: Jeder Arbeitstag trägt genau ein Kennzeichen — Pendeltag, Homeoffice-Tag oder weder noch —, und die Summe der beiden Kennzeichen ergibt die Zahl der Arbeitstage, nicht mehr.</p>
+<h2 id="fehler4">Fehler 4: Die 4.500-€-Grenze falsch anwenden</h2>
+<p>Der vierte Fehler betrifft die Obergrenze von 4.500&nbsp;€, und er passiert in drei Richtungen zugleich: Die Grenze wird vergessen, sie wird auf die falschen Personen angewendet, oder sie wird auf die falsche Summe angewendet. Die Regel, wie sie auf dieser Website veröffentlicht ist, lautet: Wer kein eigenes Kraftfahrzeug nutzt — also mit Bus und Bahn, mit dem Fahrrad oder als Mitfahrer unterwegs ist —, kann die Pendlerpauschale nur bis zu 4.500&nbsp;€ im Jahr ansetzen; liegt die reine Rechnung darüber, wird der Betrag auf 4.500&nbsp;€ gekappt. Ausnahme: Höhere tatsächliche Kosten für öffentliche Verkehrsmittel dürfen angesetzt werden. Wer die Grenze vergisst, setzt zu viel an: Bei 55 Kilometern und 230 Tagen ohne eigenes Kraftfahrzeug ergibt die reine Rechnung 4.807,00&nbsp;€; ansetzbar sind 4.500,00&nbsp;€, also 307,00&nbsp;€ weniger. Wer die Grenze dagegen auf Autofahrer anwendet, setzt zu wenig an: Für Autofahrer gilt die Grenze nicht, und dieselben 4.807,00&nbsp;€ wären voll ansetzbar. Und wer die Homeoffice-Pauschale mitdeckelt, verliert ein drittes Mal: Die Homeoffice-Pauschale zählt separat und wird nicht mit der Pendlerpauschale zusammen gedeckelt. Das Beispiel: 60 Kilometer, 200 Pendeltage ohne eigenes Kraftfahrzeug, dazu 30 Homeoffice-Tage. Die Pendlerpauschale allein wären 4.560,00&nbsp;€, gekappt auf 4.500,00&nbsp;€; dazu kommen 30 Tage × 6&nbsp;€ = 180,00&nbsp;€ Homeoffice-Pauschale, zusammen also 4.680,00&nbsp;€ Werbungskosten. Wer die Summe auf 4.500,00&nbsp;€ deckelt, verschenkt die 180,00&nbsp;€. Umgekehrt bleibt eine Rechnung unter dem Deckel, solange sie ihn nicht erreicht: 45 Kilometer × 230 Tage = 3.933,00&nbsp;€ mit dem eigenen Auto liegen deutlich darunter, und die Grenze spielt dann keine Rolle. Die Einzelheiten für Bus- und Bahnfahrer stehen im Beitrag zu <a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV und Monatsticket</a>; die Schwellenlogik — erst die Pauschale rechnen, dann den Deckel prüfen, dann mit der 1.230-€-Grenze vergleichen — steht im Beitrag zur <a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze</a>. Für die Fehlerprüfung genügen drei Fragen: Nutzen Sie ein eigenes Kraftfahrzeug? Falls nein: Liegt die reine Rechnung über 4.500&nbsp;€? Und: Haben Sie die Homeoffice-Pauschale ausserhalb des Deckels addiert?</p>
+<h2 id="fehler5">Fehler 5: Die Pauschale weglassen oder nur eine Tätigkeitsstätte eintragen</h2>
+<p>Der fünfte Fehler ist der leiseste — und deshalb der häufigste bei kurzen Wegen: Die Pauschale wird gar nicht erst eingetragen, weil sie „zu klein“ erscheint. Die 1.230-€-Grenze gilt aber für die Summe aller Werbungskosten, nicht für die Pauschale allein, und eine kleine Pauschale kann genau der Baustein sein, der die Summe erst über die Grenze hebt. Das Beispiel: 9 Kilometer einfache Strecke, 220 Pendeltage, dazu 92 Homeoffice-Tage. Die Pendlerpauschale allein beträgt 752,40&nbsp;€ — für sich genommen deutlich unter der Grenze. Zusammen mit der Homeoffice-Pauschale von 552,00&nbsp;€ ergibt sich aber eine Summe von 1.304,40&nbsp;€, also 74,40&nbsp;€ über der Grenze. Wer die Pauschale weglässt, weil sie allein unter der Grenze liegt, muss die 1.230&nbsp;€ vollständig mit anderen Werbungskosten erreichen — und verschenkt unter Umständen die gesamte Überschreitung, die erst durch sie zustande gekommen wäre. Die zweite Variante desselben Fehlers betrifft alle mit mehr als einer ersten Tätigkeitsstätte: Wer zwei Orte hat, braucht zwei Zeilen — eine je Ort, mit der jeweiligen Entfernung und den jeweiligen Tagen —, und die Teilbeträge werden erst für die Schwellenbetrachtung addiert. Das Beispiel: 18 Kilometer an 110 Tagen zu einem Ort (752,40&nbsp;€) und 32 Kilometer an 100 Tagen zu einem zweiten Ort (1.216,00&nbsp;€) ergeben zusammen 1.968,40&nbsp;€. Wer nur den ersten Ort einträgt, meldet 752,40&nbsp;€ und liegt scheinbar unter der Grenze, obwohl die Summe längst darüber liegt. Die Bestimmung des Ortes erklärt der Beitrag zur <a href="pendlerpauschale-erste-taetigkeitsstaette-2026.html">ersten Tätigkeitsstätte</a>; der Fall zweier Arbeitgeber steht im Beitrag zu <a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">zwei Jobs bei zwei Arbeitgebern</a>. Für die Fehlerprüfung genügt die Summenprobe: Stehen alle Pendel- und Homeoffice-Bausteine in der Rechnung, und wurde die Summe — nicht der einzelne Baustein — mit 1.230&nbsp;€ verglichen? Die vollständige Schwellenrechnung mit Tabellen finden Sie im Beitrag zur <a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze</a>; dieser Beitrag zeigt nur den Fehler, der entsteht, wenn der Baustein fehlt.</p>
+<h2 id="pruefung">In 5 Minuten prüfen: Die Checkliste vor der Abgabe</h2>
+<p>Fünf Fragen, fünf Minuten, keine weiteren Unterlagen nötig — ausser Ihrer Messnotiz und Ihrem Kalender. Erstens: Enthält Ihre Rechnung eine einzige Teilsumme mit 0,38&nbsp;€ ab dem ersten Kilometer, ohne Aufteilung in 0,30&nbsp;€ und 0,38&nbsp;€? Wenn nein, rechnen Sie mit der alten Staffel (Fehler 1). Zweitens: Ist die Entfernung die einfache, abgerundete Strecke der kürzesten Verbindung — einmal, nicht verdoppelt? Wenn nein, ist die Kilometerzahl falsch (Fehler 2). Drittens: Trägt jeder Arbeitstag genau ein Kennzeichen, und ergeben Pendeltage plus Homeoffice-Tage zusammen nicht mehr als die Zahl Ihrer Arbeitstage? Wenn nein, sind Tage falsch gezählt oder doppelt gezählt (Fehler 3). Viertens: Haben Sie die 4.500-€-Grenze nur dann angewendet, wenn Sie kein eigenes Kraftfahrzeug nutzen — und die Homeoffice-Pauschale ausserhalb des Deckels addiert? Wenn nein, ist der Deckel falsch angewendet (Fehler 4). Fünftens: Stehen alle Bausteine in der Summe, und wurde die Summe mit 1.230&nbsp;€ verglichen — einschliesslich einer zweiten Tätigkeitsstätte, falls es eine gibt? Wenn nein, fehlt ein Baustein (Fehler 5). Rechnen Sie anschliessend die eigene Pauschale mit dem <a href="index.html">Pendlerpauschale-Rechner</a> nach und vergleichen Sie das Ergebnis mit Ihrer Rechnung: Stimmen beide überein, steht die Rechnung; weichen sie ab, liegt der Fehler fast immer in der Tageszahl oder in der Entfernung, selten im Satz. Bewahren Sie Messnotiz, Kalender und — bei einem Wechsel der Zuordnung oder des Arbeitgebers — die Notiz mit dem ersten Arbeitstag am neuen Ort auf: Bei hohen Beträgen fragt das Finanzamt gelegentlich nach, wie der Beitrag zu den <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen</a> erklärt. Für Teilzeit, Schichtarbeit und wechselnde Einsatzorte gelten dieselben fünf Prüfungen — nur die Tageszahlen sehen anders aus; die Einzelheiten stehen in den Beiträgen zur <a href="pendlerpauschale-teilzeit-2026.html">Teilzeit</a>, zu <a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeitern</a> und zu <a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">wechselnden Einsatzorten</a>.</p>
+<h2 id="anlage-n">Anlage N: Wo die korrigierte Rechnung hingehört</h2>
+<p>Die korrigierte Rechnung gehört in die Anlage N zur Einkommensteuererklärung: Für jede erste Tätigkeitsstätte eine eigene Zeile, mit der einfachen Entfernung und den Tagen, an denen Sie zu diesem Ort gefahren sind. Mehr muss dieser Beitrag dazu nicht sagen, denn die Ausfüllanleitung im Einzelnen — Felder, Reihenfolge, ELSTER-Hinweise und die häufigsten Nachfragen des Finanzamts — steht in der Übersicht zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a> und wird hier bewusst nicht wiederholt. Wichtig für die Fehlerprüfung ist nur die Reihenfolge: Erst Entfernung und Tage je Tätigkeitsstätte eintragen, dann die Pauschale je Zeile prüfen, dann die Summe aller Werbungskosten mit 1.230&nbsp;€ vergleichen und — nur ohne eigenes Kraftfahrzeug — den 4.500-€-Deckel prüfen. Wer diese Reihenfolge einhält, verwechselt die Fehler nicht mehr: Die Messung kommt zuerst, die Zählung folgt, die Grenzen werden zuletzt geprüft. Und ein letzter Hinweis zur Software: Achten Sie darauf, dass Ihr Steuerprogramm die neue 0,38-€-Regel ab dem ersten Kilometer anwendet — veraltete Software mit der alten Staffel würde gerade kurze Wege unterschätzen und die ganze Prüfung verfälschen, wie die Seite zur <a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a> erklärt. Für diesen Beitrag gelten ausschliesslich die 2026er-Regeln dieser Website; eine andere Jahreszahl oder ein anderer Satz wird hier nicht genannt und ist für die Prüfung nicht nötig. Allgemeine Fragen, die über die fünf Fehler hinausgehen, beantworten die <a href="haeufige-fragen.html">häufigen Fragen</a> und die Übersicht <a href="so-funktionierts.html">So funktioniert die Pendlerpauschale 2026</a>.</p>
+<h2 id="faq">Häufige Fragen</h2>
+<details>
+<summary>Was ist der häufigste Fehler bei der Pendlerpauschale 2026?</summary>
+<p>Die alte Staffel zu verwenden: 0,30&nbsp;€ für die ersten 20 Kilometer und 0,38&nbsp;€ erst ab dem 21. Kilometer galt nur bis 2025. Seit 2026 gilt einheitlich 0,38&nbsp;€ ab dem ersten Kilometer. Bei 12 Kilometern und 230 Tagen kostet die alte Rechnung 220,80&nbsp;€ Pauschale (828,00&nbsp;€ statt 1.048,80&nbsp;€).</p>
+</details>
+<details>
+<summary>Darf ich Hin- und Rückweg zusammen ansetzen?</summary>
+<p>Nein. Es zählt nur die einfache Strecke in vollen Kilometern auf der kürzesten Strassenverbindung, abgerundet. Wer Hin- und Rückweg addiert, verdoppelt die Pauschale: Bei 23 Kilometern und 220 Tagen wären das 3.845,60&nbsp;€ statt der korrekten 1.922,80&nbsp;€. Wie die Entfernung richtig gemessen wird, erklärt der Beitrag <a href="pendlerpauschale-entfernung-messen-2026.html">Entfernung richtig messen</a>.</p>
+</details>
+<details>
+<summary>Zählen Urlaub, Krankheit und Homeoffice als Pendeltage?</summary>
+<p>Nein. Nur Tage, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind, zählen als Pendeltage. Homeoffice-Tage bringen stattdessen die Homeoffice-Pauschale von 6&nbsp;€ pro Tag. Jeder Tag zählt nur einmal — entweder als Pendeltag oder als Homeoffice-Tag. Die Einordnung der Tagesarten steht im Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice</a>.</p>
+</details>
+<details>
+<summary>Gilt die 4.500-€-Grenze auch für Autofahrer und für Homeoffice-Tage?</summary>
+<p>Nein, in beiden Fällen nicht. Die 4.500-€-Obergrenze gilt nur für alle ohne eigenes Kraftfahrzeug; Autofahrer sind nicht betroffen. Die Homeoffice-Pauschale zählt separat und wird nicht mit der Pendlerpauschale zusammen gedeckelt. Ausnahme: Höhere tatsächliche Kosten für öffentliche Verkehrsmittel dürfen angesetzt werden — siehe den Beitrag zu <a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV und Monatsticket</a>.</p>
+</details>
+<details>
+<summary>Lohnt es sich, eine kleine Pendlerpauschale überhaupt einzutragen?</summary>
+<p>Ja. Die 1.230-€-Grenze gilt für die Summe aller Werbungskosten, nicht für die Pauschale allein. Eine Pauschale von 752,40&nbsp;€ plus 552,00&nbsp;€ Homeoffice-Pauschale ergibt 1.304,40&nbsp;€ und liegt damit 74,40&nbsp;€ über der Grenze. Die vollständige Schwellenrechnung steht im Beitrag zur <a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze</a>.</p>
+</details>
+<details>
+<summary>Wo trage ich die korrigierte Pendlerpauschale ein?</summary>
+<p>In der Anlage N zur Einkommensteuererklärung: Für jede erste Tätigkeitsstätte eine eigene Zeile, mit der einfachen Entfernung und den Tagen, an denen Sie zu diesem Ort gefahren sind. Die Ausfüllanleitung steht in der Übersicht zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a>. Prüfen Sie Ihre Rechnung vorher mit dem <a href="index.html">Pendlerpauschale-Rechner</a> auf der Startseite.</p>
+</details>
+</div>
+</div>
+</main>
+
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="34" height="34">PendlerRechner</div>
+        <p>Der unabhängige Pendlerpauschale-Rechner für 2026: Entfernungspauschale berechnen, Neuregelung verstehen, Steuerersparnis schätzen.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Ratgeber</h4>
+        <ul>
+          <li><a href="index.html">Pendlerpauschale-Rechner</a></li>
+          <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+          <li><a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a></li>
+          <li><a href="pendlerpauschale-5-haeufige-fehler-2026.html">Pendlerpauschale: 5 häufige Fehler 2026</a></li>
+          <li><a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze 2026</a></li>
+          <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+          <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+          <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+          <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+          <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug: Wohnortwechsel 2026</a></li>
+          <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+          <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+          <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+          <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+          <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+          <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+          <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">Zwei Jobs: Zwei Arbeitgeber 2026</a></li>
+          <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+          <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+          <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+          <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+          <li><a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung: Anlage N</a></li>
+          <li><a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a></li>
+          <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+          <li><a href="haeufige-fragen.html">Häufige Fragen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="jahr">2026</span> PendlerRechner. Alle Rechte vorbehalten.</span>
+      <span>Unverbindliche Schätzung – keine Steuerberatung.</span>
+    </div>
+  </div>
+</footer>
+<div class="disclaimer-strip">Alle Berechnungen sind unverbindlich und ohne Gewähr – keine Steuerberatung.</div>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <div class="container">
+    <p>Wir verwenden nur technisch notwendige Speicherung (z.&nbsp;B. Ihre Cookie-Auswahl). Es findet kein Tracking statt. Details in der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.</p>
+    <div class="btn-row" style="margin-top:0">
+      <button class="btn" id="cookie-accept">Alle akzeptieren</button>
+      <button class="btn btn-ghost" id="cookie-necessary">Nur notwendige</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
