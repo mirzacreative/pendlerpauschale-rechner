@@ -1,0 +1,345 @@
+<!--
+DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/pendlerpauschale-rechner
+  Target filename: pendlerpauschale-selbstaendige-fahrtkosten-2026.html
+  Target URL: https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-selbstaendige-fahrtkosten-2026.html
+  Post-upload steps (for the publisher): upload this file, add the URL to sitemap.xml (lastmod 2026-12-10), link it from index.html (homepage), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: DISTINCTNESS CHECKED LIVE 2026-12-10: the live sitemap lists no selbstaendig/selbststaendig page (browser.find on the live sitemap returned nothing); the live pendlerpauschale-steuererklaerung-anlage-n.html page covers the Pendlerpauschale as Werbungskosten in Anlage N for employees (ELSTER, 0,38 EUR from the first kilometre, 1.230 EUR, 4.500 EUR cap); the live pendlerpauschale-dienstwagen-2026.html page covers employees with a company car (1%/0,03% rules). The live werbungskosten.html page returns HTTP 404 despite being listed in the sitemap, so nothing in this post relies on it. This post states the boundary plainly: the Pendlerpauschale (Entfernungspauschale) as Werbungskosten is the employee rule; self-employed people do NOT enter a Pendlerpauschale in Anlage N — business travel is deducted as business expenses under the rules that apply to their own tax return, in general terms only, with a tax-adviser disclaimer. ONLY site-published 2026 rules used: 0,38 EUR/km from the first kilometre, 1.230 EUR Arbeitnehmer-Pauschbetrag, 4.500 EUR cap for those without their own car (exception: higher actual public-transport ticket costs), 6 EUR/day Homeoffice-Pauschale (employee rule, not transferred to self-employed). NO 2027 rate, no invented day counts, amounts, forms or deadlines beyond the site's own published rules. All worked examples recomputed in Python with half-up rounding: reference (employee rule) 30 km x 230 d = 2.622,00; 25 km x 220 d = 2.090,00; 20 km x 230 d = 1.748,00; 40 km x 180 d = 2.736,00; 15 km x 230 d = 1.311,00; 25 km x 230 d = 2.185,00; 35 km x 200 d = 2.660,00; 45 km x 184 d = 3.146,40; 60 km x 230 d = 5.244,00 capped 4.500,00; 28 km x 138 d + 92 homeoffice days = 1.468,32 + 552,00 = 2.020,32; 20 km x 120 d + 35 km x 110 d = 912,00 + 1.463,00 = 2.375,00; break-even 3.236,84 km-days; 50 km x 230 d = 4.370,00 (below cap).
+  Keyword basis: gap hypothesis (distinct verified-absent angle; no measured Search Console numbers supplied for this keyword).
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendlerpauschale Selbstständige 2026: Fahrtkosten absetzen</title>
+<meta name="description" content="Pendlerpauschale für Selbstständige 2026: Fahrtkosten richtig absetzen — Grenze zur Werbungskosten-Regel, Beispiele mit 0,38 € und Checkliste.">
+<meta name="keywords" content="pendlerpauschale selbstständige 2026, fahrtkosten selbstständig absetzen, pendlerpauschale freiberufler, betriebsausgaben fahrtkosten 2026, selbstständig fahrtkosten steuer">
+<link rel="canonical" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-selbstaendige-fahrtkosten-2026.html">
+<link rel="alternate" hreflang="de" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-selbstaendige-fahrtkosten-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e1a3a">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PendlerRechner">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Pendlerpauschale für Selbstständige 2026: Fahrtkosten absetzen">
+<meta property="og:description" content="Pendlerpauschale für Selbstständige 2026: Die Entfernungspauschale ist die Werbungskosten-Regel für Angestellte — Selbstständige setzen Fahrtkosten als Betriebsausgaben ab. Grenze, Beispiele, Checkliste.">
+<meta property="og:url" content="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-selbstaendige-fahrtkosten-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pendlerpauschale für Selbstständige 2026: Fahrtkosten absetzen">
+<meta name="twitter:description" content="Pendlerpauschale für Selbstständige 2026: Fahrtkosten richtig absetzen — Grenze zur Werbungskosten-Regel, Beispiele mit 0,38 €, 1.230-€-Grenze und Checkliste.">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/#website",
+      "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/",
+      "name": "PendlerRechner",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-selbstaendige-fahrtkosten-2026.html#article",
+      "headline": "Pendlerpauschale für Selbstständige 2026: Fahrtkosten absetzen",
+      "description": "Pendlerpauschale für Selbstständige 2026: Fahrtkosten richtig absetzen — Grenze zur Werbungskosten-Regel, Beispiele mit 0,38 € und Checkliste.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-selbstaendige-fahrtkosten-2026.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Selbstständige: Fahrtkosten 2026",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-selbstaendige-fahrtkosten-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Können Selbstständige die Pendlerpauschale geltend machen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein, nicht als Pendlerpauschale in der Anlage N: Die Entfernungspauschale ist eine Werbungskostenpauschale für Arbeitnehmerinnen und Arbeitnehmer für den Weg zur ersten Tätigkeitsstätte. Selbstständige setzen berufliche Fahrtkosten grundsätzlich als Betriebsausgaben in ihrer eigenen Gewinnermittlung an, nach den dafür geltenden Regeln — nicht mit der Arbeitnehmer-Formel in der Anlage N."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen Werbungskosten und Betriebsausgaben bei Fahrtkosten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Werbungskosten gehören zu den Einkünften aus nichtselbstständiger Arbeit und werden in der Anlage N erklärt; die Pendlerpauschale von 0,38 € pro Kilometer ab dem ersten Kilometer ist eine solche Werbungskostenpauschale. Betriebsausgaben gehören zu den Gewinneinkünften Selbstständiger: Berufliche Fahrten werden dort nach den Regeln für Betriebsausgaben erfasst, mit eigenen Nachweisen und eigener Aufteilung zwischen beruflichen und privaten Fahrten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gilt die 1.230-€-Grenze auch für Selbstständige?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein, nicht in dieser Form: Der Arbeitnehmer-Pauschbetrag von 1.230 € ist eine Regel für Arbeitnehmerinnen und Arbeitnehmer. Bei Selbstständigen gibt es keinen entsprechenden automatischen Sockelbetrag für Fahrtkosten in der Anlage N, weil die Fahrtkosten dort gar nicht als Werbungskosten erklärt werden. Die 1.230-€-Schwellenrechnung dieser Website gilt für die Arbeitnehmer-Regel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gilt der 4.500-€-Deckel für Selbstständige?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der 4.500-€-Deckel, wie er auf dieser Website veröffentlicht ist, gilt für die Pendlerpauschale von Personen ohne eigenes Kraftfahrzeug — also für die Arbeitnehmer-Regel. Er darf nicht ohne Weiteres auf Betriebsausgaben Selbstständiger übertragen werden. Ob und in welcher Höhe Fahrtkosten als Betriebsausgaben angesetzt werden können, richtet sich nach den Betriebsausgaben-Regeln und den Nachweisen im Einzelfall."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was muss ich als Selbstständiger über meine Fahrten aufzeichnen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Führen Sie Datum, Ziel, Anlass und gefahrene Kilometer jeder beruflichen Fahrt so, dass berufliche und private Fahrten klar getrennt sind, und bewahren Sie Belege auf. Ohne diese Trennung lässt sich im Zweifel nicht belegen, welcher Anteil der Fahrtkosten beruflich war. Im Zweifel fragen Sie Ihre Steuerberaterin oder Ihren Steuerberater, bevor Sie Beträge in die Erklärung eintragen."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="38" height="38">PendlerRechner</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Rechner</a></li>
+        <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+        <li><a href="pendlerpauschale-2027.html">Pauschale 2027</a></li>
+        <li><a href="pendlerpauschale-5-haeufige-fehler-2026.html">5 Fehler 2026</a></li>
+        <li><a href="pendlerpauschale-fahrrad-ebike-2026.html">Fahrrad &amp; E-Bike 2026</a></li>
+        <li><a href="pendlerpauschale-rechenbeispiele-2026.html">Rechenbeispiele 2026</a></li>
+        <li><a href="pendlerpauschale-selbstaendige-fahrtkosten-2026.html" class="active">Selbstständige 2026</a></li>
+        <li><a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze 2026</a></li>
+        <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+        <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+        <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+        <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+        <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug 2026</a></li>
+        <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+        <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+        <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+        <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+        <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+        <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+        <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">Zwei Jobs 2026</a></li>
+        <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+        <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+        <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+        <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+        <li><a href="arbeitstage-berechnen.html">Arbeitstage</a></li>
+        <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        <li><a href="haeufige-fragen.html">Häufige Fragen</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero hero-compact">
+<div class="container">
+<span class="badge">PENDLERPAUSCHALE · SELBSTSTÄNDIGE · 2026</span>
+<h1>Pendlerpauschale für Selbstständige 2026: Fahrtkosten absetzen</h1>
+<p class="lead">Die kurze Antwort zuerst, plain gesagt: <strong>Selbstständige machen die Pendlerpauschale nicht geltend</strong> — jedenfalls nicht so, wie Angestellte sie kennen. Die <strong>Pendlerpauschale</strong> — amtlich Entfernungspauschale, <strong>0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer</strong> im Jahr 2026 — ist eine <strong>Werbungskosten</strong>pauschale für den Weg zwischen Wohnung und <strong>erster Tätigkeitsstätte</strong>, und sie gehört in die <strong>Anlage N</strong> zur Einkommensteuererklärung. Selbstständige haben keine Anlage N für ihre Gewinneinkünfte: Ihre beruflichen Fahrtkosten gehören in die eigene Gewinnermittlung, als <strong>Betriebsausgaben</strong>, nach den dafür geltenden Regeln. Dieser Beitrag erklärt die Grenze zwischen den beiden Welten, rechnet die Arbeitnehmer-Regel als Referenz vollständig durch — damit Sie sehen, was Sie <em>nicht</em> eintragen — und gibt Ihnen eine Checkliste für die eigenen Fahrtkosten. Alle Regeln in diesem Beitrag sind ausschliesslich die 2026er-Regeln, wie sie auf dieser Website veröffentlicht sind: 0,38&nbsp;€, <strong>1.230&nbsp;€</strong> Arbeitnehmer-Pauschbetrag, <strong>4.500&nbsp;€</strong>-Deckel für alle ohne eigenes Kraftfahrzeug, <strong>6&nbsp;€</strong> Homeoffice-Pauschale pro Tag. Für 2027 wird hier kein Satz genannt. Dieser Beitrag ist keine Steuerberatung: Bei gemischter Nutzung, hohen Beträgen oder Zweifeln fragen Sie Ihre Steuerberaterin oder Ihren Steuerberater.</p>
+</div>
+</section>
+<main class="container" id="inhalt">
+<div class="section">
+<div class="breadcrumbs"><a href="index.html">Start</a> › Selbstständige: Fahrtkosten 2026</div>
+<div class="card article">
+<div class="toc">
+<strong>Inhalt</strong>
+<ul>
+<li><a href="#grenze">Die Grenze: Werbungskosten oder Betriebsausgaben?</a></li>
+<li><a href="#arbeitnehmer">Die Arbeitnehmer-Regel als Referenz: 0,38 €, 1.230 €, 4.500 €</a></li>
+<li><a href="#beispiele">Referenzbeispiele: 20 bis 60 Kilometer durchgerechnet</a></li>
+<li><a href="#selbststaendig">Was Selbstständige stattdessen tun: Aufzeichnen, trennen, belegen</a></li>
+<li><a href="#gemischt">Gemischte Fahrten: privat und beruflich im selben Auto</a></li>
+<li><a href="#homeoffice">Homeoffice und Arbeitszimmer: nicht übertragen</a></li>
+<li><a href="#dienstwagen">Dienstwagen und Fahrtenbuch: nur für Angestellte?</a></li>
+<li><a href="#fehler">Die 5 teuersten Fehler an der Grenze</a></li>
+<li><a href="#checkliste">Checkliste für Selbstständige</a></li>
+<li><a href="#faq">Häufige Fragen</a></li>
+</ul>
+</div>
+<h2 id="grenze">Die Grenze: Werbungskosten oder Betriebsausgaben?</h2>
+<p>Fast alle Beiträge dieser Website handeln von einer einzigen Situation: einer angestellten Person, die jeden Arbeitstag von zu Hause zu einer festen ersten Tätigkeitsstätte fährt und dafür die Entfernungspauschale als Werbungskosten in der Anlage N erklärt. Die Anleitung zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a> beschreibt genau diesen Fall: eine Zeile je Tätigkeitsstätte, einfache Entfernung in vollen Kilometern, Zahl der tatsächlich gefahrenen Tage, Verkehrsmittel — und das Finanzamt beziehungsweise ELSTER rechnet daraus den Betrag. Wer selbstständig ist — freiberuflich tätig oder gewerblich, allein oder mit einem kleinen Betrieb —, steht auf der anderen Seite derselben Grenze. Die Einkünfte heissen anders, die Anlage heisst anders, und die Fahrtkosten heissen anders: Sie sind Betriebsausgaben, keine Werbungskosten. Das ist keine Formalität und kein Wortspiel. Werbungskosten mindern die Einkünfte aus nichtselbstständiger Arbeit; Betriebsausgaben mindern den Gewinn. Wer die Pendlerpauschale in die Anlage N einträgt, obwohl er keine Einkünfte aus nichtselbstständiger Arbeit für diese Tätigkeit hat, trägt sie an der falschen Stelle ein — und wer sie gar nicht einträgt, weil er denkt, sie gelte auch für ihn, verschenkt womöglich den Abzug an der richtigen Stelle. Die Grenze verläuft also nicht zwischen „viel fahren" und „wenig fahren", sondern zwischen zwei Steuerwelten, und sie verläuft durch die Person: Wer neben einer Anstellung selbstständig tätig ist, kann für die Anstellung die Arbeitnehmer-Regel nutzen und muss für die selbstständige Tätigkeit die Betriebsausgaben-Regeln anwenden — getrennt, mit getrennten Aufzeichnungen, für dieselben Kalenderwochen. Der Beitrag zu <a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">zwei Jobs bei zwei Arbeitgebern</a> zeigt, wie Trennung bei Angestellten aussieht; bei Selbstständigen gilt die Trennung erst recht, nur eben zwischen zwei Einkunftsarten statt zwischen zwei Arbeitgebern.</p>
+<p>Ein zweiter Punkt gehört zur Grenze dazu, weil er in Suchanfragen ständig auftaucht: Die Frage „Pendlerpauschale für Selbstständige" klingt so, als gäbe es eine eigene, höhere oder niedrigere Pauschale für Selbstständige. Die gibt es auf dieser Website nicht, und dieser Beitrag erfindet sie auch nicht. Es gibt die eine veröffentlichte Arbeitnehmer-Regel — 0,38&nbsp;€ ab dem ersten Kilometer, 1.230&nbsp;€ Arbeitnehmer-Pauschbetrag, 4.500&nbsp;€-Deckel — und es gibt die allgemeinen Betriebsausgaben-Regeln, nach denen berufliche Fahrtkosten erfasst werden. Was dieser Beitrag tut, ist beides sauber zu trennen: Die Arbeitnehmer-Regel wird als Referenz durchgerechnet, damit Sie die Zahlen kennen, die für Angestellte gelten; die Selbstständigen-Regel wird in allgemeinen Schritten beschrieben — aufzeichnen, trennen, belegen, beraten lassen —, ohne Beträge zu erfinden, die diese Website nicht veröffentlicht hat. Wenn Sie nach einer Zahl für Ihren eigenen Fall suchen, finden Sie sie nicht in der Arbeitnehmer-Tabelle, sondern in Ihren eigenen Aufzeichnungen und, im Zweifel, in der Auskunft Ihrer Steuerberatung. Das ist weniger bequem als eine Tabelle, aber es ist die ehrliche Antwort — und sie bewahrt Sie davor, eine Arbeitnehmer-Pauschale in eine selbstständige Erklärung zu schreiben, wo sie nicht hingehört.</p>
+<h2 id="arbeitnehmer">Die Arbeitnehmer-Regel als Referenz: 0,38 €, 1.230 €, 4.500 €</h2>
+<p>Damit die Grenze greifbar wird, hier die Arbeitnehmer-Regel in einem Absatz, so wie sie auf dieser Website veröffentlicht ist und wie sie die Seite zur <a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a> erklärt. Die Formel lautet: volle Kilometer der einfachen Strecke × 0,38&nbsp;€ × tatsächlich gefahrene Tage. Die alte Staffel — 0,30&nbsp;€ für die ersten 20 Kilometer und 0,38&nbsp;€ erst ab dem 21. Kilometer — galt nur bis 2025 und kommt in den Referenzbeispielen unten nicht vor. Die Pauschale wirkt sich erst dann zusätzlich steuermindernd aus, wenn die Summe aller Werbungskosten über dem Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€ liegt, der jedem Arbeitnehmer automatisch gewährt wird; nur der Teil über der Grenze senkt das zu versteuernde Einkommen zusätzlich. Der Beitrag zur <a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze</a> führt diese Summenlogik vollständig aus. Daneben gibt es die obere Grenze: Wer kein eigenes Kraftfahrzeug nutzt — Bus und Bahn, Fahrrad, Mitfahrer —, kann die Pauschale nur bis zu 4.500&nbsp;€ im Jahr ansetzen; höhere tatsächliche Kosten für öffentliche Verkehrsmittel dürfen ausnahmsweise angesetzt werden, und Autofahrer sind von der Grenze nicht betroffen. Die Homeoffice-Pauschale von 6&nbsp;€ pro Tag gehört ebenfalls zur Arbeitnehmer-Welt: Sie gilt für Tage, an denen überwiegend von zu Hause gearbeitet wurde, und jeder Tag zählt nur einmal — entweder als Pendeltag oder als Homeoffice-Tag, wie der Beitrag zu <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice und Pendlerpauschale</a> erklärt. Alle vier Zahlen — 0,38&nbsp;€, 1.230&nbsp;€, 4.500&nbsp;€, 6&nbsp;€ — sind Arbeitnehmer-Regeln. Für Selbstständige sind sie Referenzwerte zum Verstehen, keine Eintragungsbeträge. Wer sie als Selbstständiger in die eigene Erklärung übernimmt, ohne die Betriebsausgaben-Regeln zu prüfen, übernimmt die falsche Logik mit den richtigen Zahlen.</p>
+<p>Die Schwellenrechnung der Arbeitnehmer-Regel lässt sich mit einer einzigen Abkürzung prüfen, den Kilometer-Tagen: Entfernung × Tage. Die Pauschale erreicht die Grenze von 1.230&nbsp;€ genau dann, wenn das Produkt 1.230&nbsp;€ ÷ 0,38&nbsp;€ = 3.236,84 Kilometer-Tage erreicht. In der Praxis braucht es wegen der Rundung auf ganze Tage und volle Kilometer ein Produkt von mindestens rund 3.237 Kilometer-Tagen. Mit dieser Zahl lassen sich alle Referenzbeispiele unten im Kopf prüfen: 15 Kilometer × 216 Tage = 3.240 Kilometer-Tage — knapp über der Grenze; 14 Kilometer × 230 Tage = 3.220 Kilometer-Tage — knapp darunter. Wie die Tageszahl im Einzelnen bestimmt wird — Urlaub, Feiertage, Krankheit und Homeoffice abgezogen von 365 Kalendertagen —, steht in der Übersicht <a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a>. Für Selbstständige hat die Zahl 3.236,84 keine Schwellenbedeutung: Es gibt in der Betriebsausgaben-Welt keinen automatischen 1.230-€-Sockel, der erst überschritten werden müsste, bevor Fahrtkosten wirken. Die Zahl bleibt trotzdem nützlich — als Mass dafür, wie schnell sich Fahrtkosten bei regelmässigen Wegen summieren, und als Warnung davor, kleine Beträge zu unterschätzen, die sich über ein Jahr zu vierstelligen Summen addieren.</p>
+<h2 id="beispiele">Referenzbeispiele: 20 bis 60 Kilometer durchgerechnet</h2>
+<p>Die Tabelle rechnet die Arbeitnehmer-Regel für sechs Entfernungen vollständig durch — als Referenz, ausdrücklich nicht als Selbstständigen-Beträge. Lesen Sie jede Zeile so: „So viel würde ein Angestellter mit dieser Entfernung und dieser Tageszahl als Pendlerpauschale ansetzen." Die Tageszahlen sind die üblichen Vollzeit- und Teilzeit-Werte dieser Website: 230 Tage für Vollzeit vor Ort, 220 und 200 Tage für Jahre mit mehr Urlaub oder Fehltagen, 184 und 138 Tage für Hybrid- und Teilzeit-Modelle. Alle Beträge sind mit der 2026er-Regel gerechnet; der Deckel ist in der letzten Zeile angewendet, weil 60 Kilometer bei 230 Tagen ohne eigenes Kraftfahrzeug über 4.500&nbsp;€ lägen.</p>
+<table>
+<tr><th>Entfernung (einfach)</th><th>Tage</th><th>Rechnung (Arbeitnehmer-Regel)</th><th>Pauschale</th><th>Über 1.230 €?</th></tr>
+<tr><td>20 km</td><td>230</td><td>20 × 0,38 € × 230</td><td><strong>1.748,00 €</strong></td><td>Ja, um 518,00 €</td></tr>
+<tr><td>25 km</td><td>220</td><td>25 × 0,38 € × 220</td><td><strong>2.090,00 €</strong></td><td>Ja, um 860,00 €</td></tr>
+<tr><td>30 km</td><td>230</td><td>30 × 0,38 € × 230</td><td><strong>2.622,00 €</strong></td><td>Ja, um 1.392,00 €</td></tr>
+<tr><td>35 km</td><td>200</td><td>35 × 0,38 € × 200</td><td><strong>2.660,00 €</strong></td><td>Ja, um 1.430,00 €</td></tr>
+<tr><td>40 km</td><td>180</td><td>40 × 0,38 € × 180</td><td><strong>2.736,00 €</strong></td><td>Ja, um 1.506,00 €</td></tr>
+<tr><td>45 km</td><td>184</td><td>45 × 0,38 € × 184</td><td><strong>3.146,40 €</strong></td><td>Ja, um 1.916,40 €</td></tr>
+<tr><td>50 km</td><td>230</td><td>50 × 0,38 € × 230</td><td><strong>4.370,00 €</strong></td><td>Ja; unter dem 4.500-€-Deckel</td></tr>
+<tr><td>60 km</td><td>230</td><td>60 × 0,38 € × 230 = 5.244,00 €</td><td><strong>4.500,00 € (gedeckelt)</strong></td><td>Ja; Deckel greift ohne eigenes Fahrzeug</td></tr>
+</table>
+<p>Zwei Beobachtungen aus der Tabelle verdienen einen zweiten Blick — gerade für Selbstständige, die sie als Grössenordnung lesen. Erstens: Schon mittlere Wege summieren sich schnell. Wer 25 Kilometer fährt und 220 Tage unterwegs ist, kommt auf 2.090,00&nbsp;€ — fast das Doppelte des Arbeitnehmer-Pauschbetrags. Wer dieselben Wege als Selbstständiger fährt und die Fahrten nicht sauber aufzeichnet, verliert unter Umständen eine vierstellige Summe an Betriebsausgaben, ohne dass es einen einzelnen grossen Fehler gäbe: Es ist die Summe vieler kleiner, undokumentierter Fahrten. Zweitens: Der Deckel zeigt, dass auch die Arbeitnehmer-Regel nicht grenzenlos ist. Bei 50 Kilometern und 230 Tagen liegt die reine Rechnung mit 4.370,00&nbsp;€ noch unter dem Deckel; bei 60 Kilometern läge sie mit 5.244,00&nbsp;€ darüber und würde auf 4.500,00&nbsp;€ gekappt — aber nur für alle ohne eigenes Kraftfahrzeug. Für Selbstständige folgt daraus keine Zahl, sondern eine Frage: Wie werden Ihre Fahrtkosten erfasst — als Summe einzelner, belegter Fahrten, oder als Pauschale, die es in Ihrer Steuerwelt so nicht gibt? Die Antwort auf diese Frage bestimmt, ob die Tabelle für Sie eine Referenz bleibt oder ob Sie sie irrtümlich als Eintragungsanleitung lesen. Die ausführlichen Arbeitnehmer-Beispiele — zwölf Fälle von 5 bis 60 Kilometern, mit Teilzeit, Krankheit und Homeoffice-Kombination — stehen in den <a href="pendlerpauschale-rechenbeispiele-2026.html">Rechenbeispielen 2026</a>; sie sind die beste Quelle, wenn Sie die Arbeitnehmer-Regel für eine Anstellung neben Ihrer selbstständigen Tätigkeit brauchen.</p>
+<p>Ein Kombinationsbeispiel zeigt, warum die Tageszählung auch als Referenz wichtig ist. Ein Angestellter mit 28 Kilometern einfacher Strecke, 138 Pendeltagen und 92 Homeoffice-Tagen rechnet: 28&nbsp;km × 0,38&nbsp;€ × 138 Tage = 1.468,32&nbsp;€ Pendlerpauschale, plus 92 Tage × 6&nbsp;€ = 552,00&nbsp;€ Homeoffice-Pauschale, zusammen 2.020,32&nbsp;€ Werbungskosten — 790,32&nbsp;€ über dem Pauschbetrag. Die Regel „ein Tag, eine Pauschale" gilt dabei ohne Ausnahme: Derselbe Tag darf nicht doppelt zählen. Für Selbstständige ist die Lehre aus diesem Beispiel nicht die Summe von 2.020,32&nbsp;€, sondern die Tagesdisziplin: Wer berufliche Fahrten und Arbeitstage zu Hause sauber trennt, kann später belegen, welche Fahrten beruflich waren — und wer die Tage vermischt, kann es nicht. Und ein Aufteilungsbeispiel aus den <a href="pendlerpauschale-rechenbeispiele-2026.html">Rechenbeispielen</a> gilt sinngemäss auch hier: 20 Kilometer an 120 Tagen zu einem Ort (912,00&nbsp;€) und 35 Kilometer an 110 Tagen zu einem zweiten Ort (1.463,00&nbsp;€) ergeben zusammen 2.375,00&nbsp;€ — aber nur, wenn beide Teile getrennt geführt und erst am Ende addiert werden. Für Selbstständige heisst das: Führen Sie Fahrten je Kunde, je Projekt oder je Ort getrennt, statt am Jahresende eine einzige Summe zu schätzen. Die Trennung ist die halbe Arbeit; die Addition ist dann trivial.</p>
+<h2 id="selbststaendig">Was Selbstständige stattdessen tun: Aufzeichnen, trennen, belegen</h2>
+<p>Die selbstständige Praxis lässt sich in drei Schritten beschreiben, die alle allgemein sind und keine Beträge erfinden. Erstens: Aufzeichnen. Notieren Sie für jede berufliche Fahrt Datum, Ziel, Anlass und gefahrene Kilometer — zeitnah, nicht am Jahresende aus dem Gedächtnis. Ein Fahrtenbuch ist die gründlichste Form dieser Aufzeichnung; der Vergleichsartikel <a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a> erklärt, wann sich ein Fahrtenbuch für Angestellte lohnt — für Selbstständige mit vielen beruflichen Fahrten ist die lückenlose Aufzeichnung oft der Ausgangspunkt, nicht die Ausnahme. Zweitens: Trennen. Jede Fahrt ist entweder beruflich, privat oder gemischt — und nur der berufliche Anteil gehört in die Betriebsausgaben. Fahren Sie vom Wohnsitz zum Kunden, zum Lieferanten, zur Baustelle oder zu einem beruflichen Termin, ist die Fahrt beruflich; fahren Sie zum Einkaufen oder in den Urlaub, ist sie privat. Der Weg zwischen Wohnung und einem festen, regelmässig aufgesuchten Arbeitsort ist dabei der heikle Fall: Bei Angestellten regelt die erste Tätigkeitsstätte, was als Pendelweg gilt; bei Selbstständigen hängt die Einordnung von den tatsächlichen Verhältnissen ab — davon, ob es einen solchen festen Ort überhaupt gibt, wie oft er aufgesucht wird und wozu. Dieser Beitrag nennt dafür keine Pauschalregel, weil die Verhältnisse zu unterschiedlich sind: Ein Grafiker mit einem festen Atelier, ein Handwerker mit wechselnden Baustellen und ein Berater, der fast nur beim Kunden arbeitet, haben drei verschiedene Fahrtmuster, und eine einzige Formel würde allen dreien Unrecht tun. Drittens: Belegen. Bewahren Sie Tankbelege, Tickets, Maut- und Parkquittungen sowie die Aufzeichnung selbst auf, und zwar so, dass ein Dritter die Fahrt nachvollziehen kann. Der Beitrag zu den <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen</a> erklärt für die Arbeitnehmer-Welt, welche Unterlagen das Finanzamt bei hohen Beträgen nachfragt; für Selbstständige gilt derselbe Grundsatz in schärferer Form, weil die Fahrtkosten Teil der Gewinnermittlung sind und der Gewinn die Steuer direkt bestimmt.</p>
+<p>Ein praktischer Unterschied zur Arbeitnehmer-Regel verdient besondere Betonung: Bei Angestellten berechnet ELSTER die Pauschale automatisch aus Entfernung und Tagen, sobald die Werte eingetragen sind — die Rechnung steht, sobald die Eingaben stimmen. Bei Selbstständigen gibt es keinen solchen Automatismus. Niemand rechnet die Betriebsausgaben aus zwei Eingaben aus; Sie selbst — oder Ihre Steuerberatung — müssen die Fahrten erfassen, die beruflichen Anteile bestimmen und die Beträge in die Gewinnermittlung übernehmen. Das ist mehr Arbeit, aber es ist auch genauer: Wer nur wenige, aber lange berufliche Fahrten hat, wird mit einer sauberen Aufzeichnung besser gestellt als mit jeder Pauschale; wer fast nur kurze, regelmässige Fahrten hat, merkt erst an der Aufzeichnung, wie viel sich über das Jahr summiert. Und ein Warnhinweis, der in beiden Welten gilt: Schätzen Sie nicht. Eine geschätzte Jahressumme ohne Aufzeichnung ist bei einer Prüfung das Erste, was fällt — bei Angestellten wie bei Selbstständigen. Die Entfernung richtig zu messen — einfache Strecke, kürzeste Verbindung, volle Kilometer — erklärt der Beitrag zur <a href="pendlerpauschale-entfernung-messen-2026.html">Entfernungsmessung</a>; die Messung selbst ist für beide Welten dieselbe, nur die Verwendung des Ergebnisses unterscheidet sich.</p>
+<h2 id="gemischt">Gemischte Fahrten: privat und beruflich im selben Auto</h2>
+<p>Die meisten Selbstständigen fahren ein Auto — oder ein Fahrrad, oder öffentliche Verkehrsmittel — sowohl beruflich als auch privat. Die gemischte Nutzung ist der Normalfall, nicht die Ausnahme, und sie ist der Punkt, an dem die meisten Fehler passieren. Die Grundregel in allgemeinen Worten: Nur der berufliche Anteil der Fahrtkosten ist eine Betriebsausgabe; der private Anteil ist es nicht. Wie der Anteil bestimmt wird, hängt von den Nachweisen ab: Wer ein Fahrtenbuch führt, kann den beruflichen Anteil aus den gefahrenen Kilometern ableiten; wer keines führt, muss den Anteil auf andere Weise belegen können — und das ist in der Praxis deutlich schwieriger. Fahren Sie an einem Tag zuerst zum Kunden und danach privat weiter, ist nur der berufliche Teil beruflich; fahren Sie an einem Tag nur privat, ist gar nichts davon beruflich, auch wenn das Auto „das Geschäftsauto" ist. Die Bezeichnung des Fahrzeugs entscheidet nichts — entscheidend sind die Fahrten. Wer mit Bus und Bahn fährt, hat es in einer Hinsicht leichter: Tickets und Abonnements sind Belege, und die Zuordnung zu beruflichen Fahrten lässt sich aus Terminen und Aufzeichnungen ableiten. Der Beitrag zu <a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV und Monatsticket</a> erklärt für die Arbeitnehmer-Welt, wann die tatsächlichen Ticketkosten günstiger sind als die Pauschale; für Selbstständige ist die Lehre dieselbe in allgemeiner Form: Vergleichen Sie die belegten Kosten mit jeder pauschalen Überlegung, und nehmen Sie die belegte Rechnung, wenn sie höher und nachweisbar ist. Und wer als Mitfahrer unterwegs ist — der Beitrag zur <a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft</a> behandelt den Fall für Angestellte —, sollte auch als Selbstständiger festhalten, wer gefahren ist, wohin, und was die Fahrt gekostet hat: Eine Mitfahrt ohne Beleg ist steuerlich kaum mehr als eine Behauptung.</p>
+<p>Zwei Grenzfälle aus der Arbeitnehmer-Welt zeigen, wie fein die Trennung sein kann — und warum sie auch für Selbstständige lohnt. Erstens: Krankheitstage. Bei Angestellten zählt ein Krankheitstag, an dem nicht gefahren wurde, weder als Pendeltag noch als Homeoffice-Tag; die Tagesarten sortiert der Beitrag zu <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub und Homeoffice</a>. Bei Selbstständigen gilt derselbe Grundsatz in allgemeiner Form: Wer krank zu Hause bleibt, fährt nicht beruflich — und eine Fahrt, die nicht stattgefunden hat, kann keine Betriebsausgabe sein. Zweitens: Wechselnde Einsatzorte. Bei Angestellten zählen nur die Wege zur ersten Tätigkeitsstätte für die Pauschale, während Wege zu anderen Einsatzorten getrennt erfasst werden, wie der Beitrag zu den <a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">wechselnden Einsatzorten</a> erklärt. Bei Selbstständigen ist die Unterscheidung zwischen einem festen Ort und wechselnden Kundenorten oft der Kern der Sache: Fahrten zu wechselnden Kunden sind typischerweise berufliche Fahrten, deren Aufzeichnung sich lohnt, während ein fester, täglich aufgesuchter Ort gesondert zu betrachten ist. Auch hier gilt: Dieser Beitrag nennt keine Pauschalregel für den festen Ort Selbstständiger — die Verhältnisse sind zu unterschiedlich, und eine erfundene Regel wäre schlimmer als keine. Fragen Sie Ihre Steuerberatung, wie Ihr fester Ort einzuordnen ist, bevor Sie eine ganze Jahressumme darauf aufbauen.</p>
+<h2 id="homeoffice">Homeoffice und Arbeitszimmer: nicht übertragen</h2>
+<p>Die Homeoffice-Pauschale von 6&nbsp;€ pro Tag ist eine Arbeitnehmer-Regel, und sie darf nicht unbesehen auf Selbstständige übertragen werden. Bei Angestellten gilt: Ein Tag ist entweder ein Pendeltag oder ein Homeoffice-Tag, und die Homeoffice-Pauschale zählt separat und wird nicht mit dem 4.500-€-Deckel der Pendlerpauschale zusammen gedeckelt — so steht es in den Beiträgen zu <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice und Pendlerpauschale</a> und zu den <a href="pendlerpauschale-rechenbeispiele-2026.html">Rechenbeispielen</a>. Bei Selbstständigen, die von zu Hause arbeiten, stellt sich eine andere Frage: die nach dem Arbeitszimmer und den Kosten des häuslichen Arbeitsplatzes. Ob und in welcher Höhe diese Kosten als Betriebsausgaben angesetzt werden können, richtet sich nach den dafür geltenden Regeln und nach den tatsächlichen Verhältnissen — etwa danach, ob ein abgetrennter Raum ausschliesslich beruflich genutzt wird und ob ein anderer Arbeitsplatz zur Verfügung steht. Dieser Beitrag nennt dafür keine Beträge und keine Pauschale, weil diese Website dafür keine veröffentlichten 2026er-Regeln hat und weil die Einordnung im Einzelfall von der Steuerberatung vorgenommen werden sollte. Was sich übertragen lässt, ist nur die Tagesdisziplin: Führen Sie auch für Tage, an denen Sie von zu Hause arbeiten, eine klare Aufzeichnung — welche Fahrten an diesem Tag stattgefunden haben und welche nicht —, damit berufliche Fahrten und Homeoffice-Tage nicht vermischt werden. Wer an einem Homeoffice-Tag doch zum Kunden fährt, hat an diesem Tag eine berufliche Fahrt; wer den ganzen Tag zu Hause bleibt, hat keine. Die Aufzeichnung macht den Unterschied sichtbar, die Pauschale aus der Arbeitnehmer-Welt macht ihn nicht.</p>
+<h2 id="dienstwagen">Dienstwagen und Fahrtenbuch: nur für Angestellte?</h2>
+<p>Der <a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen-Beitrag</a> dieser Website behandelt einen reinen Arbeitnehmer-Fall: Wer einen Dienstwagen auch privat nutzen darf, versteuert einen geldwerten Vorteil nach der 1%-Regel plus 0,03% je Entfernungskilometer, und die Pendlerpauschale mindert den Vorteil aus den Arbeitswegen. Für Selbstständige gibt es keinen Dienstwagen in diesem Sinn — das Fahrzeug gehört ihnen selbst oder ihrem Betrieb, und die private Nutzung wird nicht über eine 1%-Regel auf der Lohnabrechnung abgerechnet. Was Selbstständige vom Dienstwagen-Beitrag lernen können, ist die Systematik, nicht die Sätze: Auch bei ihnen muss die private Nutzung vom beruflichen Anteil getrennt werden, und auch bei ihnen ist die Aufzeichnung der Weg, diese Trennung zu belegen. Das Fahrtenbuch spielt dabei in beiden Welten eine Rolle, aber eine unterschiedliche: Bei Angestellten mit Dienstwagen kann ein Fahrtenbuch die 1%-Regel ersetzen und den tatsächlichen privaten Anteil nachweisen; bei Selbstständigen kann ein Fahrtenbuch den beruflichen Anteil der Fahrzeugkosten belegen. Der Vergleichsartikel <a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a> erklärt die Abwägung für die Arbeitnehmer-Welt — Kosten, Disziplin, Nachweispflicht — und die Abwägung gilt für Selbstständige in allgemeiner Form genauso: Ein lückenloses, zeitnah geführtes Fahrtenbuch ist Arbeit, aber es ist der stärkste Nachweis, den Sie haben. Wer privat wenig fährt und ein teures Fahrzeug hat, profitiert von der genauen Trennung am meisten; wer fast nur beruflich fährt, hat mit dem Fahrtenbuch den geringsten Aufwand, weil fast jede Fahrt beruflich ist. In beiden Fällen gilt: Nachträgliche Änderungen, Schätzungen oder Lücken schwächen den Nachweis — führen Sie das Buch zeitnah, oder führen Sie es gar nicht und belegen Sie die Fahrten auf andere, nachvollziehbare Weise.</p>
+<h2 id="fehler">Die 5 teuersten Fehler an der Grenze</h2>
+<p>Die Fehler an der Grenze zwischen den beiden Welten sind immer dieselben — und jedes Beispiel in diesem Beitrag lässt sich als Gegenbeispiel zu einem von ihnen lesen. <strong>Erstens: die Pendlerpauschale in die Anlage N eintragen, obwohl keine Anstellung vorliegt.</strong> Wer selbstständig ist und die Arbeitnehmer-Formel in die Anlage N schreibt, trägt sie an der falschen Stelle ein; das Finanzamt erkennt die Eintragung nicht als Betriebsausgabe an, und die Fahrtkosten fehlen an der richtigen Stelle. <strong>Zweitens: die 1.230-€-Grenze auf Selbstständige anwenden.</strong> Wer denkt, Fahrtkosten wirkten erst über 1.230&nbsp;€, lässt womöglich kleinere, aber belegte Beträge liegen — oder rechnet mit einer Schwelle, die in seiner Steuerwelt nicht existiert. <strong>Drittens: den 4.500-€-Deckel übertragen.</strong> Wer den Deckel der Arbeitnehmer-Regel auf Betriebsausgaben anwendet, kappt Beträge, die nach den Betriebsausgaben-Regeln womöglich voll anzusetzen wären — oder umgekehrt: Wer den Deckel vergisst, wo er für eine Anstellung gilt, setzt zu viel an. Trennen Sie die Welten, bevor Sie eine Grenze anwenden. <strong>Viertens: Fahrten schätzen statt aufzeichnen.</strong> Eine geschätzte Jahressumme ohne Datum, Ziel und Anlass ist bei einer Prüfung kaum zu verteidigen — bei Angestellten wie bei Selbstständigen, aber bei Selbstständigen mit direkter Wirkung auf den Gewinn. <strong>Fünftens: private und berufliche Fahrten vermischen.</strong> Wer jede Fahrt als beruflich zählt, weil das Auto „geschäftlich" ist, übertreibt systematisch; wer jede Fahrt als privat zählt, weil die Trennung mühsam ist, verschenkt Geld. Die Trennung ist die Arbeit, die sich lohnt — und sie beginnt mit der ersten Aufzeichnung, nicht mit der Steuererklärung. Ein sechster Fehler kommt hinzu, der an der Grenze am teuersten ist: die Homeoffice-Pauschale von 6&nbsp;€ pro Tag unbesehen als Selbstständiger ansetzen. Die Pauschale gehört zur Arbeitnehmer-Welt; für den häuslichen Arbeitsplatz Selbstständiger gelten andere Regeln, und wer die 6&nbsp;€ ohne Prüfung übernimmt, baut seine Erklärung auf einer Regel auf, die für ihn nicht gemacht wurde. Die vollständige Fehlerliste für die Arbeitnehmer-Welt steht im Beitrag zu den <a href="pendlerpauschale-5-haeufige-fehler-2026.html">5 häufigsten Fehlern</a>; die Logik dahinter — Entfernung, Tage, Deckel, Trennung — gilt in beiden Welten, nur die Eintragungsstelle unterscheidet sich.</p>
+<h2 id="checkliste">Checkliste für Selbstständige</h2>
+<p>Sechs Fragen vor der Abgabe — keine weiteren Unterlagen nötig, ausser der Fahrtaufzeichnung und den Belegen. Erstens: Haben Sie für jede berufliche Fahrt Datum, Ziel, Anlass und Kilometer notiert, zeitnah und lückenlos? Wenn nein, ist die Aufzeichnung die erste Aufgabe, nicht die Erklärung. Zweitens: Ist jede Fahrt eindeutig als beruflich oder privat gekennzeichnet, und sind gemischte Fahrten aufgeteilt? Wenn nein, ist die Trennung nachzuholen, bevor Beträge eingetragen werden. Drittens: Haben Sie die Pendlerpauschale nirgendwo in die Anlage N eingetragen, wo sie als Arbeitnehmer-Regel nicht hingehört — und stehen die Fahrtkosten stattdessen in der Gewinnermittlung, als Betriebsausgaben? Viertens: Haben Sie die 1.230-€-Grenze und den 4.500-€-Deckel nur dort angewendet, wo sie gelten — nämlich in der Arbeitnehmer-Welt, für eine Anstellung —, und nicht auf Ihre Betriebsausgaben übertragen? Fünftens: Sind Homeoffice-Tage und Fahrtage sauber getrennt, und haben Sie die 6-€-Homeoffice-Pauschale nicht unbesehen als Selbstständiger angesetzt? Sechstens: Stimmt Ihre Aufzeichnung mit den Belegen überein — Tickets, Tankquittungen, Termine —, und haben Sie bei Zweifeln Ihre Steuerberatung gefragt, bevor Sie die Erklärung abgegeben haben? Rechnen Sie anschliessend Ihre eigene Fahrtkosten-Summe aus der Aufzeichnung nach und vergleichen Sie sie mit dem, was in der Erklärung steht: Stimmen beide überein, steht die Rechnung; weichen sie ab, liegt der Fehler fast immer in der Aufzeichnung, selten im Satz. Bewahren Sie Aufzeichnung und Belege auf: Bei hohen Beträgen fragt das Finanzamt gelegentlich nach, wie der Beitrag zu den <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen</a> erklärt. Für diesen Beitrag gelten ausschliesslich die 2026er-Regeln dieser Website; ein anderer Satz wird hier nicht genannt, und für 2027 wird keine Zahl versprochen. Allgemeine Fragen, die über diesen Beitrag hinausgehen, beantworten die <a href="haeufige-fragen.html">häufigen Fragen</a> und die Übersicht <a href="so-funktionierts.html">So funktioniert die Pendlerpauschale 2026</a> — für die Arbeitnehmer-Regel. Für Ihre selbstständige Erklärung ist der nächste Schritt kein weiterer Artikel, sondern Ihre Aufzeichnung und, im Zweifel, Ihre Steuerberatung.</p>
+<h2 id="faq">Häufige Fragen</h2>
+<details>
+<summary>Können Selbstständige die Pendlerpauschale geltend machen?</summary>
+<p>Nein, nicht als Pendlerpauschale in der Anlage N: Die Entfernungspauschale ist eine Werbungskostenpauschale für Arbeitnehmerinnen und Arbeitnehmer für den Weg zur ersten Tätigkeitsstätte. Selbstständige setzen berufliche Fahrtkosten grundsätzlich als Betriebsausgaben in ihrer eigenen Gewinnermittlung an, nach den dafür geltenden Regeln. Die Arbeitnehmer-Regel erklärt die Anleitung zur <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung mit Anlage N</a>.</p>
+</details>
+<details>
+<summary>Was ist der Unterschied zwischen Werbungskosten und Betriebsausgaben bei Fahrtkosten?</summary>
+<p>Werbungskosten gehören zu den Einkünften aus nichtselbstständiger Arbeit und werden in der Anlage N erklärt; die Pendlerpauschale von 0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer ist eine solche Werbungskostenpauschale. Betriebsausgaben gehören zu den Gewinneinkünften Selbstständiger: Berufliche Fahrten werden dort nach den Regeln für Betriebsausgaben erfasst, mit eigenen Nachweisen und eigener Aufteilung zwischen beruflichen und privaten Fahrten.</p>
+</details>
+<details>
+<summary>Gilt die 1.230-€-Grenze auch für Selbstständige?</summary>
+<p>Nein, nicht in dieser Form: Der Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€ ist eine Regel für Arbeitnehmerinnen und Arbeitnehmer. Bei Selbstständigen gibt es keinen entsprechenden automatischen Sockelbetrag für Fahrtkosten in der Anlage N, weil die Fahrtkosten dort gar nicht als Werbungskosten erklärt werden. Die Schwellenrechnung steht im Beitrag zur <a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze</a>.</p>
+</details>
+<details>
+<summary>Gilt der 4.500-€-Deckel für Selbstständige?</summary>
+<p>Der 4.500-€-Deckel, wie er auf dieser Website veröffentlicht ist, gilt für die Pendlerpauschale von Personen ohne eigenes Kraftfahrzeug — also für die Arbeitnehmer-Regel. Er darf nicht ohne Weiteres auf Betriebsausgaben Selbstständiger übertragen werden. Ob und in welcher Höhe Fahrtkosten als Betriebsausgaben angesetzt werden können, richtet sich nach den Betriebsausgaben-Regeln und den Nachweisen im Einzelfall; im Zweifel fragen Sie Ihre Steuerberatung.</p>
+</details>
+<details>
+<summary>Was muss ich als Selbstständiger über meine Fahrten aufzeichnen?</summary>
+<p>Führen Sie Datum, Ziel, Anlass und gefahrene Kilometer jeder beruflichen Fahrt so, dass berufliche und private Fahrten klar getrennt sind, und bewahren Sie Belege auf. Ohne diese Trennung lässt sich im Zweifel nicht belegen, welcher Anteil der Fahrtkosten beruflich war. Die Tageszählung erklärt der Beitrag <a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a>; die Belege der Beitrag zu <a href="pendlerpauschale-fristen-belege-2026.html">Fristen und Belegen</a>.</p>
+</details>
+<details>
+<summary>Gilt die Homeoffice-Pauschale von 6 € auch für Selbstständige?</summary>
+<p>Nein, nicht unbesehen: Die Homeoffice-Pauschale von 6&nbsp;€ pro Tag ist eine Arbeitnehmer-Regel aus den Beiträgen zu <a href="homeoffice-pendlerpauschale-2026.html">Homeoffice und Pendlerpauschale</a>. Für den häuslichen Arbeitsplatz Selbstständiger gelten andere Regeln; ob und in welcher Höhe Kosten angesetzt werden können, hängt von den tatsächlichen Verhältnissen ab und sollte mit der Steuerberatung geklärt werden.</p>
+</details>
+<div class="card cta">
+<h2>Berechnen Sie die Arbeitnehmer-Regel als Referenz</h2>
+<p>Geben Sie Entfernung, Arbeitstage und Homeoffice-Tage ein — der Rechner wendet die 0,38-€-Regel 2026 an und prüft die 1.230-€-Grenze. Für Selbstständige ist das Ergebnis eine Referenz, kein Eintragungsbetrag.</p>
+<a class="btn" href="index.html">Zum Rechner →</a>
+</div>
+    </div>
+  </div>
+</main>
+
+
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="34" height="34">PendlerRechner</div>
+        <p>Der unabhängige Pendlerpauschale-Rechner für 2026: Entfernungspauschale berechnen, Neuregelung verstehen, Steuerersparnis schätzen.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Ratgeber</h4>
+        <ul>
+          <li><a href="index.html">Pendlerpauschale-Rechner</a></li>
+          <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+          <li><a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a></li>
+          <li><a href="pendlerpauschale-5-haeufige-fehler-2026.html">Pendlerpauschale: 5 häufige Fehler 2026</a></li>
+          <li><a href="pendlerpauschale-fahrrad-ebike-2026.html">Pendlerpauschale: Fahrrad und E-Bike 2026</a></li>
+          <li><a href="pendlerpauschale-rechenbeispiele-2026.html">Pendlerpauschale: Rechenbeispiele 2026</a></li>
+          <li><a href="pendlerpauschale-selbstaendige-fahrtkosten-2026.html">Pendlerpauschale: Selbstständige 2026</a></li>
+          <li><a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze 2026</a></li>
+          <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+          <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+          <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+          <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+          <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug: Wohnortwechsel 2026</a></li>
+          <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+          <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+          <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+          <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+          <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+          <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+          <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">Zwei Jobs: Zwei Arbeitgeber 2026</a></li>
+          <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+          <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+          <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+          <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+          <li><a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung: Anlage N</a></li>
+          <li><a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a></li>
+          <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+          <li><a href="haeufige-fragen.html">Häufige Fragen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="jahr">2026</span> PendlerRechner. Alle Rechte vorbehalten.</span>
+      <span>Unverbindliche Schätzung – keine Steuerberatung.</span>
+    </div>
+  </div>
+</footer>
+<div class="disclaimer-strip">Alle Berechnungen sind unverbindlich und ohne Gewähr – keine Steuerberatung.</div>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <div class="container">
+    <p>Wir verwenden nur technisch notwendige Speicherung (z.&nbsp;B. Ihre Cookie-Auswahl). Es findet kein Tracking statt. Details in der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.</p>
+    <div class="btn-row" style="margin-top:0">
+      <button class="btn" id="cookie-accept">Alle akzeptieren</button>
+      <button class="btn btn-ghost" id="cookie-necessary">Nur notwendige</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
