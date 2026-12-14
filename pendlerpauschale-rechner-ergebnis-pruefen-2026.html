@@ -1,0 +1,329 @@
+<!--
+DRAFT — NOT PUBLISHED. Do not treat as live.
+  Target repo: mirzacreative/pendlerpauschale-rechner
+  Target filename: pendlerpauschale-rechner-ergebnis-pruefen-2026.html
+  Target URL: https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-rechner-ergebnis-pruefen-2026.html
+  Post-upload steps (for the publisher): upload this file, add the URL to sitemap.xml (lastmod 2026-12-14), link it from index.html (homepage), request indexing (Search Console signed in as aivideos146@gmail.com in that run's browser session).
+  NOTE: cloned from the site's Dec 12 draft pendlerpauschale-minijob-2026.html (same template/nav/footer). Topic: how to check your Pendlerpauschale calculator result step by step. ONLY site-published 2026 rules: 0,38 EUR/km from the first kilometre, simple (one-way) distance, only days actually travelled, Arbeitnehmer-Pauschbetrag 1.230 EUR context (only the excess of total Werbungskosten counts additionally), 4.500 EUR cap without one's own car (higher public-transport costs may exceptionally be claimed). No invented rates/deadlines, no 2027 figure. Tax-adviser disclaimer throughout. Worked examples recomputed in Python (Decimal, half-up): 18 km x 210 d = 1.436,40 (6,84/day); doubled-distance error 36 km x 210 d = 2.872,80; 18 km x 230 d = 1.573,20 (diff vs 210 d: 136,80); 12 km x 180 d = 820,80 (below 1.230; +500 hypothetical other Werbungskosten = 1.320,80, excess 90,80); threshold 1.230/0,38 = 3.236,84 km-days, 20 km: 161 d = 1.223,60 vs 162 d = 1.231,20; 25 km x 230 d = 2.185,00; 60 km x 230 d = 5.244,00 capped at 4.500,00 (diff 744,00). Links: rechenbeispiele, anlage-n, 1230-grenze, entfernung-messen, arbeitstage posts + homepage calculator.
+  Keyword basis: gap hypothesis (distinct checking angle; no measured Search Console numbers supplied for this keyword).
+-->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendlerpauschale-Rechner prüfen 2026: Schritt für Schritt</title>
+<meta name="description" content="Pendlerpauschale-Rechner-Ergebnis prüfen 2026: Entfernung, Arbeitstage, 0,38 € pro Kilometer, 1.230-€-Pauschbetrag und 4.500-€-Deckel Schritt für Schritt.">
+<meta name="keywords" content="pendlerpauschale rechner ergebnis prüfen 2026, pendlerpauschale berechnen kontrolle, entfernungspauschale 0,38 euro prüfen, arbeitstage pendlerpauschale zählen, 1230 euro grenze werbungskosten">
+<link rel="canonical" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-rechner-ergebnis-pruefen-2026.html">
+<link rel="alternate" hreflang="de" href="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-rechner-ergebnis-pruefen-2026.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e1a3a">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PendlerRechner">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Pendlerpauschale-Rechner prüfen 2026: Schritt für Schritt">
+<meta property="og:description" content="Pendlerpauschale-Ergebnis prüfen 2026: Entfernung, gefahrene Tage, 0,38 €, 1.230-€-Grenze und 4.500-€-Deckel — Schritt für Schritt mit Rechenbeispielen.">
+<meta property="og:url" content="https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-rechner-ergebnis-pruefen-2026.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pendlerpauschale-Rechner prüfen 2026: Schritt für Schritt">
+<meta name="twitter:description" content="Pendlerpauschale-Rechner prüfen 2026: einfache Entfernung, tatsächlich gefahrene Tage, 0,38 € pro Kilometer, 1.230-€-Grenze und 4.500-€-Deckel im Check.">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/#website",
+      "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/",
+      "name": "PendlerRechner",
+      "inLanguage": "de"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-rechner-ergebnis-pruefen-2026.html#article",
+      "headline": "Pendlerpauschale-Rechner prüfen 2026: Schritt für Schritt",
+      "description": "Pendlerpauschale-Rechner-Ergebnis prüfen 2026: Entfernung, Arbeitstage, 0,38 € pro Kilometer, 1.230-€-Pauschbetrag und 4.500-€-Deckel Schritt für Schritt.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "author": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PendlerRechner",
+        "url": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+      },
+      "mainEntityOfPage": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-rechner-ergebnis-pruefen-2026.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rechner-Ergebnis prüfen 2026",
+          "item": "https://mirzacreative.github.io/pendlerpauschale-rechner/pendlerpauschale-rechner-ergebnis-pruefen-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie prüfe ich mein Pendlerpauschale-Rechner-Ergebnis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In fünf Schritten: einfache Entfernung (nur eine Richtung) prüfen, tatsächlich gefahrene Tage zählen, Entfernung × 0,38 € × Tage nachrechnen, die Summe aller Werbungskosten mit dem Arbeitnehmer-Pauschbetrag von 1.230 € vergleichen und — ohne eigenes Kraftfahrzeug — den 4.500-€-Deckel prüfen. Beispiel: 18 km × 0,38 € × 210 Tage = 1.436,40 €."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zählt die Hin- und Rückfahrt bei der Pendlerpauschale doppelt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Gerechnet wird mit der einfachen Entfernung, also nur einer Richtung, dafür mit 0,38 € pro Kilometer ab dem ersten Kilometer. Wer Hin- und Rückfahrt eingibt, verdoppelt das Ergebnis: Aus 18 km und 210 Tagen werden dann fälschlich 2.872,80 € statt 1.436,40 €."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Tage zählen für die Pendlerpauschale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nur die Tage, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind. Urlaub, Krankheit, Feiertage und Homeoffice-Tage ohne Fahrt werden abgezogen. Die Tageszahl ist eine Zählung der gefahrenen Tage, keine Zahl aus dem Arbeitsvertrag."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bedeutet die 1.230-€-Grenze für mein Ergebnis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der Arbeitnehmer-Pauschbetrag von 1.230 € wird ohnehin berücksichtigt. Zusätzlich wirkt die Pendlerpauschale nur, soweit die Summe aller Werbungskosten über 1.230 € liegt. Beispiel: 12 km × 180 Tage = 820,80 € liegen allein unter der Grenze; erst mit weiteren Werbungskosten kann ein Teil darüber hinaus zählen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wann gilt der 4.500-€-Deckel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wer kein eigenes Kraftfahrzeug nutzt, kann die Pauschale nur bis zu 4.500 € im Jahr ansetzen; höhere tatsächliche Kosten für öffentliche Verkehrsmittel dürfen ausnahmsweise angesetzt werden. Beispiel: 60 km × 230 Tage = 5.244,00 €, angesetzt werden ohne eigenes Auto höchstens 4.500,00 €."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wo trage ich die geprüften Werte ein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Anlage N der Steuererklärung, mit Entfernung, Tageszahl und Verkehrsmittel je Tätigkeitsstätte. Die eingetragenen Werte sollten mit den geprüften Rechner-Eingaben übereinstimmen. Dieser Beitrag ist keine Steuerberatung; im Zweifel hilft Ihre Steuerberatung."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="38" height="38">PendlerRechner</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Rechner</a></li>
+        <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+        <li><a href="pendlerpauschale-2027.html">Pauschale 2027</a></li>
+        <li><a href="pendlerpauschale-5-haeufige-fehler-2026.html">5 Fehler 2026</a></li>
+        <li><a href="pendlerpauschale-fahrrad-ebike-2026.html">Fahrrad &amp; E-Bike 2026</a></li>
+        <li><a href="pendlerpauschale-rechenbeispiele-2026.html">Rechenbeispiele 2026</a></li>
+        <li><a href="pendlerpauschale-selbstaendige-fahrtkosten-2026.html">Selbstständige 2026</a></li>
+        <li><a href="pendlerpauschale-kurzarbeit-2026.html">Kurzarbeit 2026</a></li>
+        <li><a href="pendlerpauschale-minijob-2026.html">Minijob 2026</a></li>
+        <li><a href="pendlerpauschale-rechner-ergebnis-pruefen-2026.html" class="active">Ergebnis prüfen 2026</a></li>
+        <li><a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze 2026</a></li>
+        <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+        <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+        <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+        <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+        <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug 2026</a></li>
+        <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+        <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+        <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+        <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+        <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+        <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+        <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">Zwei Jobs 2026</a></li>
+        <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+        <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+        <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+        <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+        <li><a href="arbeitstage-berechnen.html">Arbeitstage</a></li>
+        <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+        <li><a href="haeufige-fragen.html">Häufige Fragen</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero hero-compact">
+<div class="container">
+<span class="badge">PENDLERPAUSCHALE · ERGEBNIS PRÜFEN · 2026</span>
+<h1>Pendlerpauschale-Rechner-Ergebnis prüfen 2026</h1>
+<p class="lead">Ein Rechner-Ergebnis ist nur so gut wie seine Eingaben — und bei der <strong>Pendlerpauschale</strong> sind es immer dieselben drei Eingaben, an denen es hängt: die <strong>einfache Entfernung</strong> (nur eine Richtung), die <strong>tatsächlich gefahrenen Tage</strong> und der Satz von <strong>0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer</strong> im Jahr 2026. Dieser Beitrag zeigt Schritt für Schritt, wie Sie Ihr Ergebnis prüfen: Entfernung kontrollieren, Tage zählen, <strong>Entfernung × 0,38&nbsp;€ × Tage</strong> nachrechnen, die Summe aller Werbungskosten mit dem <strong>Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€</strong> vergleichen und — ohne eigenes Kraftfahrzeug — den <strong>4.500&nbsp;€</strong>-Deckel prüfen. Das durchgehende Beispiel: <strong>18 Kilometer × 0,38&nbsp;€ × 210 Tage = 1.436,40&nbsp;€</strong>. Wer stattdessen Hin- und Rückfahrt eingibt, erhält 2.872,80&nbsp;€ — genau das Doppelte und genau falsch. Alle Beispiele sind mit den 2026er-Regeln dieser Website nachgerechnet; für 2027 wird hier keine Zahl genannt. Dieser Beitrag ist keine Steuerberatung: Er prüft die Rechnung, nicht Ihre steuerliche Situation — die klären Sie im Zweifel mit Ihrer Steuerberatung.</p>
+</div>
+</section>
+<main class="container" id="inhalt">
+<div class="section">
+<div class="breadcrumbs"><a href="index.html">Start</a> › Rechner-Ergebnis prüfen 2026</div>
+<div class="card article">
+<div class="toc">
+<strong>Inhalt</strong>
+<ul>
+<li><a href="#antwort">Die Antwort in Kürze: der 5-Schritte-Check</a></li>
+<li><a href="#schritt1">Schritt 1: Einfache Entfernung prüfen</a></li>
+<li><a href="#schritt2">Schritt 2: Tatsächlich gefahrene Tage zählen</a></li>
+<li><a href="#schritt3">Schritt 3: Die Formel nachrechnen</a></li>
+<li><a href="#schritt4">Schritt 4: Die 1.230-€-Grenze einordnen</a></li>
+<li><a href="#schritt5">Schritt 5: Den 4.500-€-Deckel prüfen</a></li>
+<li><a href="#abweichungen">Abweichungen: die häufigsten Ursachen</a></li>
+<li><a href="#anlage-n">Abgleich mit der Anlage N</a></li>
+<li><a href="#checkliste">Checkliste zum Abhaken</a></li>
+<li><a href="#faq">Häufige Fragen</a></li>
+</ul>
+</div>
+<h2 id="antwort">Die Antwort in Kürze: der 5-Schritte-Check</h2>
+<p>Prüfen Sie Ihr Rechner-Ergebnis in dieser Reihenfolge, weil jeder Schritt auf dem vorigen aufbaut. <strong>Erstens:</strong> Steht im Rechner die einfache Entfernung, also nur der Weg von zu Hause zur ersten Tätigkeitsstätte — nicht Hin- und Rückfahrt zusammen? <strong>Zweitens:</strong> Ist die Tageszahl eine Zählung der Tage, an denen Sie tatsächlich gefahren sind, nach Abzug von Urlaub, Krankheit, Feiertagen und Homeoffice-Tagen ohne Fahrt? <strong>Drittens:</strong> Stimmt die Multiplikation Entfernung × 0,38&nbsp;€ × Tage, wenn Sie sie von Hand nachrechnen? <strong>Viertens:</strong> Haben Sie das Ergebnis richtig eingeordnet — der Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€ wird ohnehin berücksichtigt, zusätzlich wirkt nur, was die Summe aller Werbungskosten darüber hinausgeht? <strong>Fünftens:</strong> Falls Sie kein eigenes Kraftfahrzeug nutzen: Liegt das Ergebnis über dem Deckel von 4.500&nbsp;€, und wenn ja, wurde es auf 4.500&nbsp;€ begrenzt? Das Beispiel dieses Beitrags läuft durch alle fünf Schritte: 18 Kilometer einfache Entfernung, 210 gefahrene Tage, 18 × 0,38&nbsp;€ × 210 = <strong>1.436,40&nbsp;€</strong> Pendlerpauschale. Pro gefahrenem Tag sind das 6,84&nbsp;€. Die Pauschale liegt über 1.230&nbsp;€, also wirkt sie — zusammen mit etwaigen weiteren Werbungskosten — über den Pauschbetrag hinaus. Und sie liegt weit unter 4.500&nbsp;€, der Deckel spielt hier keine Rolle. Wenn Ihr eigenes Ergebnis an einem der fünf Schritte anders aussieht als erwartet, ist fast immer eine der drei Eingaben die Ursache, nicht die Formel. Die <a href="pendlerpauschale-rechenbeispiele-2026.html">Rechenbeispiele 2026</a> zeigen weitere durchgerechnete Fälle zum Vergleichen; der <a href="index.html">Pendlerpauschale-Rechner</a> auf der Startseite rechnet mit Ihren Werten.</p>
+<p>Warum überhaupt prüfen, wenn der Rechner doch rechnet? Weil der Rechner nur die Formel kennt, nicht Ihren Arbeitsweg. Er weiss nicht, ob die eingegebenen 36 Kilometer die einfache Strecke oder Hin- und Rückfahrt sind; er weiss nicht, ob die 230 Tage gefahrene Tage oder Vertragstage sind; und er weiss nicht, ob Sie mit dem eigenen Auto, in einer Fahrgemeinschaft oder mit Bus und Bahn fahren — was für den 4.500-€-Deckel den Unterschied macht. Die Multiplikation selbst ist der einfachste Teil und fast nie die Fehlerquelle. Die Prüfung ist deshalb keine Rechen-, sondern eine Eingabenprüfung: drei Zahlen, zwei Einordnungen. Wer sie einmal sauber gemacht hat, kann das Ergebnis mit ruhigem Gewissen in die <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Anlage N</a> übernehmen — und weiss bei einer Rückfrage genau, woher jede Zahl kommt. Dieser Beitrag bestimmt für niemanden, welche Entfernung oder Tageszahl die richtige ist; er zeigt, wie Sie Ihre eigenen Werte gegen die Regeln dieser Website halten. Im Zweifel entscheidet Ihre Steuerberatung, nicht ein Rechner und nicht dieser Beitrag.</p>
+<h2 id="schritt1">Schritt 1: Einfache Entfernung prüfen</h2>
+<p>Die Pendlerpauschale — amtlich Entfernungspauschale — rechnet mit der <strong>einfachen Entfernung</strong>: dem Weg von der Wohnung zur ersten Tätigkeitsstätte, nur eine Richtung. Der Satz von 0,38&nbsp;€ pro Kilometer ab dem ersten Kilometer ist darauf ausgelegt; die Rückfahrt ist in dieser Pauschale bereits mitgedacht und wird nicht extra eingegeben. Der häufigste Eingabefehler ist deshalb die verdoppelte Strecke: Wer 18 Kilometer Arbeitsweg hat und 36 Kilometer in den Rechner tippt, erhält bei 210 Tagen 2.872,80&nbsp;€ statt der richtigen 1.436,40&nbsp;€ — exakt das Doppelte, und auf den ersten Blick ein erfreuliches, auf den zweiten ein falsches Ergebnis. Die Prüfung ist einfach: Die Zahl im Rechner muss die Strecke für eine Richtung sein. Wie Sie diese Strecke sauber bestimmen — welche Route zählt und wie gerundet wird —, erklärt der Beitrag <a href="pendlerpauschale-entfernung-messen-2026.html">Entfernung messen 2026</a>. Für den Check hier genügt die Gegenfrage: Ist die eingegebene Zahl der Weg zur Arbeit oder der Weg zur Arbeit und zurück? Nur die erste Antwort ist richtig.</p>
+<p>Ein zweiter Entfernungsfehler ist leiser: die geschätzte statt der gemessenen Strecke. Weil jeder Kilometer bei 210 Tagen 79,80&nbsp;€ Pauschale wert ist — 0,38&nbsp;€ × 210 —, machen schon zwei Kilometer Schätzfehler 159,60&nbsp;€ Unterschied im Ergebnis aus. Das ist kein Rundungsbetrag mehr, sondern eine Zahl, die bei einer Prüfung auffallen kann. Wer sein Ergebnis kontrolliert, sollte die Entfernung deshalb einmal wirklich messen und dann dieselbe Zahl im Rechner und später in der Anlage N verwenden, statt an beiden Stellen zu schätzen. Umgekehrt gilt: Eine zu kurze Strecke verschenkt Pauschale. Der Check lohnt sich in beide Richtungen, und er kostet nur die eine Messung. Alles Weitere — Tage, Formel, Grenzen — baut auf dieser einen Zahl auf; ist sie falsch, ist das ganze Ergebnis falsch, egal wie sauber der Rest gerechnet ist.</p>
+<h2 id="schritt2">Schritt 2: Tatsächlich gefahrene Tage zählen</h2>
+<p>Die zweite Eingabe ist die Tageszahl, und hier gilt der Satz, der auf dieser Website immer wiederkehrt: <strong>Nur Tage, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind, zählen als Pendeltage.</strong> Urlaubstage zählen nicht, Krankheitstage zählen nicht, Feiertage zählen nicht, und Homeoffice-Tage ohne Fahrt zählen ebenfalls nicht. Die Tageszahl ist eine Zählung der gefahrenen Tage, keine Zahl aus dem Arbeitsvertrag und keine pauschale Annahme wie «230 Tage macht doch jeder». Im Beispiel sind es 210 gefahrene Tage; wer stattdessen mit 230 Tagen rechnet, erhält bei 18 Kilometern 1.573,20&nbsp;€ statt 1.436,40&nbsp;€ — 136,80&nbsp;€ zu viel, also genau 20 nicht gefahrene Tage zu je 6,84&nbsp;€. Wie Sie Ihre Arbeitstage systematisch zählen, zeigt die Seite <a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a>; wie Urlaub, Krankheit und Homeoffice-Tage im Einzelnen behandelt werden, steht im Beitrag <a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice-Tage 2026</a>. Für den Check genügt die Gegenprobe: Lässt sich Ihre Tageszahl als «alle Arbeitstage minus Urlaub minus Krankheit minus Feiertage minus Homeoffice ohne Fahrt» erklären? Wenn nicht, ist sie wahrscheinlich zu hoch.</p>
+<p>Die Tageszahl ist auch die Eingabe, die sich am leichtesten belegen lässt — und am leichtesten auffällt, wenn sie nicht stimmt. Ein Kalender, in dem die gefahrenen Tage markiert sind, ist die einfachste Grundlage: Er macht aus einer Schätzung eine Zählung und aus einer Zählung eine Zahl, die Sie gegenüber dem Finanzamt und gegenüber sich selbst vertreten können. Wer erst am Jahresende schätzt, schätzt fast immer zu hoch, weil Urlaub und Krankheit im Rückblick kleiner wirken, als sie waren. Die Prüfung Ihres Rechner-Ergebnisses beginnt deshalb nicht im Rechner, sondern im Kalender: Zählen Sie die Tage, an denen Sie wirklich gefahren sind, und vergleichen Sie diese Zahl mit der Eingabe. Stimmt sie überein, ist der zweite Schritt erledigt; weicht sie ab, korrigieren Sie die Eingabe, nicht das Ergebnis. Jeder Tag zählt bei 18 Kilometern 6,84&nbsp;€, bei 25 Kilometern 9,50&nbsp;€ — die Tageszahl ist kein Detail, sie ist ein Multiplikator.</p>
+<h2 id="schritt3">Schritt 3: Die Formel nachrechnen</h2>
+<p>Erst jetzt kommt die eigentliche Rechnung, und sie ist bewusst einfach: <strong>einfache Entfernung in Kilometern × 0,38&nbsp;€ × gefahrene Tage</strong>. Rechnen Sie sie einmal von Hand oder mit dem Taschenrechner nach und vergleichen Sie mit dem Rechner-Ergebnis. Beispiel eins, der durchgehende Fall dieses Beitrags: 18 × 0,38&nbsp;€ = 6,84&nbsp;€ pro Tag, × 210 Tage = <strong>1.436,40&nbsp;€</strong>. Beispiel zwei, ein längerer Weg: 25 Kilometer × 230 Tage = 25 × 0,38&nbsp;€ = 9,50&nbsp;€ pro Tag, × 230 = <strong>2.185,00&nbsp;€</strong>. Beispiel drei, ein kurzer Weg mit wenigen Tagen: 12 Kilometer × 180 Tage = 4,56&nbsp;€ pro Tag, × 180 = <strong>820,80&nbsp;€</strong>. Stimmt Ihre Handrechnung mit dem Rechner überein, ist die Formel in Ordnung — und das wird sie fast immer sein. Weicht sie ab, liegt es an einer der Eingaben: einer verdoppelten Entfernung, einer falschen Tageszahl oder einem alten Satz. Der Satz für 2026 beträgt auf dieser Website 0,38&nbsp;€ ab dem ersten Kilometer; ein Ergebnis, das mit einem anderen Satz gerechnet wurde, ist für 2026 nicht das richtige, egal wie sauber die Eingaben sind. Weitere durchgerechnete Fälle zum Abgleichen stehen in den <a href="pendlerpauschale-rechenbeispiele-2026.html">Rechenbeispielen 2026</a>.</p>
+<p>Ein nützlicher Zwischenschritt beim Nachrechnen ist der Tageswert: Entfernung × 0,38&nbsp;€. Er macht das Ergebnis anschaulich und Fehler sichtbar. Bei 18 Kilometern sind es 6,84&nbsp;€ pro gefahrenem Tag; ein Jahresergebnis von 1.436,40&nbsp;€ sind dann erkennbar 210 solcher Tage. Zeigt der Rechner dagegen einen Tageswert von 13,68&nbsp;€, ist die Entfernung verdoppelt worden — 36 statt 18 Kilometer —, ohne dass man die Jahreszahl überhaupt ansehen muss. Umgekehrt verrät ein Tageswert, der nicht zu Ihrer Strecke passt, sofort, dass im Rechner eine andere Entfernung steht als die, die Sie gemessen haben. Wer den Tageswert kennt, kann ausserdem jede Veränderung sofort einordnen: zehn Tage mehr oder weniger sind zehn Tageswerte, ein Kilometer mehr oder weniger sind 0,38&nbsp;€ mal Tageszahl. Die Formel ist klein; gerade deshalb lässt sie sich vollständig prüfen, statt ihr zu vertrauen.</p>
+<h2 id="schritt4">Schritt 4: Die 1.230-€-Grenze einordnen</h2>
+<p>Ein richtig gerechnetes Ergebnis ist noch nicht automatisch ein steuerlicher Effekt — dafür ist die Einordnung an der <strong>1.230-€-Grenze</strong> nötig. Der Arbeitnehmer-Pauschbetrag von 1.230&nbsp;€ wird ohnehin berücksichtigt, ohne dass Sie etwas nachweisen müssen. Die Pendlerpauschale als Werbungskosten wirkt deshalb zusätzlich nur, soweit die <strong>Summe aller Ihrer Werbungskosten</strong> über 1.230&nbsp;€ liegt. Das Beispiel dieses Beitrags liegt mit 1.436,40&nbsp;€ bereits allein über der Grenze; der Teil oberhalb von 1.230&nbsp;€ — hier 206,40&nbsp;€, plus etwaige weitere Werbungskosten — ist der Teil, der zusätzlich zählt. Das kurze Beispiel von oben zeigt die andere Seite: 12 Kilometer × 180 Tage = 820,80&nbsp;€ liegen allein unter 1.230&nbsp;€ und bringen für sich genommen keinen zusätzlichen Effekt, weil der Pauschbetrag sie bereits abdeckt. Erst zusammen mit weiteren Werbungskosten kann ein Teil darüber hinaus zählen — rein rechnerisch: Kämen beispielsweise 500&nbsp;€ weitere Werbungskosten hinzu, läge die Summe bei 1.320,80&nbsp;€ und damit 90,80&nbsp;€ über der Grenze. Ob und welche weiteren Werbungskosten in Ihrem Fall vorliegen, entscheidet nicht dieser Beitrag. Die ausführliche Erklärung steht im Beitrag zur <a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze 2026</a>.</p>
+<p>Für die Prüfung Ihres Ergebnisses heisst das: Vergleichen Sie nicht nur die Pauschale mit 1.230&nbsp;€, sondern die Summe aller Werbungskosten. Wer nur die Pendlerpauschale ansieht und sie unter der Grenze findet, könnte fälschlich aufgeben, obwohl weitere Werbungskosten die Summe über die Grenze heben; wer die Pauschale über der Grenze findet, sollte umgekehrt nicht die volle Pauschale als zusätzlichen Effekt erwarten, sondern nur den Teil oberhalb von 1.230&nbsp;€. Als Rechenhilfe: Die Grenze entspricht 1.230&nbsp;€ ÷ 0,38&nbsp;€ = 3.236,84 Kilometer-Tagen. Bei 20 Kilometern einfacher Entfernung sind das 162 gefahrene Tage — 161 Tage ergeben 1.223,60&nbsp;€ und bleiben unter der Grenze, 162 Tage ergeben 1.231,20&nbsp;€ und liegen knapp darüber. Diese Schwelle ist kein Ziel, das man erreichen müsste; sie ist nur die Linie, an der aus einer gerechneten Zahl ein zusätzlicher Effekt wird. Ihr Ergebnis zu prüfen bedeutet auch, diese Linie zu kennen, statt sich vom Rechner eine Zahl zeigen zu lassen und sie für eine Erstattung zu halten — die Pendlerpauschale mindert das zu versteuernde Einkommen, sie ist kein Zuschuss und keine Auszahlung.</p>
+<h2 id="schritt5">Schritt 5: Den 4.500-€-Deckel prüfen</h2>
+<p>Der letzte Schritt betrifft alle, die <strong>kein eigenes Kraftfahrzeug</strong> nutzen: Für sie ist die Pendlerpauschale auf <strong>4.500&nbsp;€ im Jahr</strong> begrenzt. Höhere tatsächliche Kosten für öffentliche Verkehrsmittel dürfen ausnahmsweise angesetzt werden. Wer mit dem eigenen Auto fährt, für den gilt dieser Deckel in dieser Form nicht. Die Prüfung ist eine einfache Gegenfrage: Liegt Ihr Ergebnis über 4.500&nbsp;€, und fahren Sie ohne eigenes Auto? Dann muss das angesetzte Ergebnis auf 4.500&nbsp;€ begrenzt werden, egal was die Formel ausspuckt. Das Beispiel dazu: 60 Kilometer einfache Entfernung × 230 gefahrene Tage = 22,80&nbsp;€ pro Tag × 230 = <strong>5.244,00&nbsp;€</strong> nach der Formel — angesetzt werden ohne eigenes Kraftfahrzeug höchstens <strong>4.500,00&nbsp;€</strong>, also 744,00&nbsp;€ weniger als das reine Formelergebnis. Zeigt Ihr Rechner in dieser Lage 5.244,00&nbsp;€ als Endergebnis, fehlt der Deckel in der Eingabe oder in der Auswahl des Verkehrsmittels. Zeigt er 4.500,00&nbsp;€, ist der Schritt erledigt. Im durchgehenden Beispiel dieses Beitrags — 1.436,40&nbsp;€ — ist der Deckel weit entfernt und spielt keine Rolle; geprüft wird er trotzdem, weil er der Schritt ist, der bei langen Wegen ohne Auto den grössten Unterschied macht.</p>
+<p>Der Deckel ist auch der Grund, warum das Verkehrsmittel eine echte Eingabe ist und keine Dekoration. Dieselbe Strecke, dieselben Tage, dieselbe Formel — aber mit eigenem Auto ein anderes anzusetzendes Ergebnis als ohne. Wer sein Ergebnis prüft, sollte deshalb die Verkehrsmittel-Angabe im Rechner mit der Wirklichkeit abgleichen, bevor er die Zahl übernimmt: Steht dort «eigenes Auto», obwohl Sie mit Bus und Bahn fahren, fehlt der Deckel; steht dort «öffentliche Verkehrsmittel», obwohl Sie mit dem eigenen Auto fahren, wird ein Deckel angewendet, der für Sie nicht gilt. In beiden Fällen ist die Formel richtig und das Ergebnis trotzdem falsch. Und wer tatsächlich höhere Kosten für öffentliche Verkehrsmittel hat als die gedeckelte Pauschale, für den ist die Ausnahme der Punkt, an dem dieser Beitrag endet und die Steuerberatung beginnt: Welche Kosten in Ihrem Fall angesetzt werden dürfen, ist eine Frage Ihrer Belege und Ihrer Situation, nicht dieser Checkliste.</p>
+<h2 id="abweichungen">Abweichungen: die häufigsten Ursachen</h2>
+<p>Wenn Ihr Ergebnis nicht zu Ihrer Erwartung passt, arbeiten Sie die Ursachen in dieser Reihenfolge ab, von der grössten zur kleinsten Wirkung. <strong>Erstens die verdoppelte Entfernung:</strong> Das Ergebnis ist genau doppelt so hoch wie Ihre Handrechnung mit der einfachen Strecke — im Beispiel 2.872,80&nbsp;€ statt 1.436,40&nbsp;€. Korrektur: einfache Entfernung eingeben. <strong>Zweitens die Tageszahl:</strong> Das Ergebnis ist um einen runden Tagesbetrag zu hoch, etwa um 136,80&nbsp;€ für 20 Tage bei 18 Kilometern — dann stehen Vertragstage oder eine Pauschalannahme im Rechner statt gefahrener Tage. Korrektur: Kalenderzählung. <strong>Drittens der fehlende oder falsche Deckel:</strong> Das Ergebnis liegt über 4.500&nbsp;€, obwohl Sie ohne eigenes Auto fahren — oder es bleibt bei 4.500&nbsp;€ stehen, obwohl Sie mit dem eigenen Auto fahren. Korrektur: Verkehrsmittel-Angabe. <strong>Viertens die Einordnung:</strong> Die Zahl stimmt, aber der erwartete Effekt bleibt aus, weil die Summe aller Werbungskosten unter 1.230&nbsp;€ liegt oder nur knapp darüber. Das ist kein Fehler, sondern die Grenze aus Schritt 4. <strong>Fünftens der Satz:</strong> Das Ergebnis wurde mit einem anderen Satz als 0,38&nbsp;€ gerechnet. Korrektur: Satz für 2026 prüfen. Was in dieser Liste nicht vorkommt, ist die Formel selbst — sie ist eine einzige Multiplikation und praktisch nie die Ursache.</p>
+<p>Ein Wort zur Erwartung, mit der viele an den Rechner gehen: Das Ergebnis ist eine Pauschale in Euro, keine Steuererstattung in Euro. 1.436,40&nbsp;€ Pendlerpauschale bedeuten nicht 1.436,40&nbsp;€ zurück, sondern — soweit die Summe der Werbungskosten über 1.230&nbsp;€ liegt — ein um diesen Betrag gemindertes zu versteuerndes Einkommen. Wie viel Steuer das am Ende spart, hängt von Ihrer persönlichen Situation ab und steht in keinem Rechner dieser Website. Wer das Ergebnis prüft, prüft deshalb die Eingaben und die Einordnung, nicht eine versprochene Auszahlung. Diese Unterscheidung ist der häufigste Grund für Enttäuschung über ein korrekt gerechnetes Ergebnis — und sie lässt sich mit einem Satz ausräumen, bevor man überhaupt zu rechnen beginnt: Die Pauschale mindert die Bemessungsgrundlage, sie ist kein Zuschuss.</p>
+<h2 id="anlage-n">Abgleich mit der Anlage N</h2>
+<p>Der letzte Abgleich findet ausserhalb des Rechners statt: Die Werte, die Sie geprüft haben — einfache Entfernung, gefahrene Tage, Verkehrsmittel — müssen mit den Werten übereinstimmen, die Sie in der <strong>Anlage N</strong> der Steuererklärung eintragen, je Tätigkeitsstätte. Steht im Rechner 18 Kilometer und 210 Tage, in der Anlage N aber eine andere Strecke oder eine andere Tageszahl, ist eine der beiden Angaben falsch, und die Prüfung war umsonst. Wie die Eintragung im Einzelnen funktioniert, erklärt die Anleitung <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung: Anlage N</a>. Für den Check hier genügt der Abgleich der drei Zahlen: Entfernung, Tage, Verkehrsmittel — im Rechner, in Ihrer Kalenderzählung und in der Anlage N muss dreimal dasselbe stehen. Wer mehrere Tätigkeitsstätten hat, führt den Check je Arbeitsort getrennt, mit eigener Entfernung und eigenen gefahrenen Tagen. Und wer die geprüften Werte übernimmt, sollte die Grundlage — gemessene Strecke, gezählte Tage — aufbewahren, damit die Zahlen auch später noch erklärbar sind. Dieser Beitrag ist keine Steuerberatung und bestimmt nicht, was in Ihrem Fall einzutragen ist; er sorgt nur dafür, dass die Zahlen, die Sie eintragen, die Zahlen sind, die Sie geprüft haben.</p>
+<h2 id="checkliste">Checkliste zum Abhaken</h2>
+<p>Gehen Sie die Liste einmal von oben nach unten durch, mit Ihrem Rechner-Ergebnis daneben. <strong>1.</strong> Einfache Entfernung: nur eine Richtung, gemessen statt geschätzt — im Beispiel 18 Kilometer, nicht 36. <strong>2.</strong> Gefahrene Tage: Kalenderzählung nach Abzug von Urlaub, Krankheit, Feiertagen und Homeoffice ohne Fahrt — im Beispiel 210 Tage, nicht 230 Vertragstage. <strong>3.</strong> Formel: Entfernung × 0,38&nbsp;€ × Tage von Hand nachgerechnet — im Beispiel 18 × 0,38&nbsp;€ × 210 = 1.436,40&nbsp;€, Tageswert 6,84&nbsp;€. <strong>4.</strong> Grenze: Summe aller Werbungskosten gegen 1.230&nbsp;€ gehalten; nur der Teil darüber wirkt zusätzlich — im Beispiel liegt die Pauschale allein schon 206,40&nbsp;€ darüber. <strong>5.</strong> Deckel: ohne eigenes Kraftfahrzeug höchstens 4.500&nbsp;€ angesetzt; Verkehrsmittel-Angabe stimmt mit der Wirklichkeit überein. <strong>6.</strong> Abgleich: Entfernung, Tage und Verkehrsmittel in Rechner, Zählung und <a href="pendlerpauschale-steuererklaerung-anlage-n.html">Anlage N</a> identisch. Sind alle sechs Punkte abgehakt, ist Ihr Ergebnis geprüft — nicht, weil ein Rechner es ausgespuckt hat, sondern weil jede Eingabe zu Ihren tatsächlichen Fahrten passt. Für die Gegenprobe mit anderen Strecken und Tageszahlen stehen die <a href="pendlerpauschale-rechenbeispiele-2026.html">Rechenbeispiele</a>, die <a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze</a>, das <a href="pendlerpauschale-entfernung-messen-2026.html">Entfernung-Messen</a> und die <a href="arbeitstage-berechnen.html">Arbeitstage-Zählung</a> bereit; gerechnet wird auf der <a href="index.html">Startseite mit dem Rechner</a>. Im Zweifel gilt wie überall auf dieser Website: keine Steuerberatung, sondern der Weg zur Steuerberatung — mit geprüften Zahlen in der Hand.</p>
+<h2 id="faq">Häufige Fragen</h2>
+<div class="faq-item"><h3>Wie prüfe ich mein Pendlerpauschale-Rechner-Ergebnis?</h3><p>In fünf Schritten: einfache Entfernung (nur eine Richtung) prüfen, tatsächlich gefahrene Tage zählen, Entfernung × 0,38 € × Tage nachrechnen, die Summe aller Werbungskosten mit dem Arbeitnehmer-Pauschbetrag von 1.230 € vergleichen und — ohne eigenes Kraftfahrzeug — den 4.500-€-Deckel prüfen. Beispiel: 18 km × 0,38 € × 210 Tage = 1.436,40 €.</p></div>
+<div class="faq-item"><h3>Zählt die Hin- und Rückfahrt bei der Pendlerpauschale doppelt?</h3><p>Nein. Gerechnet wird mit der einfachen Entfernung, also nur einer Richtung, dafür mit 0,38 € pro Kilometer ab dem ersten Kilometer. Wer Hin- und Rückfahrt eingibt, verdoppelt das Ergebnis: Aus 18 km und 210 Tagen werden dann fälschlich 2.872,80 € statt 1.436,40 €.</p></div>
+<div class="faq-item"><h3>Welche Tage zählen für die Pendlerpauschale?</h3><p>Nur die Tage, an denen Sie tatsächlich zur ersten Tätigkeitsstätte gefahren sind. Urlaub, Krankheit, Feiertage und Homeoffice-Tage ohne Fahrt werden abgezogen. Die Tageszahl ist eine Zählung der gefahrenen Tage, keine Zahl aus dem Arbeitsvertrag.</p></div>
+<div class="faq-item"><h3>Was bedeutet die 1.230-€-Grenze für mein Ergebnis?</h3><p>Der Arbeitnehmer-Pauschbetrag von 1.230 € wird ohnehin berücksichtigt. Zusätzlich wirkt die Pendlerpauschale nur, soweit die Summe aller Werbungskosten über 1.230 € liegt. Beispiel: 12 km × 180 Tage = 820,80 € liegen allein unter der Grenze; erst mit weiteren Werbungskosten kann ein Teil darüber hinaus zählen.</p></div>
+<div class="faq-item"><h3>Wann gilt der 4.500-€-Deckel?</h3><p>Wer kein eigenes Kraftfahrzeug nutzt, kann die Pauschale nur bis zu 4.500 € im Jahr ansetzen; höhere tatsächliche Kosten für öffentliche Verkehrsmittel dürfen ausnahmsweise angesetzt werden. Beispiel: 60 km × 230 Tage = 5.244,00 €, angesetzt werden ohne eigenes Auto höchstens 4.500,00 €.</p></div>
+<div class="faq-item"><h3>Wo trage ich die geprüften Werte ein?</h3><p>In der Anlage N der Steuererklärung, mit Entfernung, Tageszahl und Verkehrsmittel je Tätigkeitsstätte. Die eingetragenen Werte sollten mit den geprüften Rechner-Eingaben übereinstimmen. Dieser Beitrag ist keine Steuerberatung; im Zweifel hilft Ihre Steuerberatung.</p></div>
+<h2>Berechnen Sie Ihre Pauschale mit Ihren geprüften Werten</h2>
+<p>Geben Sie Entfernung und die Zahl der Tage ein, an denen Sie wirklich gefahren sind — der Rechner wendet die 0,38-€-Regel 2026 an und prüft die 1.230-€-Grenze. Es zählt nur die gefahrene Tageszahl, nicht die vertragliche — und die Wirkung hängt von der Summe aller Werbungskosten über 1.230 € ab.</p>
+<a class="btn" href="index.html">Zum Rechner →</a>
+</div>
+    </div>
+  </div>
+</main>
+
+
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.svg" alt="PendlerRechner Logo" width="34" height="34">PendlerRechner</div>
+        <p>Der unabhängige Pendlerpauschale-Rechner für 2026: Entfernungspauschale berechnen, Neuregelung verstehen, Steuerersparnis schätzen.</p>
+      </div>
+      <div>
+        <h4>Rechner &amp; Ratgeber</h4>
+        <ul>
+          <li><a href="index.html">Pendlerpauschale-Rechner</a></li>
+          <li><a href="pendlerpauschale-2026-neuerung.html">Neuerung 2026</a></li>
+          <li><a href="pendlerpauschale-2027.html">Pendlerpauschale 2027</a></li>
+          <li><a href="pendlerpauschale-5-haeufige-fehler-2026.html">Pendlerpauschale: 5 häufige Fehler 2026</a></li>
+          <li><a href="pendlerpauschale-fahrrad-ebike-2026.html">Pendlerpauschale: Fahrrad und E-Bike 2026</a></li>
+          <li><a href="pendlerpauschale-rechenbeispiele-2026.html">Pendlerpauschale: Rechenbeispiele 2026</a></li>
+          <li><a href="pendlerpauschale-selbstaendige-fahrtkosten-2026.html">Pendlerpauschale: Selbstständige 2026</a></li>
+          <li><a href="pendlerpauschale-kurzarbeit-2026.html">Pendlerpauschale: Kurzarbeit 2026</a></li>
+          <li><a href="pendlerpauschale-minijob-2026.html">Pendlerpauschale: Minijob 2026</a></li>
+          <li><a href="pendlerpauschale-1230-euro-grenze-2026.html">1.230-€-Grenze 2026</a></li>
+          <li><a href="pendlerpauschale-dienstwagen-2026.html">Dienstwagen 2026</a></li>
+          <li><a href="pendlerpauschale-fristen-belege-2026.html">Fristen &amp; Belege 2026</a></li>
+          <li><a href="pendlerpauschale-azubis-studenten-2026.html">Azubis &amp; Studenten 2026</a></li>
+          <li><a href="pendlerpauschale-fahrgemeinschaft-2026.html">Fahrgemeinschaft 2026</a></li>
+          <li><a href="pendlerpauschale-umzug-wohnortwechsel-2026.html">Umzug: Wohnortwechsel 2026</a></li>
+          <li><a href="pendlerpauschale-grenzgaenger-2026.html">Grenzgänger 2026</a></li>
+          <li><a href="pendlerpauschale-teilzeit-2026.html">Teilzeit 2026</a></li>
+          <li><a href="pendlerpauschale-schichtarbeiter-2026.html">Schichtarbeiter 2026</a></li>
+          <li><a href="pendlerpauschale-oepnv-monatsticket-2026.html">ÖPNV &amp; Monatsticket 2026</a></li>
+          <li><a href="pendlerpauschale-doppelte-haushaltsfuehrung-2026.html">Doppelte Haushaltsführung 2026</a></li>
+          <li><a href="pendlerpauschale-wechselnde-einsatzorte-2026.html">Wechselnde Einsatzorte 2026</a></li>
+          <li><a href="pendlerpauschale-zwei-jobs-zwei-arbeitgeber-2026.html">Zwei Jobs: Zwei Arbeitgeber 2026</a></li>
+          <li><a href="pendlerpauschale-krankheit-urlaub-homeoffice-tage-2026.html">Krankheit, Urlaub &amp; Homeoffice 2026</a></li>
+          <li><a href="pendlerpauschale-steuerbescheid-einspruch-2026.html">Steuerbescheid prüfen &amp; Einspruch 2026</a></li>
+          <li><a href="homeoffice-pendlerpauschale-2026.html">Homeoffice 2026</a></li>
+          <li><a href="fahrtenbuch-vs-pendlerpauschale.html">Fahrtenbuch vs. Pauschale</a></li>
+          <li><a href="pendlerpauschale-steuererklaerung-anlage-n.html">Steuererklärung: Anlage N</a></li>
+          <li><a href="arbeitstage-berechnen.html">Arbeitstage berechnen</a></li>
+          <li><a href="so-funktionierts.html">So funktioniert's</a></li>
+          <li><a href="haeufige-fragen.html">Häufige Fragen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="cookie-richtlinie.html">Cookie-Richtlinie</a></li>
+          <li><a href="haftungsausschluss.html">Haftungsausschluss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="jahr">2026</span> PendlerRechner. Alle Rechte vorbehalten.</span>
+      <span>Unverbindliche Schätzung – keine Steuerberatung.</span>
+    </div>
+  </div>
+</footer>
+<div class="disclaimer-strip">Alle Berechnungen sind unverbindlich und ohne Gewähr – keine Steuerberatung.</div>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Hinweis">
+  <div class="container">
+    <p>Wir verwenden nur technisch notwendige Speicherung (z.&nbsp;B. Ihre Cookie-Auswahl). Es findet kein Tracking statt. Details in der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.</p>
+    <div class="btn-row" style="margin-top:0">
+      <button class="btn" id="cookie-accept">Alle akzeptieren</button>
+      <button class="btn btn-ghost" id="cookie-necessary">Nur notwendige</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
